@@ -1,0 +1,87 @@
+1
+00:00:00,328 --> 00:00:06,832
+Odontograma de RegiSalud. Video dos: endodoncia sin papeles sueltos.
+
+2
+00:00:07,790 --> 00:00:14,726
+Luis llega referido por dolor espontáneo en el treinta y seis. Abrimos su odontograma con Nueva.
+
+3
+00:00:15,082 --> 00:00:23,146
+Buscamos por código CIE-10: con K cero cuatro, la paleta nos trae solo los diagnósticos de la pulpa y del periápice.
+
+4
+00:00:23,500 --> 00:00:33,244
+Estatus condición existente. Pulpitis irreversible en el treinta y seis. El diente admite un solo diagnóstico pulpar a la vez.
+
+5
+00:00:33,598 --> 00:00:40,918
+La radiografía muestra ensanchamiento del ligamento: lo registramos como lesión periapical, a nivel de la raíz.
+
+6
+00:00:41,268 --> 00:00:46,404
+En el detalle del diente, cada hallazgo muestra su código CIE-10.
+
+7
+00:00:46,754 --> 00:00:55,514
+Las pruebas de vitalidad y la anatomía radicular van en las notas del diente. Quedan pegadas a ese diente y salen en el PDF.
+
+8
+00:00:55,866 --> 00:01:05,826
+El cuarenta y seis llega con un conducto hecho en otra consulta. Estatus existente de otro profesional, y con la tecla e, tratamiento de conducto.
+
+9
+00:01:06,177 --> 00:01:12,201
+Tiene además una lesión periapical persistente, en rojo: es candidato a retratamiento.
+
+10
+00:01:13,300 --> 00:01:22,492
+Hoy hacemos la apertura, la conductometría y dejamos medicación intraconducto. Cambiamos a Trabajo de hoy, con estatus completado.
+
+11
+00:01:22,843 --> 00:01:30,355
+En la carta eso es un tratamiento de conducto iniciado, completado hoy: es lo que realmente hicimos en esta sesión.
+
+12
+00:01:30,707 --> 00:01:36,635
+La conductometría, la lima maestra y la medicación quedan anotadas en el mismo diente.
+
+13
+00:01:37,815 --> 00:01:44,031
+Para el treinta y seis planificamos el conducto completo, con la tecla e y estatus planificado.
+
+14
+00:01:44,386 --> 00:01:57,298
+En el plan de tratamiento, como el diente tiene pulpitis irreversible, el sistema propone la endodoncia en fase de urgencia. La marcamos en progreso: el tratamiento se abrió, pero no ha terminado.
+
+15
+00:01:57,647 --> 00:02:05,207
+El retratamiento del cuarenta y seis lo agregamos con su propio nombre, así queda claro en el presupuesto que no es un conducto nuevo.
+
+16
+00:02:13,960 --> 00:02:17,416
+Segunda sesión, una semana después.
+
+17
+00:02:19,584 --> 00:02:29,304
+Pulsamos Nueva. En Trabajo de hoy está el conducto planificado del treinta y seis. Hoy obturamos: lo pasamos a completado.
+
+18
+00:02:29,661 --> 00:02:34,389
+Dejamos la técnica de obturación y el control radiográfico en las notas.
+
+19
+00:02:35,023 --> 00:02:41,143
+El diente necesita perno y corona: los planificamos de una vez, para el rehabilitador.
+
+20
+00:02:45,675 --> 00:02:58,227
+En Comparación vemos el cambio respecto de la sesión anterior. Al cerrar esta visita, el conducto terminado reemplaza el diagnóstico de pulpitis: en la próxima cita, el diente aparece tratado.
+
+21
+00:02:58,596 --> 00:03:04,716
+Y el plan muestra la endodoncia completada, y el perno y la corona en la fase de rehabilitación.
+
+22
+00:03:05,078 --> 00:03:19,334
+Tip: usa tratamiento de conducto iniciado cuando la endodoncia queda a medias. Si lo marcas completo en la primera sesión, tu colega no sabrá que el diente tiene medicación. Y anota siempre cuántos conductos tiene.

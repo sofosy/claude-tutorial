@@ -1,0 +1,54 @@
+TÍTULO
+============================================================
+Odontograma · Parte 7: odontopediatría
+
+DESCRIPCIÓN
+============================================================
+Séptima parte de la serie del Odontograma de RegiSalud: la dentición temporal y la mixta en notación FDI, la caries de la infancia temprana, las terapias pulpares y las coronas de acero, los sellantes y el seguimiento del recambio, hasta la exfoliación del diente temporal.
+
+⏱️ CAPÍTULOS
+00:00  Dentición temporal
+01:10  Terapias pulpares y coronas
+02:06  Dentición mixta
+03:24  Control a los seis meses
+03:45  Tip
+
+📋 EN ESTE VIDEO APRENDERÁS
+• Trabajar con dentición temporal y mixta (cuadrantes 5 a 8)
+• Registrar el diagnóstico pulpar y planificar pulpotomía o pulpectomía
+• Marcar sellantes y seguir la erupción y la movilidad fisiológica
+• Registrar la exfoliación de un diente temporal
+
+⚠️ ERRORES COMUNES
+• Empezar a marcar sin revisar la dentición que propone la carta
+• Registrar la exfoliación como extracción
+• No anotar la rizólisis del temporal con terapia pulpar
+
+🏷️ ETIQUETAS
+RegiSalud, odontograma, odontología, historia clínica electrónica, plan de tratamiento, República Dominicana, tutorial, software clínico
+
+—
+Duración: 04:02
+
+TRANSCRIPCIÓN
+============================================================
+Odontograma de RegiSalud. Video siete: el odontograma infantil, sin enredos.
+Mateo tiene cuatro años. Al pulsar Nueva, la carta arranca sola en dentición temporal, porque es menor de seis. Numeración FDI: cuadrantes cinco, seis, siete y ocho.
+Caries de la infancia temprana, con estatus condición existente: clase uno en los primeros molares superiores.
+Y clase dos, mesio oclusal, en los primeros molares inferiores.
+En el setenta y cuatro, la caries llega a la pulpa sin dolor espontáneo: pulpitis reversible, y la indicación en la nota.
+En el ochenta y cuatro, necrosis y absceso con fístula: en el detalle elegimos K cero cuatro punto seis. El sistema llevará su tratamiento a la fase de urgencia.
+La pulpotomía y la pulpectomía las agregamos al plan con su nombre: así salen en el presupuesto tal como se las explicas a los padres.
+Después de la terapia pulpar, corona de acero cromado. En la carta es una corona metálica, planificada; en la nota, que es de acero cromado.
+Y ionómero de vidrio en los molares superiores, con la tecla i.
+Ahora, Sofía, de ocho años.
+Su carta arranca en dentición mixta, porque tiene doce años o menos. Si el niño está adelantado o atrasado en el recambio, la cambiamos aquí.
+Sellantes de fosas y fisuras en los primeros molares permanentes, recién erupcionados. En Trabajo de hoy, completados, con la tecla ese.
+Seguimiento del recambio en Hallazgos: los centrales permanentes, en erupción.
+Los centrales temporales tienen movilidad fisiológica: grado dos en el detalle, y la nota.
+Los caninos permanentes aún no erupcionan: los dejamos en observación, en gris, para no olvidarlos en el próximo control.
+Lo que hicimos hoy no queda pendiente en el plan: queda en el registro de esta visita, en azul. Si un sellante quedara para otra cita, lo marcaríamos planificado y caería en la fase de mantenimiento.
+Seis meses después.
+El cincuenta y uno ya se cayó. Lo marcamos ausente y anotamos que fue exfoliación fisiológica, no extracción, así no le asignamos un diagnóstico de pérdida.
+La comparación muestra el recambio: los padres ven qué cambió desde la última visita.
+Tip: revisa la dentición antes de marcar el primer diente, no a mitad del odontograma. Y anota la rizólisis de cada temporal con terapia pulpar: decide si vale la pena tratarlo o esperar el recambio.

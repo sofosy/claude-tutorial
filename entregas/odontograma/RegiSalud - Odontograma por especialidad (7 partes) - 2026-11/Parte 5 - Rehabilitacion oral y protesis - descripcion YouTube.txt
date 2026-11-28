@@ -1,0 +1,52 @@
+TÍTULO
+============================================================
+Odontograma · Parte 5: rehabilitación y prótesis
+
+DESCRIPCIÓN
+============================================================
+Quinta parte de la serie del Odontograma de RegiSalud: puentes (pilares y póntico), coronas, carillas, incrustaciones y prótesis parciales removibles; la diferencia entre la prótesis que el paciente ya trae, funcional o defectuosa, y la rehabilitación nueva planificada, con su presupuesto por fase.
+
+⏱️ CAPÍTULOS
+00:00  Lo que la paciente trae en boca
+01:10  La rehabilitación nueva
+01:52  Plan y presupuesto
+02:16  Cementación definitiva
+02:38  Tip
+
+📋 EN ESTE VIDEO APRENDERÁS
+• Registrar puentes, coronas, carillas y prótesis removibles que el paciente ya trae
+• Dejar constancia de una prótesis defectuosa sin borrarla
+• Planificar la rehabilitación nueva y su provisional
+• Completar la corona definitiva en la cita de cementación
+
+⚠️ ERRORES COMUNES
+• Borrar la corona defectuosa para marcar la nueva: el expediente pierde el porqué
+• Marcar la prótesis nueva como hecha antes de cementarla
+• Olvidar el diente ausente antes del póntico
+
+🏷️ ETIQUETAS
+RegiSalud, odontograma, odontología, historia clínica electrónica, plan de tratamiento, República Dominicana, tutorial, software clínico
+
+—
+Duración: 02:54
+
+TRANSCRIPCIÓN
+============================================================
+Odontograma de RegiSalud. Video cinco: la rehabilitación oral en un vistazo.
+Ana viene a rehabilitarse. Empezamos por todo lo que ya tiene en boca, con el estatus existente, de otro profesional.
+Puente fijo de tres unidades. Primero, el quince está ausente.
+Pilares en el catorce y el dieciséis, y póntico en el quince. El sistema dibuja la barra que une el puente.
+Corona de metal porcelana en el veintiséis, hecha por otro colega. Está desadaptada: la dejamos como existente, porque está en boca, y explicamos el defecto en la nota.
+Y la caries recurrente se marca en rojo, en la cara distal: lo que está bien y lo que está mal se ven en colores distintos.
+La paciente usa una parcial removible inferior. La marcamos en cada diente que reemplaza.
+Carillas en la cara vestibular de los centrales: trabajo previo, en verde.
+Ahora la rehabilitación nueva. En Trabajo de hoy, con estatus planificado, corona cerámica en el veintiséis. La corona vieja queda atenuada debajo.
+Hoy tallamos y cementamos un provisional: ese sí está completado, en azul.
+Una incrustación en el cuarenta y siete y carillas en los laterales, planificadas.
+Para el sector inferior, la paciente eligió una parcial nueva: la planificamos en los mismos dientes.
+En el plan, coronas, carillas y prótesis caen en rehabilitación. Ordenamos por fase y el orden clínico sale solo.
+Completamos material, color y costo. El resumen por fase le muestra a la paciente cuánto es cada etapa.
+Dos semanas después: la cementación definitiva.
+En Trabajo de hoy está la corona cerámica planificada. La pasamos a completada.
+En la próxima visita, la corona nueva ya será parte de la boca, y la vieja sale del registro.
+Tip: nunca borres la prótesis defectuosa para marcar la nueva. Déjala en Hallazgos, con su defecto en las notas, y planifica la nueva en Trabajo de hoy. El expediente muestra por qué se cambió.

@@ -1,0 +1,57 @@
+TÍTULO
+============================================================
+Odontograma · Parte 2: endodoncia
+
+DESCRIPCIÓN
+============================================================
+Segunda parte de la serie del Odontograma de RegiSalud: diagnóstico pulpar y periapical con su CIE-10, pruebas de vitalidad y conductometría en las notas del diente, la diferencia entre un conducto iniciado (con medicación intraconducto) y uno terminado, el retratamiento y la fase de urgencia del plan.
+
+⏱️ CAPÍTULOS
+00:00  El diagnóstico pulpar
+00:53  El diente con conducto previo
+01:11  Primera sesión: conducto iniciado
+01:35  Plan: urgencia y retratamiento
+02:11  Segunda sesión: obturación
+03:03  Tip
+
+📋 EN ESTE VIDEO APRENDERÁS
+• Buscar los diagnósticos de pulpa por su código CIE-10
+• Dejar pruebas de vitalidad y conductometría en las notas del diente
+• Marcar un conducto iniciado y completarlo en la sesión siguiente
+• Planificar el perno y la corona para el rehabilitador
+
+⚠️ ERRORES COMUNES
+• Marcar el conducto completo en la primera sesión: el diente aparece tratado con medicación adentro
+• No anotar cuántos conductos tiene el diente
+• Registrar un retratamiento como un conducto nuevo
+
+🏷️ ETIQUETAS
+RegiSalud, odontograma, odontología, historia clínica electrónica, plan de tratamiento, República Dominicana, tutorial, software clínico
+
+—
+Duración: 03:20
+
+TRANSCRIPCIÓN
+============================================================
+Odontograma de RegiSalud. Video dos: endodoncia sin papeles sueltos.
+Luis llega referido por dolor espontáneo en el treinta y seis. Abrimos su odontograma con Nueva.
+Buscamos por código CIE-10: con K cero cuatro, la paleta nos trae solo los diagnósticos de la pulpa y del periápice.
+Estatus condición existente. Pulpitis irreversible en el treinta y seis. El diente admite un solo diagnóstico pulpar a la vez.
+La radiografía muestra ensanchamiento del ligamento: lo registramos como lesión periapical, a nivel de la raíz.
+En el detalle del diente, cada hallazgo muestra su código CIE-10.
+Las pruebas de vitalidad y la anatomía radicular van en las notas del diente. Quedan pegadas a ese diente y salen en el PDF.
+El cuarenta y seis llega con un conducto hecho en otra consulta. Estatus existente de otro profesional, y con la tecla e, tratamiento de conducto.
+Tiene además una lesión periapical persistente, en rojo: es candidato a retratamiento.
+Hoy hacemos la apertura, la conductometría y dejamos medicación intraconducto. Cambiamos a Trabajo de hoy, con estatus completado.
+En la carta eso es un tratamiento de conducto iniciado, completado hoy: es lo que realmente hicimos en esta sesión.
+La conductometría, la lima maestra y la medicación quedan anotadas en el mismo diente.
+Para el treinta y seis planificamos el conducto completo, con la tecla e y estatus planificado.
+En el plan de tratamiento, como el diente tiene pulpitis irreversible, el sistema propone la endodoncia en fase de urgencia. La marcamos en progreso: el tratamiento se abrió, pero no ha terminado.
+El retratamiento del cuarenta y seis lo agregamos con su propio nombre, así queda claro en el presupuesto que no es un conducto nuevo.
+Segunda sesión, una semana después.
+Pulsamos Nueva. En Trabajo de hoy está el conducto planificado del treinta y seis. Hoy obturamos: lo pasamos a completado.
+Dejamos la técnica de obturación y el control radiográfico en las notas.
+El diente necesita perno y corona: los planificamos de una vez, para el rehabilitador.
+En Comparación vemos el cambio respecto de la sesión anterior. Al cerrar esta visita, el conducto terminado reemplaza el diagnóstico de pulpitis: en la próxima cita, el diente aparece tratado.
+Y el plan muestra la endodoncia completada, y el perno y la corona en la fase de rehabilitación.
+Tip: usa tratamiento de conducto iniciado cuando la endodoncia queda a medias. Si lo marcas completo en la primera sesión, tu colega no sabrá que el diente tiene medicación. Y anota siempre cuántos conductos tiene.

@@ -1,0 +1,52 @@
+TÍTULO
+============================================================
+Odontograma · Parte 4: ortodoncia
+
+DESCRIPCIÓN
+============================================================
+Cuarta parte de la serie del Odontograma de RegiSalud: el diagnóstico ortodóntico (giroversión, malposición, diastema, retenidos y supernumerarios), las extracciones terapéuticas, la aparatología marcada una sola vez el día de la cementación y los controles mensuales sin volver a dibujar la boca.
+
+⏱️ CAPÍTULOS
+00:00  El diagnóstico ortodóntico
+00:59  Extracciones terapéuticas
+01:10  El día de la cementación
+02:17  El control mensual
+02:44  Tip
+
+📋 EN ESTE VIDEO APRENDERÁS
+• Registrar giroversiones, diastemas, retenidos y supernumerarios
+• Planificar extracciones terapéuticas y marcarlas hechas
+• Marcar brackets, bandas y arco el día de la cementación
+• Llevar los controles mensuales en una sola línea del plan
+
+⚠️ ERRORES COMUNES
+• Volver a marcar los brackets en cada control
+• Dibujar alineadores como brackets
+• Abrir una línea del plan por cada control
+
+🏷️ ETIQUETAS
+RegiSalud, odontograma, odontología, historia clínica electrónica, plan de tratamiento, República Dominicana, tutorial, software clínico
+
+—
+Duración: 03:00
+
+TRANSCRIPCIÓN
+============================================================
+Odontograma de RegiSalud. Video cuatro: ortodoncia ordenada, con controles sin repetir la boca.
+Valeria, de trece años, viene para ortodoncia. La carta toma la dentición según la edad; si todavía fuera mixta, la cambiaríamos aquí con un clic.
+Primero el diagnóstico, con estatus condición existente: giroversión del doce y caninos en malposición por falta de espacio.
+Diastema entre los centrales.
+El trece sigue retenido. En el detalle le asignamos su código CIE-10: dientes incluidos.
+La carta no tiene un lugar extra para el supernumerario: lo marcamos en el diente vecino y lo describimos en las notas, con su ubicación.
+Extracciones terapéuticas de primeros premolares, con la tecla equis. Quedan en naranja y van solas al plan.
+Un mes después: el día de la cementación.
+Pulsamos Nueva y pasamos a Trabajo de hoy, con estatus completado. Los premolares ya se extrajeron: extracción realizada.
+Ahora, un bracket por diente, en las dos arcadas.
+En los primeros molares, bandas.
+Registramos el arco y anotamos en las notas el calibre y el material.
+Para los controles abrimos una sola línea en el plan, en progreso. No es un procedimiento que se termina cada mes: es el tratamiento, y se queda abierto hasta el retiro.
+Tercer control mensual.
+Los brackets ya forman parte de la boca, en Hallazgos: no se vuelven a marcar. Y la línea de controles sigue abierta en el plan.
+En el control solo anotamos lo que cambió: el arco nuevo y el bracket que se recementó.
+La comparación con la visita anterior debe salir limpia: si aparecieran brackets nuevos, alguien los volvió a marcar.
+Tip: la aparatología se marca una sola vez. Si el tratamiento es con alineadores, no los dibujes como brackets: abre una línea en el plan y anota en cada control el número de alineador.
