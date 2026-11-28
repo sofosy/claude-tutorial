@@ -1,0 +1,71 @@
+1
+00:00:00,203 --> 00:00:07,091
+Odontograma de RegiSalud. Video seis: del resto radicular al implante cargado.
+
+2
+00:00:08,051 --> 00:00:17,387
+Pedro viene referido para extracción e implante. Con estatus condición existente, el treinta y seis es un resto radicular: tecla erre.
+
+3
+00:00:17,738 --> 00:00:22,562
+El cuarenta y seis se perdió hace años: ausente, por extracción.
+
+4
+00:00:24,497 --> 00:00:34,385
+Terceros molares. El treinta y ocho está retenido: en el detalle elegimos su código, K cero uno punto cero, dientes incluidos.
+
+5
+00:00:35,871 --> 00:00:47,007
+El cuarenta y ocho está semirretenido: su código, dientes impactados, se asigna solo. La clasificación y la relación con el conducto dentario van en las notas.
+
+6
+00:00:49,396 --> 00:00:54,460
+Las exodoncias quedan indicadas, en naranja, con la tecla equis.
+
+7
+00:00:54,811 --> 00:01:03,403
+En el plan nombramos cada exodoncia como lo que es: simple o quirúrgica. Así la cita se agenda con el tiempo correcto.
+
+8
+00:01:09,567 --> 00:01:15,855
+La regeneración ósea la agregamos como procedimiento propio, en el diente donde irá el implante.
+
+9
+00:01:28,489 --> 00:01:32,209
+Una semana después: el día de la cirugía.
+
+10
+00:01:34,363 --> 00:01:42,139
+Pulsamos Nueva y vamos a Trabajo de hoy, con estatus completado: extracción realizada del treinta y seis y del cuarenta y ocho.
+
+11
+00:01:42,491 --> 00:01:46,211
+La técnica quirúrgica, en la nota del diente.
+
+12
+00:01:49,046 --> 00:01:59,174
+En el cuarenta y seis colocamos el implante, con la tecla eme: fase quirúrgica completada. Diámetro, longitud y torque quedan en las notas.
+
+13
+00:01:59,525 --> 00:02:06,893
+La fase protésica la dejamos planificada: pilar y corona sobre implante, para dentro de tres o cuatro meses.
+
+14
+00:02:16,448 --> 00:02:20,000
+Cuatro meses después: la fase protésica.
+
+15
+00:02:22,212 --> 00:02:32,364
+En Hallazgos, el implante ya ocupa el lugar del diente ausente, y el treinta y seis y el cuarenta y ocho aparecen extraídos. La boca se actualiza sola.
+
+16
+00:02:32,728 --> 00:02:38,488
+Cargamos el implante: en Trabajo de hoy pasamos el pilar y la corona a completados.
+
+17
+00:02:44,251 --> 00:02:50,467
+La comparación muestra el recorrido: lo extraído, lo colocado y lo que cambió de estado.
+
+18
+00:02:50,837 --> 00:03:03,149
+Tip: marca extracción indicada en la consulta y extracción realizada en la cirugía, nunca al revés. Si la marcas antes de tiempo, el diente desaparece de la boca del paciente aunque siga ahí.

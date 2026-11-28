@@ -1,0 +1,75 @@
+1
+00:00:00,201 --> 00:00:07,665
+Odontograma de RegiSalud. Video tres: el periodontograma de seis sitios, en minutos.
+
+2
+00:00:08,624 --> 00:00:17,288
+Rafael consulta por sangrado de encías y dientes flojos. Abrimos su odontograma y vamos directo a la pestaña Periodontal.
+
+3
+00:00:17,642 --> 00:00:22,970
+Sondeamos como en boca: primero la cara vestibular de la arcada superior.
+
+4
+00:00:23,321 --> 00:00:33,305
+En la fila de profundidad de sondaje escribimos los milímetros. Lo que no hemos medido queda en gris, con guion: nadie lo confunde con un sitio sano.
+
+5
+00:00:33,656 --> 00:00:43,616
+El margen gingival es positivo cuando hay recesión y negativo con agrandamiento. El nivel de inserción clínica se calcula solo: sondaje más margen.
+
+6
+00:00:43,972 --> 00:00:49,108
+Marcamos el sangrado y la supuración, sitio por sitio, y la placa.
+
+7
+00:00:49,458 --> 00:00:57,858
+Arriba, el sistema calcula el porcentaje de sangrado, el índice de placa de O’Leary y cuántos sitios tienen cuatro milímetros o más.
+
+8
+00:00:58,217 --> 00:01:05,033
+En los molares registramos la furca con su grado. El dieciséis tiene una furca grado dos.
+
+9
+00:01:05,382 --> 00:01:17,166
+Debajo de la tabla, el gráfico dibuja el margen en azul y la inserción en rojo. De un vistazo vemos dónde se perdió inserción: es la mejor forma de explicarle la enfermedad al paciente.
+
+10
+00:01:17,532 --> 00:01:26,676
+Volvemos a la carta dental. La movilidad se registra en el detalle de cada diente: el cuarenta y uno tiene movilidad grado dos.
+
+11
+00:01:27,027 --> 00:01:34,347
+Marcamos también la recesión del trece y la furca del dieciséis, para que se vean en el odontograma y en el PDF.
+
+12
+00:01:39,845 --> 00:01:48,413
+El cuarenta y siete tiene pronóstico reservado: bolsa periodontal en gris, como condición a observar, con el pronóstico en las notas.
+
+13
+00:01:53,330 --> 00:02:01,010
+El cuarenta y dos no tiene pronóstico: extracción indicada, con la tecla equis. Entra sola al plan.
+
+14
+00:02:01,361 --> 00:02:08,417
+En el plan, la fase higiénica: raspado y alisado radicular por cuadrante, en control de enfermedad.
+
+15
+00:02:36,755 --> 00:02:46,859
+Después, la reevaluación y, si quedan bolsas, la cirugía periodontal de acceso. La dejamos pendiente: se confirma al reevaluar.
+
+16
+00:03:06,079 --> 00:03:13,591
+Y el mantenimiento cada tres meses. Ordenamos por fase y el plan queda en la secuencia clínica correcta.
+
+17
+00:03:24,002 --> 00:03:27,410
+Reevaluación, seis semanas después.
+
+18
+00:03:29,551 --> 00:03:39,655
+En la nueva visita, el sondaje arranca vacío a propósito: se vuelve a medir. El periodontograma anterior queda en el registro de esa visita.
+
+19
+00:03:40,018 --> 00:03:52,234
+Tip: sondea una cara completa antes de pasar a la otra, como en boca. Y no te preocupes por los sitios que no mides: el porcentaje de sangrado se calcula solo sobre los sitios sondeados.

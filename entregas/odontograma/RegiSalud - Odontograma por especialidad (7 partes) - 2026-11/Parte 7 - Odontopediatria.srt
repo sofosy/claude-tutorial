@@ -1,0 +1,79 @@
+1
+00:00:00,202 --> 00:00:07,282
+Odontograma de RegiSalud. Video siete: el odontograma infantil, sin enredos.
+
+2
+00:00:08,238 --> 00:00:22,254
+Mateo tiene cuatro años. Al pulsar Nueva, la carta arranca sola en dentición temporal, porque es menor de seis. Numeración FDI: cuadrantes cinco, seis, siete y ocho.
+
+3
+00:00:22,610 --> 00:00:29,834
+Caries de la infancia temprana, con estatus condición existente: clase uno en los primeros molares superiores.
+
+4
+00:00:30,186 --> 00:00:35,202
+Y clase dos, mesio oclusal, en los primeros molares inferiores.
+
+5
+00:00:40,804 --> 00:00:48,652
+En el setenta y cuatro, la caries llega a la pulpa sin dolor espontáneo: pulpitis reversible, y la indicación en la nota.
+
+6
+00:00:52,304 --> 00:01:03,320
+En el ochenta y cuatro, necrosis y absceso con fístula: en el detalle elegimos K cero cuatro punto seis. El sistema llevará su tratamiento a la fase de urgencia.
+
+7
+00:01:12,954 --> 00:01:21,186
+La pulpotomía y la pulpectomía las agregamos al plan con su nombre: así salen en el presupuesto tal como se las explicas a los padres.
+
+8
+00:01:43,829 --> 00:01:54,005
+Después de la terapia pulpar, corona de acero cromado. En la carta es una corona metálica, planificada; en la nota, que es de acero cromado.
+
+9
+00:02:00,182 --> 00:02:04,622
+Y ionómero de vidrio en los molares superiores, con la tecla i.
+
+10
+00:02:08,794 --> 00:02:12,490
+Ahora, Sofía, de ocho años.
+
+11
+00:02:19,944 --> 00:02:29,928
+Su carta arranca en dentición mixta, porque tiene doce años o menos. Si el niño está adelantado o atrasado en el recambio, la cambiamos aquí.
+
+12
+00:02:30,284 --> 00:02:40,316
+Sellantes de fosas y fisuras en los primeros molares permanentes, recién erupcionados. En Trabajo de hoy, completados, con la tecla ese.
+
+13
+00:02:40,669 --> 00:02:46,141
+Seguimiento del recambio en Hallazgos: los centrales permanentes, en erupción.
+
+14
+00:02:51,986 --> 00:02:58,250
+Los centrales temporales tienen movilidad fisiológica: grado dos en el detalle, y la nota.
+
+15
+00:02:59,773 --> 00:03:07,813
+Los caninos permanentes aún no erupcionan: los dejamos en observación, en gris, para no olvidarlos en el próximo control.
+
+16
+00:03:10,734 --> 00:03:23,670
+Lo que hicimos hoy no queda pendiente en el plan: queda en el registro de esta visita, en azul. Si un sellante quedara para otra cita, lo marcaríamos planificado y caería en la fase de mantenimiento.
+
+17
+00:03:26,551 --> 00:03:28,855
+Seis meses después.
+
+18
+00:03:31,044 --> 00:03:41,580
+El cincuenta y uno ya se cayó. Lo marcamos ausente y anotamos que fue exfoliación fisiológica, no extracción, así no le asignamos un diagnóstico de pérdida.
+
+19
+00:03:41,932 --> 00:03:47,620
+La comparación muestra el recambio: los padres ven qué cambió desde la última visita.
+
+20
+00:03:47,980 --> 00:04:01,156
+Tip: revisa la dentición antes de marcar el primer diente, no a mitad del odontograma. Y anota la rizólisis de cada temporal con terapia pulpar: decide si vale la pena tratarlo o esperar el recambio.

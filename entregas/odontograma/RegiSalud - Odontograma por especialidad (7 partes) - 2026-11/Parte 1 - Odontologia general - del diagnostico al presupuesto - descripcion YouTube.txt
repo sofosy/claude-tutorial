@@ -1,0 +1,66 @@
+TÍTULO
+============================================================
+Odontograma · Parte 1: del diagnóstico al presupuesto
+
+DESCRIPCIÓN
+============================================================
+Primera parte de la serie del Odontograma de RegiSalud, para odontología general: la carta con sus dos capas (Hallazgos y Trabajo de hoy), los estatus por color, los atajos de teclado, el diagnóstico CIE-10 de cada hallazgo, el plan de tratamiento por fases con su costo y, en la cita siguiente, cómo lo planificado pasa a realizado sin volver a marcar la boca.
+
+⏱️ CAPÍTULOS
+00:00  Las dos capas de la carta
+00:35  Diagnóstico: lo que trae la paciente
+02:14  Lo que vamos a hacer
+02:44  Plan de tratamiento y presupuesto
+03:54  Segunda cita
+04:41  Tip
+
+📋 EN ESTE VIDEO APRENDERÁS
+• Separar lo que el paciente ya trae (Hallazgos) de lo que se le va a hacer (Trabajo de hoy)
+• Marcar con los atajos de teclado y elegir el CIE-10 de cada hallazgo
+• Armar el plan de tratamiento por fases con su costo
+• Pasar lo planificado a realizado en la cita siguiente
+
+⚠️ ERRORES COMUNES
+• Marcar el plan en la capa Hallazgos: el plan se llena de patologías
+• Dejar la caries sin su CIE-10: la línea del plan nace sin diagnóstico
+• Volver a marcar la boca en la cita siguiente: Nueva ya la trae
+
+🏷️ ETIQUETAS
+RegiSalud, odontograma, odontología, historia clínica electrónica, plan de tratamiento, República Dominicana, tutorial, software clínico
+
+—
+Duración: 04:55
+
+TRANSCRIPCIÓN
+============================================================
+Odontograma de RegiSalud. Video uno: del diagnóstico al presupuesto en una sola consulta.
+Esta es la primera visita de Carolina, de treinta y cuatro años. Abrimos su historia clínica, en la pestaña Odontograma, y pulsamos Nueva.
+Como es adulta, la carta arranca sola en dentición permanente, con la numeración FDI.
+La carta tiene dos capas. Hallazgos es cómo llega la paciente. Trabajo de hoy es lo que hacemos o planificamos en esta visita. Empezamos por el diagnóstico.
+Primero, el trabajo previo. Elegimos el estatus Existente, de otro profesional.
+Con la tecla eme elegimos la amalgama, y tocamos la cara oclusal del cuarenta y seis. Queda en verde, para no confundirla con una patología.
+Con la tecla o, corona de metal porcelana en el veintiuno. Es un hallazgo de diente completo: basta tocar cualquier superficie.
+Ahora lo patológico, en rojo. Estatus Condición existente, con la tecla uno.
+El treinta y seis está ausente. Tecla a, y tocamos el diente.
+Diente ausente no asigna la causa por su cuenta. En el detalle del diente elegimos K cero ocho punto uno, pérdida por extracción. Si fuera agenesia, sería K cero cero punto cero.
+Caries clase dos en el quince. Tocamos oclusal y mesial, y el sistema las une en una sola lesión eme o: una sola línea, no dos.
+Una caries puede ser de esmalte o de dentina: en el detalle del diente elegimos su código. K cero dos punto uno, caries de la dentina.
+Con la tecla ce, caries clase uno en la oclusal del diecisiete.
+El cuarenta y ocho es un resto radicular, tecla erre. Y con la equis, extracción indicada.
+Fíjense: extracción indicada queda siempre en naranja, como planificada, aunque el estatus activo sea el rojo. El sistema no deja guardar una contradicción.
+Ahora el plan. Cambiamos a la capa Trabajo de hoy: lo que trae la paciente se ve atenuado debajo.
+Estatus Tratamiento planificado. Con la erre, resina en oclusal y mesial del quince, y en la oclusal del diecisiete. Quedan en naranja.
+En el espacio del treinta y seis planificamos un implante, con la tecla eme. Donde falta un diente, el sistema solo acepta lo que cabe ahí, como un implante o un póntico.
+Vamos al plan de tratamiento. Todo lo planificado ya entró, con su diente, sus superficies y el diagnóstico de lo que trata: la resina del quince lleva la caries de la dentina.
+Y cada línea trae su fase: las resinas y la extracción en control de enfermedad; el implante, en rehabilitación.
+La profilaxis no se dibuja en un diente: la agregamos al plan como procedimiento, con su fase y su costo.
+Ponemos el costo de cada procedimiento.
+Ordenamos por fase. Arriba vemos cuánto cuesta cada etapa y abajo, el total. Este es el presupuesto que la paciente se lleva.
+Con un clic en la impresora, descargamos la carta para explicarle a la paciente qué tiene y qué le vamos a hacer.
+Segunda cita. Una semana después.
+Pulsamos Nueva. No volvemos a marcar nada: el odontograma trae la boca como quedó y, en Trabajo de hoy, lo que quedó pendiente.
+Hoy hicimos la resina del quince. En el detalle del diente la cambiamos de planificado a completado: pasa a azul.
+El plan se entera solo.
+Y funciona al revés: si completamos la línea del diecisiete en el plan, el hallazgo pasa a realizado en la carta.
+En Comparación vemos la visita anterior al lado de hoy: lo nuevo, lo resuelto y los cambios de estado. Es la evolución de la paciente en una sola pantalla.
+Tip: diagnostica en Hallazgos y planifica en Trabajo de hoy. Con las letras de Más usados y los números de estatus, un odontograma de primera vez se marca en menos de dos minutos.

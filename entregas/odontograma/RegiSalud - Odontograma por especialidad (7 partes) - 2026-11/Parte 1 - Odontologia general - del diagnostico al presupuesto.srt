@@ -1,0 +1,123 @@
+1
+00:00:00,202 --> 00:00:07,570
+Odontograma de RegiSalud. Video uno: del diagnóstico al presupuesto en una sola consulta.
+
+2
+00:00:08,526 --> 00:00:18,246
+Esta es la primera visita de Carolina, de treinta y cuatro años. Abrimos su historia clínica, en la pestaña Odontograma, y pulsamos Nueva.
+
+3
+00:00:18,598 --> 00:00:24,766
+Como es adulta, la carta arranca sola en dentición permanente, con la numeración FDI.
+
+4
+00:00:25,129 --> 00:00:37,465
+La carta tiene dos capas. Hallazgos es cómo llega la paciente. Trabajo de hoy es lo que hacemos o planificamos en esta visita. Empezamos por el diagnóstico.
+
+5
+00:00:37,822 --> 00:00:44,662
+Primero, el trabajo previo. Elegimos el estatus Existente, de otro profesional.
+
+6
+00:00:45,018 --> 00:00:54,882
+Con la tecla eme elegimos la amalgama, y tocamos la cara oclusal del cuarenta y seis. Queda en verde, para no confundirla con una patología.
+
+7
+00:00:55,232 --> 00:01:04,376
+Con la tecla o, corona de metal porcelana en el veintiuno. Es un hallazgo de diente completo: basta tocar cualquier superficie.
+
+8
+00:01:04,726 --> 00:01:11,518
+Ahora lo patológico, en rojo. Estatus Condición existente, con la tecla uno.
+
+9
+00:01:11,868 --> 00:01:17,532
+El treinta y seis está ausente. Tecla a, y tocamos el diente.
+
+10
+00:01:17,882 --> 00:01:31,130
+Diente ausente no asigna la causa por su cuenta. En el detalle del diente elegimos K cero ocho punto uno, pérdida por extracción. Si fuera agenesia, sería K cero cero punto cero.
+
+11
+00:01:31,481 --> 00:01:41,849
+Caries clase dos en el quince. Tocamos oclusal y mesial, y el sistema las une en una sola lesión eme o: una sola línea, no dos.
+
+12
+00:01:42,205 --> 00:01:51,853
+Una caries puede ser de esmalte o de dentina: en el detalle del diente elegimos su código. K cero dos punto uno, caries de la dentina.
+
+13
+00:01:52,203 --> 00:01:57,195
+Con la tecla ce, caries clase uno en la oclusal del diecisiete.
+
+14
+00:01:57,548 --> 00:02:04,676
+El cuarenta y ocho es un resto radicular, tecla erre. Y con la equis, extracción indicada.
+
+15
+00:02:05,029 --> 00:02:15,781
+Fíjense: extracción indicada queda siempre en naranja, como planificada, aunque el estatus activo sea el rojo. El sistema no deja guardar una contradicción.
+
+16
+00:02:16,244 --> 00:02:23,612
+Ahora el plan. Cambiamos a la capa Trabajo de hoy: lo que trae la paciente se ve atenuado debajo.
+
+17
+00:02:23,963 --> 00:02:34,283
+Estatus Tratamiento planificado. Con la erre, resina en oclusal y mesial del quince, y en la oclusal del diecisiete. Quedan en naranja.
+
+18
+00:02:34,635 --> 00:02:46,299
+En el espacio del treinta y seis planificamos un implante, con la tecla eme. Donde falta un diente, el sistema solo acepta lo que cabe ahí, como un implante o un póntico.
+
+19
+00:02:46,652 --> 00:02:58,028
+Vamos al plan de tratamiento. Todo lo planificado ya entró, con su diente, sus superficies y el diagnóstico de lo que trata: la resina del quince lleva la caries de la dentina.
+
+20
+00:02:58,378 --> 00:03:05,746
+Y cada línea trae su fase: las resinas y la extracción en control de enfermedad; el implante, en rehabilitación.
+
+21
+00:03:06,198 --> 00:03:13,374
+La profilaxis no se dibuja en un diente: la agregamos al plan como procedimiento, con su fase y su costo.
+
+22
+00:03:18,162 --> 00:03:21,354
+Ponemos el costo de cada procedimiento.
+
+23
+00:03:36,553 --> 00:03:46,345
+Ordenamos por fase. Arriba vemos cuánto cuesta cada etapa y abajo, el total. Este es el presupuesto que la paciente se lleva.
+
+24
+00:03:46,707 --> 00:03:53,331
+Con un clic en la impresora, descargamos la carta para explicarle a la paciente qué tiene y qué le vamos a hacer.
+
+25
+00:03:56,191 --> 00:04:00,439
+Segunda cita. Una semana después.
+
+26
+00:04:02,618 --> 00:04:11,786
+Pulsamos Nueva. No volvemos a marcar nada: el odontograma trae la boca como quedó y, en Trabajo de hoy, lo que quedó pendiente.
+
+27
+00:04:12,141 --> 00:04:20,277
+Hoy hicimos la resina del quince. En el detalle del diente la cambiamos de planificado a completado: pasa a azul.
+
+28
+00:04:20,627 --> 00:04:22,955
+El plan se entera solo.
+
+29
+00:04:23,306 --> 00:04:30,866
+Y funciona al revés: si completamos la línea del diecisiete en el plan, el hallazgo pasa a realizado en la carta.
+
+30
+00:04:31,227 --> 00:04:41,403
+En Comparación vemos la visita anterior al lado de hoy: lo nuevo, lo resuelto y los cambios de estado. Es la evolución de la paciente en una sola pantalla.
+
+31
+00:04:43,052 --> 00:04:54,740
+Tip: diagnostica en Hallazgos y planifica en Trabajo de hoy. Con las letras de Más usados y los números de estatus, un odontograma de primera vez se marca en menos de dos minutos.

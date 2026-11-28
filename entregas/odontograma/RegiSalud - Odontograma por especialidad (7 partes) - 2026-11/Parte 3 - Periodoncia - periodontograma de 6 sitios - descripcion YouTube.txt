@@ -1,0 +1,54 @@
+TÍTULO
+============================================================
+Odontograma · Parte 3: periodoncia
+
+DESCRIPCIÓN
+============================================================
+Tercera parte de la serie del Odontograma de RegiSalud: el periodontograma de seis sitios (sondaje, margen gingival, nivel de inserción, sangrado, supuración y placa), la furca y la movilidad, los dientes de pronóstico reservado y el plan por fases: higiénica, quirúrgica y mantenimiento.
+
+⏱️ CAPÍTULOS
+00:00  El periodontograma
+00:56  Furcas y gráfico
+01:15  Movilidad, recesión y pronóstico
+01:59  Plan por fases
+03:22  Reevaluación
+03:38  Tip
+
+📋 EN ESTE VIDEO APRENDERÁS
+• Sondear por cara y leer el sangrado, la placa de O’Leary y los sitios de 4 mm o más
+• Registrar la furca, la movilidad y la recesión
+• Dejar un diente con pronóstico reservado en observación
+• Ordenar el plan en fase higiénica, quirúrgica y de mantenimiento
+
+⚠️ ERRORES COMUNES
+• Esperar que el sondaje se copie a la visita siguiente: en la reevaluación se vuelve a medir
+• Extraer de entrada un diente de pronóstico reservado en vez de reevaluarlo
+• Mezclar las fases: el plan se ordena solo con «Ordenar por fase»
+
+🏷️ ETIQUETAS
+RegiSalud, odontograma, odontología, historia clínica electrónica, plan de tratamiento, República Dominicana, tutorial, software clínico
+
+—
+Duración: 03:53
+
+TRANSCRIPCIÓN
+============================================================
+Odontograma de RegiSalud. Video tres: el periodontograma de seis sitios, en minutos.
+Rafael consulta por sangrado de encías y dientes flojos. Abrimos su odontograma y vamos directo a la pestaña Periodontal.
+Sondeamos como en boca: primero la cara vestibular de la arcada superior.
+En la fila de profundidad de sondaje escribimos los milímetros. Lo que no hemos medido queda en gris, con guion: nadie lo confunde con un sitio sano.
+El margen gingival es positivo cuando hay recesión y negativo con agrandamiento. El nivel de inserción clínica se calcula solo: sondaje más margen.
+Marcamos el sangrado y la supuración, sitio por sitio, y la placa.
+Arriba, el sistema calcula el porcentaje de sangrado, el índice de placa de O’Leary y cuántos sitios tienen cuatro milímetros o más.
+En los molares registramos la furca con su grado. El dieciséis tiene una furca grado dos.
+Debajo de la tabla, el gráfico dibuja el margen en azul y la inserción en rojo. De un vistazo vemos dónde se perdió inserción: es la mejor forma de explicarle la enfermedad al paciente.
+Volvemos a la carta dental. La movilidad se registra en el detalle de cada diente: el cuarenta y uno tiene movilidad grado dos.
+Marcamos también la recesión del trece y la furca del dieciséis, para que se vean en el odontograma y en el PDF.
+El cuarenta y siete tiene pronóstico reservado: bolsa periodontal en gris, como condición a observar, con el pronóstico en las notas.
+El cuarenta y dos no tiene pronóstico: extracción indicada, con la tecla equis. Entra sola al plan.
+En el plan, la fase higiénica: raspado y alisado radicular por cuadrante, en control de enfermedad.
+Después, la reevaluación y, si quedan bolsas, la cirugía periodontal de acceso. La dejamos pendiente: se confirma al reevaluar.
+Y el mantenimiento cada tres meses. Ordenamos por fase y el plan queda en la secuencia clínica correcta.
+Reevaluación, seis semanas después.
+En la nueva visita, el sondaje arranca vacío a propósito: se vuelve a medir. El periodontograma anterior queda en el registro de esa visita.
+Tip: sondea una cara completa antes de pasar a la otra, como en boca. Y no te preocupes por los sitios que no mides: el porcentaje de sangrado se calcula solo sobre los sitios sondeados.

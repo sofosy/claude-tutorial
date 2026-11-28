@@ -1,0 +1,52 @@
+TÍTULO
+============================================================
+Odontograma · Parte 6: implantes y cirugía oral
+
+DESCRIPCIÓN
+============================================================
+Sexta parte de la serie del Odontograma de RegiSalud: ausencias, restos radiculares y terceros molares retenidos, exodoncias simples y quirúrgicas, regeneración ósea, y el implante desde la fase quirúrgica hasta la protésica (pilar y corona sobre implante).
+
+⏱️ CAPÍTULOS
+00:00  Lo que trae el paciente
+00:47  Exodoncias y regeneración
+01:26  El día de la cirugía
+02:14  La fase protésica
+02:48  Tip
+
+📋 EN ESTE VIDEO APRENDERÁS
+• Registrar ausencias, restos radiculares y terceros molares con su CIE-10
+• Planificar exodoncias simples y quirúrgicas y la regeneración ósea
+• Colocar el implante y dejar planificada la fase protésica
+• Completar el pilar y la corona sobre implante
+
+⚠️ ERRORES COMUNES
+• Marcar la extracción como realizada en la consulta: el diente desaparece de la boca
+• No nombrar la exodoncia quirúrgica como tal en el plan
+• Olvidar planificar el pilar y la corona después del implante
+
+🏷️ ETIQUETAS
+RegiSalud, odontograma, odontología, historia clínica electrónica, plan de tratamiento, República Dominicana, tutorial, software clínico
+
+—
+Duración: 03:04
+
+TRANSCRIPCIÓN
+============================================================
+Odontograma de RegiSalud. Video seis: del resto radicular al implante cargado.
+Pedro viene referido para extracción e implante. Con estatus condición existente, el treinta y seis es un resto radicular: tecla erre.
+El cuarenta y seis se perdió hace años: ausente, por extracción.
+Terceros molares. El treinta y ocho está retenido: en el detalle elegimos su código, K cero uno punto cero, dientes incluidos.
+El cuarenta y ocho está semirretenido: su código, dientes impactados, se asigna solo. La clasificación y la relación con el conducto dentario van en las notas.
+Las exodoncias quedan indicadas, en naranja, con la tecla equis.
+En el plan nombramos cada exodoncia como lo que es: simple o quirúrgica. Así la cita se agenda con el tiempo correcto.
+La regeneración ósea la agregamos como procedimiento propio, en el diente donde irá el implante.
+Una semana después: el día de la cirugía.
+Pulsamos Nueva y vamos a Trabajo de hoy, con estatus completado: extracción realizada del treinta y seis y del cuarenta y ocho.
+La técnica quirúrgica, en la nota del diente.
+En el cuarenta y seis colocamos el implante, con la tecla eme: fase quirúrgica completada. Diámetro, longitud y torque quedan en las notas.
+La fase protésica la dejamos planificada: pilar y corona sobre implante, para dentro de tres o cuatro meses.
+Cuatro meses después: la fase protésica.
+En Hallazgos, el implante ya ocupa el lugar del diente ausente, y el treinta y seis y el cuarenta y ocho aparecen extraídos. La boca se actualiza sola.
+Cargamos el implante: en Trabajo de hoy pasamos el pilar y la corona a completados.
+La comparación muestra el recorrido: lo extraído, lo colocado y lo que cambió de estado.
+Tip: marca extracción indicada en la consulta y extracción realizada en la cirugía, nunca al revés. Si la marcas antes de tiempo, el diente desaparece de la boca del paciente aunque siga ahí.
