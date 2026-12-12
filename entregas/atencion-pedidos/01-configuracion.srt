@@ -55,169 +55,169 @@ En Personal del local se eligen las personas que pueden operar aquí;
 una lista vacía deja entrar a todo el que tenga el permiso.
 
 15
-00:00:59,720 --> 00:01:01,961
+00:00:59,716 --> 00:01:01,957
 Las estaciones son los lugares donde se prepara:
 
 16
-00:01:02,039 --> 00:01:04,257
+00:01:02,035 --> 00:01:04,252
 aquí hay dos, Cocina y Bar.
 
 17
-00:01:04,888 --> 00:01:07,600
+00:01:04,884 --> 00:01:07,596
 De cada una se elige quién la atiende y qué le llega,
 
 18
-00:01:07,715 --> 00:01:10,631
+00:01:07,710 --> 00:01:10,626
 por categorías de la carta o por artículos sueltos.
 
 19
-00:01:11,265 --> 00:01:14,786
+00:01:11,260 --> 00:01:14,781
 La Cocina recibe Entradas, Platos fuertes y Postres.
 
 20
-00:01:15,432 --> 00:01:18,409
+00:01:15,427 --> 00:01:18,405
 Si cambio a Bar, se ve que recibe las Bebidas.
 
 21
-00:01:19,054 --> 00:01:24,097
+00:01:19,049 --> 00:01:24,093
 Así, cuando el mesero envía una ronda, cada plato va solo a la estación que le toca.
 
 22
-00:01:25,452 --> 00:01:29,602
+00:01:25,447 --> 00:01:29,597
 En Menús de la carta QR se arma lo que ve el cliente desde el código de su mesa.
 
 23
-00:01:29,414 --> 00:01:32,486
+00:01:29,409 --> 00:01:32,481
 Cada menú tiene un nombre, sus categorías,
 
 24
-00:01:32,298 --> 00:01:35,494
+00:01:32,293 --> 00:01:35,489
 los días de la semana y el horario en que se sirve;
 
 25
-00:01:35,306 --> 00:01:38,935
+00:01:35,301 --> 00:01:38,930
 fuera de ese horario, el cliente lo ve como cerrado.
 
 26
-00:01:39,581 --> 00:01:42,354
+00:01:39,576 --> 00:01:42,349
 Aquí hay una sola carta, todos los días.
 
 27
-00:01:42,999 --> 00:01:45,023
+00:01:42,994 --> 00:01:45,018
 Con Añadir menú se puede crear otro,
 
 28
-00:01:45,125 --> 00:01:48,006
+00:01:45,120 --> 00:01:48,001
 por ejemplo un desayuno que solo salga por la mañana.
 
 29
-00:01:48,651 --> 00:01:52,692
+00:01:48,646 --> 00:01:52,687
 Las mismas categorías definen lo que el mesero encuentra al buscar en la carta.
 
 30
-00:01:54,040 --> 00:01:57,598
+00:01:54,035 --> 00:01:57,593
 En Opciones de los platos se definen las preguntas que el mesero y el cliente
 
 31
-00:01:57,410 --> 00:01:59,228
+00:01:57,405 --> 00:01:59,223
 responden con un toque al pedir.
 
 32
-00:01:59,860 --> 00:02:01,220
+00:01:59,855 --> 00:02:01,215
 Hay tres tipos.
 
 33
-00:02:01,853 --> 00:02:04,588
+00:02:01,848 --> 00:02:04,583
 Una alternativa, como el Término del churrasco:
 
 34
-00:02:04,630 --> 00:02:06,920
+00:02:04,625 --> 00:02:06,915
 medio, tres cuartos o bien cocido;
 
 35
-00:02:07,022 --> 00:02:10,060
+00:02:07,017 --> 00:02:10,055
 si es obligatoria, no se puede enviar sin elegirla.
 
 36
-00:02:10,705 --> 00:02:13,598
+00:02:10,700 --> 00:02:13,593
 Extras con precio, como el queso o la tocineta:
 
 37
-00:02:13,725 --> 00:02:18,260
+00:02:13,721 --> 00:02:18,256
 cada extra es un artículo del catálogo, con su precio y un máximo por plato,
 
 38
-00:02:18,266 --> 00:02:19,673
+00:02:18,262 --> 00:02:19,668
 y se cobra en la factura.
 
 39
-00:02:20,307 --> 00:02:24,299
+00:02:20,302 --> 00:02:24,294
 Y Quitar ingredientes, como la cebolla o el tomate, sin costo;
 
 40
-00:02:24,401 --> 00:02:26,570
+00:02:24,396 --> 00:02:26,566
 la cocina lo ve en rojo en el ticket.
 
 41
-00:02:27,203 --> 00:02:30,338
+00:02:27,198 --> 00:02:30,334
 Cada opción se aplica a platos o categorías de la carta.
 
 42
-00:02:30,983 --> 00:02:32,947
+00:02:30,978 --> 00:02:32,942
 Con Añadir opción se crea otra.
 
 43
-00:02:34,290 --> 00:02:36,483
+00:02:34,287 --> 00:02:36,479
 El plano se dibuja con Editar plano.
 
 44
-00:02:37,127 --> 00:02:40,454
+00:02:37,123 --> 00:02:40,450
 A la izquierda están las mesas y los obstáculos que se pueden añadir:
 
 45
-00:02:40,521 --> 00:02:45,974
+00:02:40,518 --> 00:02:45,971
 mesas cuadradas, redondas y largas, barras, columnas, paredes y puertas.
 
 46
-00:02:46,620 --> 00:02:49,561
+00:02:46,616 --> 00:02:49,557
 Al tocar un elemento se abren sus opciones junto a él.
 
 47
-00:02:50,207 --> 00:02:51,457
+00:02:50,204 --> 00:02:51,453
 Toco la Mesa 5:
 
 48
-00:02:51,571 --> 00:02:55,744
+00:02:51,567 --> 00:02:55,740
 puedo duplicarla, girarla, bloquearla para que no se mueva por accidente,
 
 49
-00:02:55,810 --> 00:02:57,689
+00:02:55,806 --> 00:02:57,685
 cambiar sus plazas o retirarla.
 
 50
-00:02:58,334 --> 00:03:01,276
+00:02:58,330 --> 00:03:01,272
 Pulso Duplicar y aparece una copia con sus sillas;
 
 51
-00:03:01,293 --> 00:03:02,351
+00:03:01,289 --> 00:03:02,347
 ahora la giro.
 
 52
-00:03:02,984 --> 00:03:04,501
+00:03:02,980 --> 00:03:04,497
 Todo esto es un borrador:
 
 53
-00:03:04,639 --> 00:03:07,206
+00:03:04,635 --> 00:03:07,203
 el equipo no lo ve hasta pulsar Publicar plano.
 
 54
-00:03:07,851 --> 00:03:10,685
+00:03:07,847 --> 00:03:10,680
 Como era solo una prueba, pulso Descartar.
 
 55
-00:03:11,318 --> 00:03:13,872
+00:03:11,314 --> 00:03:13,868
 El aviso recuerda que lo no publicado se pierde;
 
 56
-00:03:13,866 --> 00:03:16,167
+00:03:13,862 --> 00:03:16,163
 confirmo y vuelvo a la configuración.
