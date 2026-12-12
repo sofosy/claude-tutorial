@@ -1,0 +1,184 @@
+{
+  "titulo": "Atención y pedidos · Cocina, bar y entrega",
+  "_comentario": "Video 4 de la serie. Datos: seeds/atencion-pedidos/preparar.sh (Cocina: Tostones por preparar, Mofongo en preparación, Chicharrón listo; Bar: Jugo de chinola listo; mostrador Ana Pérez con todo listo).",
+  "base_url": "http://localhost:4200",
+  "sesion": {
+    "tipo": "api",
+    "url": "http://localhost:3001/api/auth/dev/login",
+    "cuerpo": {
+      "username": "admin",
+      "password": "admin"
+    },
+    "clave": "aut",
+    "extra": {
+      "__v": 2
+    },
+    "navegar": "/home"
+  },
+  "setup": {
+    "tipo": "shell",
+    "cmd": "sh seeds/atencion-pedidos/preparar.sh",
+    "guardar_en": "qr"
+  },
+  "voz": {
+    "id": "es-DO-RamonaNeural",
+    "velocidad": "+15%"
+  },
+  "musica": {
+    "archivo": "marca/musica/elevator-music-mcculloch.mp3",
+    "volumen_db": -32,
+    "ducking": true,
+    "fade_s": 2
+  },
+  "loudnorm": {
+    "lufs": -14,
+    "tp": -1.5
+  },
+  "marca_video": {
+    "entrada_s": 3,
+    "cierre_s": 3
+  },
+  "rotulo_paso": {
+    "segundos": 3.5
+  },
+  "pronunciacion": {
+    "QR": "cu erre",
+    "ITBIS": "itbís",
+    "RNC": "erre ene ce"
+  },
+  "privacidad": {
+    "permitidos": [
+      "germiva",
+      "sofosy",
+      "admin",
+      "ana pérez",
+      "pérez",
+      "luis gómez",
+      "gómez"
+    ]
+  },
+  "portada_s": 4,
+  "aprenderas": [
+    "Leer la estación: por preparar, en preparación y listos",
+    "Empezar a preparar y marcar listo cada plato",
+    "Qué significan los colores del tiempo",
+    "Registrar la entrega de un pedido para llevar"
+  ],
+  "errores_comunes": [
+    "Marcar listo sin haber empezado: se puede, pero el equipo pierde el dato de qué se está preparando",
+    "Confirmar la entrega antes de que todo esté listo: el botón espera a que no quede nada en preparación"
+  ],
+  "pasos": [
+    {
+      "id": "01-la-estacion",
+      "navegar": "/atencion-pedidos",
+      "ruta": "Atención y pedidos › Mi estación",
+      "texto_pantalla": "Mi estación · la cola de la cocina",
+      "rotulo": "La estación",
+      "capitulo": "La estación",
+      "acciones": [
+        {
+          "click": ".tabs button:has-text('Mi estación')",
+          "al_decir": "Mi estación"
+        },
+        {
+          "resaltar": ".station .segmented",
+          "durante_ms": 3000,
+          "al_decir": "Cocina"
+        },
+        {
+          "resaltar": "section.column >> nth=0",
+          "durante_ms": 3000,
+          "al_decir": "Por preparar"
+        },
+        {
+          "resaltar": "section.column >> nth=1",
+          "durante_ms": 3000,
+          "al_decir": "En preparación"
+        },
+        {
+          "resaltar": "section.column >> nth=2",
+          "durante_ms": 3000,
+          "al_decir": "Listos para servir"
+        },
+        {
+          "resaltar": ".ticket:has-text('Mofongo')",
+          "durante_ms": 5000,
+          "al_decir": "ticket"
+        }
+      ],
+      "narracion": "La cocina y el bar trabajan en Mi estación. Arriba se elige la estación; quien atiende varias cambia aquí entre Cocina y Bar. Cada plato que envía un mesero llega como un ticket y avanza por tres columnas: Por preparar, En preparación y Listos para servir. Cada ticket dice cuántos son, de qué pedido y mesa vienen, cuánto tiempo lleva y, resaltada en amarillo, la nota del mesero, como este mofongo sin cebolla."
+    },
+    {
+      "id": "02-preparar",
+      "ruta": "Mi estación › Cocina",
+      "texto_pantalla": "Empezar a preparar y Marcar listo",
+      "rotulo": "Preparar",
+      "capitulo": "Empezar y marcar listo",
+      "acciones": [
+        {
+          "click": ".ticket:has-text('Tostones') button:has-text('Empezar a preparar')",
+          "al_decir": "Empezar a preparar"
+        },
+        {
+          "click": ".ticket:has-text('Mofongo') button:has-text('Marcar listo')",
+          "al_decir": "Marcar listo"
+        },
+        {
+          "resaltar": "section.column >> nth=2",
+          "durante_ms": 4000,
+          "al_decir": "mesero lo ve"
+        },
+        {
+          "resaltar": ".station .bar .muted",
+          "durante_ms": 5000,
+          "al_decir": "ámbar"
+        },
+        {
+          "click": ".station .segmented button:has-text('Bar')",
+          "al_decir": "bar"
+        }
+      ],
+      "narracion": "El cocinero toma los Tostones y pulsa Empezar a preparar: el ticket pasa a la columna del medio. El mofongo ya salió, así que pulsa Marcar listo. El ticket pasa a Listos para servir y el mesero lo ve al instante: su mesa se pone azul en el plano. El tiempo de cada ticket se pone ámbar a los diez minutos y rojo a los veinte, para ver qué se está atrasando. En el bar todo funciona igual, con las bebidas."
+    },
+    {
+      "id": "03-entrega",
+      "ruta": "Atención y pedidos › Para entregar",
+      "texto_pantalla": "Para entregar · registrar quién recibe",
+      "rotulo": "La entrega",
+      "capitulo": "Entrega de un pedido para llevar",
+      "acciones": [
+        {
+          "click": ".tabs button:has-text('Para entregar')",
+          "al_decir": "Para entregar"
+        },
+        {
+          "click": ".queue-list button.choice:has-text('Ana Pérez')",
+          "al_decir": "Ana Pérez"
+        },
+        {
+          "resaltar": "ul.lines",
+          "durante_ms": 3500,
+          "al_decir": "Listo"
+        },
+        {
+          "escribir": {
+            "sel": "form.deliver input[name='recipient']",
+            "texto": "Ana Pérez"
+          },
+          "al_decir": "Recibido por"
+        },
+        {
+          "click": "form.deliver button",
+          "al_decir": "Confirmar entrega"
+        },
+        {
+          "resaltar": ".queue-list",
+          "durante_ms": 3500,
+          "al_decir": "sale de la lista"
+        }
+      ],
+      "narracion": "Quien entrega trabaja en Para entregar, donde aparecen los pedidos con algo listo. El pedido para llevar de Ana Pérez ya tiene todo en Listo. Cuando ella llega al mostrador, anoto su nombre en Recibido por y pulso Confirmar entrega. El pedido sale de la lista y queda a la espera del cobro, si todavía no se pagó. Si quedara algún plato en preparación, el botón seguiría apagado y avisaría que faltan artículos."
+    }
+  ]
+}

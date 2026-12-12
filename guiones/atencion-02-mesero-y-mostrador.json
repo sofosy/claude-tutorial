@@ -1,0 +1,301 @@
+{
+  "titulo": "Atención y pedidos · El mesero y el mostrador",
+  "_comentario": "Video 3 de la serie Atención y pedidos. Datos: seeds/atencion-pedidos/preparar.sh (Mesa 1 con platos listos, Mesa 4 abierta sin artículos, Mesa 5 y Mesa 6 libres).",
+  "base_url": "http://localhost:4200",
+  "sesion": {
+    "tipo": "api",
+    "url": "http://localhost:3001/api/auth/dev/login",
+    "cuerpo": {
+      "username": "admin",
+      "password": "admin"
+    },
+    "clave": "aut",
+    "extra": {
+      "__v": 2
+    },
+    "navegar": "/home"
+  },
+  "setup": {
+    "tipo": "shell",
+    "cmd": "sh seeds/atencion-pedidos/preparar.sh",
+    "guardar_en": "qr"
+  },
+  "voz": {
+    "id": "es-DO-RamonaNeural",
+    "velocidad": "+15%"
+  },
+  "musica": {
+    "archivo": "marca/musica/elevator-music-mcculloch.mp3",
+    "volumen_db": -32,
+    "ducking": true,
+    "fade_s": 2
+  },
+  "loudnorm": {
+    "lufs": -14,
+    "tp": -1.5
+  },
+  "marca_video": {
+    "entrada_s": 3,
+    "cierre_s": 3
+  },
+  "rotulo_paso": {
+    "segundos": 3.5
+  },
+  "privacidad": {
+    "permitidos": [
+      "germiva",
+      "sofosy",
+      "admin",
+      "ana pérez",
+      "pérez",
+      "luis gómez",
+      "gómez"
+    ]
+  },
+  "pronunciacion": {
+    "QR": "cu erre",
+    "ITBIS": "itbís",
+    "RNC": "erre ene ce"
+  },
+  "portada_s": 4,
+  "aprenderas": [
+    "Abrir una mesa indicando cuántas personas se sientan",
+    "Armar una ronda: buscar en la carta, cantidad, nota para la cocina, quitar antes de enviar",
+    "Marcar servido, solicitar la cuenta y cambiar la cuenta de mesa",
+    "Tomar un pedido para llevar en el mostrador"
+  ],
+  "errores_comunes": [
+    "Olvidar Enviar ronda: lo añadido no llega a la cocina hasta enviarlo",
+    "Escribir la nota en el artículo equivocado: va con el artículo que está elegido",
+    "Querer abrir una segunda cuenta en una mesa ocupada: una mesa tiene una sola cuenta abierta"
+  ],
+  "pasos": [
+    {
+      "id": "01-abrir-mesa",
+      "navegar": "/atencion-pedidos",
+      "ruta": "Atención y pedidos › Mis mesas",
+      "texto_pantalla": "Mis mesas · abrir una mesa libre",
+      "rotulo": "Abrir una mesa",
+      "capitulo": "Abrir una mesa",
+      "acciones": [
+        {
+          "click": ".tabs button:has-text('Mis mesas')",
+          "al_decir": "Mis mesas"
+        },
+        {
+          "resaltar": "section.plan",
+          "durante_ms": 3500,
+          "al_decir": "su zona"
+        },
+        {
+          "click": ".point:has-text('Mesa 5')",
+          "al_decir": "Mesa 5"
+        },
+        {
+          "click": ".open-form button[aria-label='Una persona más']",
+          "al_decir": "cuatro"
+        },
+        {
+          "click": ".open-form button[aria-label='Una persona más']",
+          "al_decir": "personas"
+        },
+        {
+          "resaltar": ".open-form small",
+          "durante_ms": 3000,
+          "al_decir": "plazas"
+        },
+        {
+          "click": ".open-form button.primary",
+          "al_decir": "Abrir pedido"
+        }
+      ],
+      "narracion": "El mesero trabaja en Mis mesas. Ve el plano con las mesas de su zona y el estado de cada una. Llega una familia y se sienta en la Mesa 5, que está libre. La toco y el panel pregunta cuántas personas se sientan: subo a cuatro personas. El sistema no deja pasar de las plazas que tiene la mesa en el plano. Pulso Abrir pedido y la mesa pasa a verde, en atención."
+    },
+    {
+      "id": "02-ronda",
+      "ruta": "Mis mesas › Añadir a la ronda",
+      "texto_pantalla": "Añadir a la ronda · buscar, cantidad, nota y enviar",
+      "rotulo": "La ronda",
+      "capitulo": "Armar y enviar la ronda",
+      "acciones": [
+        {
+          "escribir": {
+            "sel": "section.round input[type='search']",
+            "texto": "mofo"
+          },
+          "al_decir": "escribo"
+        },
+        {
+          "click": ".results button:has-text('Mofongo de chicharrón')",
+          "al_decir": "Mofongo"
+        },
+        {
+          "click": "form.add button[aria-label='Uno más']",
+          "al_decir": "dos"
+        },
+        {
+          "escribir": {
+            "sel": "form.add input[name='note']",
+            "texto": "Sin cebolla"
+          },
+          "al_decir": "Sin cebolla"
+        },
+        {
+          "click": "form.add > button",
+          "al_decir": "Añadir a la ronda"
+        },
+        {
+          "escribir": {
+            "sel": "section.round input[type='search']",
+            "texto": "jugo"
+          },
+          "al_decir": "jugos"
+        },
+        {
+          "click": ".results button:has-text('Jugo de chinola')",
+          "al_decir": "chinola"
+        },
+        {
+          "click": "form.add > button",
+          "al_decir": "también"
+        },
+        {
+          "resaltar": "ul.pending",
+          "durante_ms": 4500,
+          "al_decir": "Quitar"
+        },
+        {
+          "click": "section.round button.primary",
+          "al_decir": "Enviar ronda"
+        },
+        {
+          "resaltar": "ul.lines",
+          "durante_ms": 4000,
+          "al_decir": "Enviado"
+        }
+      ],
+      "narracion": "Ahora la ronda. En Buscar en la carta escribo parte del nombre y aparecen solo los platos de la carta del local. Elijo Mofongo de chicharrón, subo a dos y escribo una nota para la cocina: Sin cebolla. Pulso Añadir a la ronda. Busco jugos, elijo el de chinola y lo añado también. Abajo queda la ronda sin enviar; si me equivoqué, cada artículo tiene Quitar. Cuando está lista, pulso Enviar ronda: la cocina recibe el mofongo y el bar el jugo, y en la cuenta cada artículo aparece como Enviado."
+    },
+    {
+      "id": "03-servir-y-cuenta",
+      "ruta": "Mis mesas › Mesa 1",
+      "texto_pantalla": "Servido y Solicitar cuenta",
+      "rotulo": "Servir y pedir la cuenta",
+      "capitulo": "Servir y solicitar la cuenta",
+      "acciones": [
+        {
+          "click": ".panel-close button",
+          "al_decir": "Cierro"
+        },
+        {
+          "click": ".point:has-text('Mesa 1')",
+          "al_decir": "Mesa 1"
+        },
+        {
+          "resaltar": "ul.lines li:has-text('Jugo de chinola')",
+          "durante_ms": 3500,
+          "al_decir": "Listo"
+        },
+        {
+          "click": "ul.lines li:has-text('Jugo de chinola') button:has-text('Servido')",
+          "al_decir": "Servido"
+        },
+        {
+          "click": "button:has-text('Solicitar cuenta')",
+          "al_decir": "Solicitar cuenta"
+        },
+        {
+          "resaltar": ".point:has-text('Mesa 1')",
+          "durante_ms": 3500,
+          "al_decir": "naranja"
+        }
+      ],
+      "narracion": "Cierro el panel. La Mesa 1 está en azul: tiene algo listo para servir. La toco y veo que el Jugo de chinola dice Listo. Lo llevo a la mesa y pulso Servido. Cuando los clientes piden la cuenta, pulso Solicitar cuenta: la mesa se pone naranja, caja la ve en su lista y ya no se pueden añadir rondas."
+    },
+    {
+      "id": "04-cambiar-mesa",
+      "ruta": "Mis mesas › Más acciones",
+      "texto_pantalla": "Cambiar la cuenta de mesa",
+      "rotulo": "Cambiar de mesa",
+      "capitulo": "Cambiar la cuenta de mesa",
+      "acciones": [
+        {
+          "click": ".point:has-text('Mesa 4')",
+          "al_decir": "Mesa 4"
+        },
+        {
+          "click": "details.more summary",
+          "al_decir": "Más acciones"
+        },
+        {
+          "seleccionar": {
+            "sel": "select[name='moveTarget']",
+            "valor": "00000000-0000-4000-8000-000000000106"
+          },
+          "al_decir": "Mesa 6"
+        },
+        {
+          "click": "button:has-text('Cambiar de mesa')",
+          "al_decir": "Cambiar de mesa"
+        },
+        {
+          "resaltar": "section.plan",
+          "durante_ms": 4000,
+          "al_decir": "queda libre"
+        }
+      ],
+      "narracion": "A veces los clientes se mudan de mesa. La pareja de la Mesa 4 prefiere la mesa larga. Toco la Mesa 4 y abro Más acciones. En Cambiar a la mesa solo aparecen las mesas libres con plazas suficientes; elijo la Mesa 6 y pulso Cambiar de mesa. La cuenta se muda con todo lo pedido y la Mesa 4 queda libre."
+    },
+    {
+      "id": "05-mostrador",
+      "ruta": "Atención y pedidos › Mostrador",
+      "texto_pantalla": "Mostrador · pedido para llevar",
+      "rotulo": "El mostrador",
+      "capitulo": "Pedido para llevar",
+      "acciones": [
+        {
+          "click": ".tabs button:has-text('Mostrador')",
+          "al_decir": "Mostrador"
+        },
+        {
+          "escribir": {
+            "sel": "input[name='customer']",
+            "texto": "Luis Gómez"
+          },
+          "al_decir": "nombre"
+        },
+        {
+          "click": "form.row button.primary:has-text('Abrir pedido')",
+          "al_decir": "Abrir pedido"
+        },
+        {
+          "escribir": {
+            "sel": "section.round input[type='search']",
+            "texto": "bandera"
+          },
+          "al_decir": "bandera"
+        },
+        {
+          "click": ".results button:has-text('La bandera dominicana')",
+          "al_decir": "La bandera"
+        },
+        {
+          "escribir": {
+            "sel": "form.add input[name='note']",
+            "texto": "Para llevar"
+          },
+          "al_decir": "Para llevar"
+        },
+        {
+          "click": "form.add > button",
+          "al_decir": "añado"
+        },
+        {
+          "click": "section.round button.primary",
+          "al_decir": "envío"
+        }
+      ],
+      "narracion": "Para los pedidos que no van a una mesa está el Mostrador. Escribo el nombre de quien lo va a retirar, Luis Gómez, y pulso Abrir pedido. Lo demás es igual que en una mesa: busco la bandera, elijo La bandera dominicana, anoto Para llevar, lo añado y envío la ronda. Cuando esté listo, quien entrega registra que Luis lo recibió."
+    }
+  ]
+}
