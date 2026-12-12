@@ -113,7 +113,7 @@
         {
           "resaltar": "section.checkout .pay-grid",
           "durante_ms": 6000,
-          "al_decir": "Cliente"
+          "al_decir": "consumidor final"
         },
         {
           "resaltar": "section.checkout button.charge",
@@ -121,7 +121,7 @@
           "al_decir": "Cobrar"
         }
       ],
-      "narracion": "Al abrir la cuenta, el cobro está ahí mismo, sin cambiar de pantalla. Arriba está el total: subtotal, ITBIS y la propina legal, que se puede quitar si el cliente no la acepta. Por omisión sale a consumidor final. Si el cliente quiere la factura con crédito fiscal, en Cliente se busca su empresa por el RNC y se elige el comprobante. Ahí también se aplica un descuento del catálogo, y el total baja al momento; una cortesía de la casa es un descuento del cien por ciento. Cobrar, o la tecla F12, abre el pago del punto de venta: efectivo, tarjeta, transferencia o una combinación. Al terminar, la mesa queda libre en el plano."
+      "narracion": "Al abrir la cuenta, el cobro está ahí mismo, sin cambiar de pantalla. Arriba está el total: subtotal e ITBIS; si la caja cobra la propina legal, también aparece, y se puede quitar si el cliente no la acepta. Por omisión sale a consumidor final. Si el cliente quiere la factura con crédito fiscal, en Cliente se busca su empresa por el RNC y se elige el comprobante. Ahí también se aplica un descuento del catálogo, y el total baja al momento; una cortesía de la casa es un descuento del cien por ciento. Cobrar, o la tecla F12, abre el pago del punto de venta: efectivo, tarjeta, transferencia o una combinación. Al terminar, la mesa queda libre en el plano."
     },
     {
       "id": "03-supervisor",
