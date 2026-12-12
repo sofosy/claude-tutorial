@@ -4,43 +4,53 @@ Atención y pedidos · Funciones del restaurante
 
 DESCRIPCIÓN
 ============================================================
+Coordina la entrada y el plato fuerte, corrige un pedido enviado y marca productos agotados. Aprende a dividir cuentas y a reconocer cuándo se puede anular un artículo.
+
 ⏱️ CAPÍTULOS
-00:00  De qué trata
-00:19  Abrir una mesa en un paso
-00:38  Opciones de los platos
-01:13  Tiempos: retener y disparar
-01:36  Marcar un plato agotado
-01:55  Precuenta y dividir la cuenta
-02:26  Unir dos mesas
-02:47  Anular con la clave del supervisor
-
-📋 EN ESTE VIDEO APRENDERÁS
-• Abrir una mesa sin tener que indicar cuántas personas
-• Elegir las opciones de un plato, como el término de la carne
-• Guardar los platos fuertes en espera y mandarlos a cocina cuando toca
-• Marcar un plato agotado desde el salón
-• Imprimir la precuenta, dividir la cuenta y calcular partes iguales
-• Unir dos mesas en una sola cuenta
-• Anular un artículo con la clave de un supervisor
-
-⚠️ ERRORES COMUNES
-• Olvidar enviar lo que quedó en espera: la cocina no lo ve hasta pulsar «Enviar a cocina lo que espera»
-• Buscar «Añadir a la ronda» sin elegir la opción obligatoria: el botón espera a que la elijas
-• Esperar que la clave del supervisor quede guardada: se pide cada vez y no se guarda
+00:00  Presentación
+00:10  Guardar en espera
+00:25  Enviar por tiempos
+00:35  Corregir después del envío
+00:51  Conservar el historial
+01:04  Marcar un agotado
+01:17  Volver a ofrecerlo
+01:28  Partes iguales
+01:41  Dividir por artículos
+01:54  Una mesa, varias cuentas
+02:07  Anulación con motivo
+02:20  Protección de lo servido
+02:33  Cierre
 
 🏷️ ETIQUETAS
-Germiva, ERP, facturación electrónica, DGII, República Dominicana, tutorial, software de gestión
+Germiva, ERP, restaurantes, atención y pedidos, República Dominicana, punto de venta, tutorial
 
 —
-Duración: 03:18
+Duración · 02:42
 
 TRANSCRIPCIÓN
 ============================================================
-En este video de Atención y pedidos verás las funciones propias de un restaurante: abrir una mesa en un paso, las opciones y extras de los platos, retener y disparar tiempos, marcar un plato agotado, la precuenta y dividir la cuenta, unir mesas y anular con la clave del supervisor.
-En esta vista entramos como mesero. Llega una pareja y se sienta en la Mesa 5. La toco y el panel ofrece indicar cuántas personas se sientan, pero es opcional: si hay prisa, se puede dejar para después. Pulso Abrir pedido y la mesa queda en atención con un solo toque.
-Piden un Churrasco. Lo busco y lo elijo. Debajo aparecen sus opciones: el término de la carne es obligatoria, así que el botón de añadir espera a que la elija; el acompañante es opcional. Toco Tres cuartos y Tostones. Los extras se cobran aparte: un toque en más añade un queso extra, que irá en la factura con su precio. Y lo que el cliente no quiere se quita con un toque: sin cebolla. Listo, y pulso Añadir a la ronda. La cocina verá todo eso en el ticket, sin escribir notas.
-El plato fuerte no debe salir antes que la entrada. Pulso Guardar en espera: queda en la cuenta como En espera y la cocina todavía no lo ve. Ahora la entrada: busco los tostones, un toque en Tostones con queso frito lo añade, y pulso Enviar ronda, que sale de inmediato. Cuando terminan la entrada, un solo botón manda lo retenido: Enviar a cocina lo que espera.
-La cocina avisa que se acabó el pescado. Lo busco, lo elijo y pulso Marcar agotado. Desde ese momento aparece tachado y nadie lo puede pedir: ni los meseros ni los clientes desde el código cu erre. En la lista de Agotados se reactiva con un toque cuando vuelva a haber.
-Para revisar antes de pagar está Imprimir precuenta, que saca el detalle con el total; no es un comprobante fiscal. Si quieren dividir en partes iguales, pulso Partes iguales y subo a tres personas: el sistema dice cuánto paga cada uno, con el ITBIS incluido. Si prefieren pagar cada quien lo suyo, uso Dividir por artículos. Marco los tostones y pulso Separar en otra cuenta. Se crea una Cuenta separada con ese plato, lista para cobrarse aparte, y la mesa sigue con lo demás.
-Los amigos de la Mesa 6 se pasan con la pareja. Toco la Mesa 6 y abro Más acciones. En Unir con la cuenta de elijo la Mesa 5 y pulso Unir cuentas. El aviso dice qué pasa a la otra cuenta antes de hacerlo; confirmo. Todo lo pedido pasa a la Mesa 5 y la Mesa 6 queda libre para otros clientes.
-Por último, anular. Un café se pidió por error y pulso Anular. Como el mesero no es supervisor, el sistema pide el motivo y la clave de un supervisor del local. El supervisor escribe su clave, que no se guarda en ningún lado; vuelvo a pulsar Anular. El aviso repite el artículo y el motivo para revisarlos; confirmo. El café queda anulado, no se cobra, y en el historial queda quién lo aprobó.
+El grupo quiere una entrada ahora y el plato fuerte después. Vamos a coordinar ambos tiempos y resolver cambios sin perder el historial.
+
+Abre la mesa cinco. Selecciona una pechuga y elige tostones. Añádela a la ronda y pulsa Guardar en espera. El plato ya está en la cuenta, pero cocina aún no lo recibe.
+
+Elige una porción de tostones como entrada y envía esa ronda. Cuando sea el momento del plato fuerte, manda a preparar lo que quedó en espera.
+
+Nos piden cambiar el acompañante. Pulsa el lápiz junto a la pechuga que enviaste a cocina. Elige arroz blanco y escribe el motivo. Si tu perfil lo requiere, solicita la clave del supervisor.
+
+Revisa el cambio y confirma la corrección. La línea anterior queda anulada y el reemplazo vuelve a preparación. Avisa a cocina para evitar que el plato salga dos veces.
+
+Si se acaba el churrasco, abre el artículo y pulsa «Marcar agotado». Confirma el cambio. El personal y los clientes que usen el código QR verán que ya no está disponible.
+
+Cuando recibas más producto, abre Agotados y reactiva el artículo. Antes de darlo por disponible, comprueba que la estación pueda prepararlo.
+
+Para repartir el total entre varias personas, pulsa Partes iguales. Ajusta el número de personas y revisa cuánto toca a cada una. Este cálculo no crea cuentas nuevas.
+
+Para cobrar una parte por separado, selecciona Dividir por artículos. Pasa la entrada a otra cuenta y deja el plato fuerte en la principal. Confirma la separación.
+
+Con los botones de la mesa puedes pasar de una cuenta a otra. Cada cuenta conserva su propio consumo. La mesa seguirá ocupada mientras quede alguna cuenta abierta.
+
+En la mesa uno, vamos a retirar un artículo que aún no se ha servido. En «Más acciones», registra el motivo. Pulsa la papelera en la línea correcta y revisa la confirmación.
+
+Confirmamos la anulación y revisamos el resultado. Una línea servida ya no se puede editar ni anular. Tampoco se puede cancelar toda una cuenta que contenga platos servidos.
+
+Antes de modificar una cuenta, confirma la mesa, el comensal y el estado del artículo.

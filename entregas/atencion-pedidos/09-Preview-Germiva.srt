@@ -1,0 +1,56 @@
+1
+00:00:00,380 --> 00:00:04,822
+Atención y pedidos es el módulo
+de Germiva que conecta el salón,
+
+2
+00:00:04,822 --> 00:00:07,487
+la cocina y la caja de tu restaurante.
+
+3
+00:00:08,387 --> 00:00:13,592
+Abrimos la mesa cinco. Dos
+personas piden mofongo.
+
+4
+00:00:14,012 --> 00:00:18,508
+La primera lo quiere con arroz,
+queso extra y sin cebolla.
+
+5
+00:00:18,928 --> 00:00:24,050
+Para la segunda, copiamos el plato
+y volvemos a incluir la cebolla.
+
+6
+00:00:24,470 --> 00:00:28,258
+Revisamos los dos platos
+y enviamos la ronda.
+
+7
+00:00:28,678 --> 00:00:33,258
+Cocina recibe cada detalle y
+avisa cuando el plato está listo.
+
+8
+00:00:33,678 --> 00:00:37,842
+Así, el mesero sabe a
+quién servir cada plato.
+
+9
+00:00:38,262 --> 00:00:44,258
+¿Un postre? También se puede pedir
+desde la mesa con un código QR.
+
+10
+00:00:44,678 --> 00:00:48,592
+En caja, revisamos el consumo y el total.
+
+11
+00:00:49,012 --> 00:00:53,342
+Confirmamos el cobro y la
+mesa vuelve a quedar libre.
+
+12
+00:00:53,922 --> 00:00:57,195
+Conoce Germiva en germiva.com.

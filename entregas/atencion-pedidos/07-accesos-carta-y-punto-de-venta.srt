@@ -1,0 +1,167 @@
+1
+00:00:00,680 --> 00:00:04,369
+Antes de abrir el servicio,
+verifica que la empresa tenga el
+
+2
+00:00:04,369 --> 00:00:08,240
+módulo activo y que cada persona
+cuente con el acceso adecuado.
+
+3
+00:00:08,240 --> 00:00:12,050
+Después veremos cómo enviar
+productos desde el punto de venta.
+
+4
+00:00:13,370 --> 00:00:18,432
+En las preferencias de la empresa,
+localiza Punto de venta y caja.
+
+5
+00:00:18,432 --> 00:00:22,058
+Activa Atención y pedidos
+y guarda los cambios.
+
+6
+00:00:22,058 --> 00:00:24,854
+Aquí el servicio ya está habilitado.
+
+7
+00:00:24,854 --> 00:00:27,800
+Apagarlo conserva los datos del local.
+
+8
+00:00:28,620 --> 00:00:33,203
+El enlace Configurar la carta
+abre la configuración del local.
+
+9
+00:00:33,203 --> 00:00:36,841
+Elige la caja que se
+propondrá al abrir un turno.
+
+10
+00:00:36,841 --> 00:00:40,842
+Si prefieres, deja que el
+cajero elija en ese momento.
+
+11
+00:00:41,662 --> 00:00:46,406
+Si tienes permisos de catálogo,
+revisa Crear carta de ejemplo.
+
+12
+00:00:46,406 --> 00:00:50,322
+Incluye cuatro artículos
+sin control de inventario.
+
+13
+00:00:50,322 --> 00:00:53,258
+Verifica los precios antes de crearla.
+
+14
+00:00:54,078 --> 00:00:58,371
+Esta casilla permite mostrar los
+nuevos productos en la tienda
+
+15
+00:00:58,371 --> 00:01:03,140
+y en la carta que se abre con el
+código QR. Aunque descartes el menú,
+
+16
+00:01:03,140 --> 00:01:07,842
+los productos se conservan. Aquí
+cancelamos porque ya tenemos carta.
+
+17
+00:01:08,662 --> 00:01:12,933
+En Seguridad, al registrar
+una persona, asigna los roles
+
+18
+00:01:12,933 --> 00:01:17,804
+necesarios para su trabajo. Atender,
+tomar pedidos de mostrador,
+
+19
+00:01:17,804 --> 00:01:23,425
+preparar, entregar, cobrar, coordinar
+y configurar son permisos distintos.
+
+20
+00:01:24,245 --> 00:01:28,554
+En el punto de venta, abre los
+pedidos con el botón junto al
+
+21
+00:01:28,554 --> 00:01:30,532
+buscador o con la tecla F3.
+
+22
+00:01:30,532 --> 00:01:34,842
+El botón indica cuántas cuentas
+han solicitado los clientes.
+
+23
+00:01:35,662 --> 00:01:40,164
+En Por cobrar puedes filtrar
+los pedidos sin salir de caja.
+
+24
+00:01:40,164 --> 00:01:45,717
+Busca la mesa tres. Revisa los platos
+y el total antes de abrir el cobro.
+
+25
+00:01:46,537 --> 00:01:49,702
+Supongamos que la mesa
+cuatro pide un postre.
+
+26
+00:01:49,702 --> 00:01:51,836
+En la venta actual busca flan,
+
+27
+00:01:51,836 --> 00:01:55,758
+añade el artículo y abre de
+nuevo los pedidos del local.
+
+28
+00:01:56,578 --> 00:02:01,267
+En Mis mesas, selecciona la mesa
+cuatro. Pulsa Añadir la venta
+
+29
+00:02:01,267 --> 00:02:04,319
+actual a esta cuenta. Revisa el destino,
+
+30
+00:02:04,319 --> 00:02:09,008
+el producto y la cantidad antes
+de confirmar la transferencia.
+
+31
+00:02:09,828 --> 00:02:15,168
+Puedes incluir una nota para la
+estación. Cancelar conserva la venta.
+
+32
+00:02:15,168 --> 00:02:20,812
+Si eliges enviar, los artículos pasan
+al pedido y el carrito queda vacío.
+
+33
+00:02:20,812 --> 00:02:24,092
+El cobro se hace en la cuenta del cliente.
+
+34
+00:02:25,222 --> 00:02:28,114
+Ya puedes trabajar desde
+el punto de venta sin
+
+35
+00:02:28,114 --> 00:02:30,883
+perder de vista los
+pedidos del restaurante.

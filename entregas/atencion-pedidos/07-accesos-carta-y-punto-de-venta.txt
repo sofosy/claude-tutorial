@@ -1,0 +1,39 @@
+Germiva ERP · Accesos y punto de venta
+Activación, carta de ejemplo y pedidos del POS
+
+00:00  Presentación
+00:13  Activación por empresa
+00:28  Configurar la carta
+00:41  Catálogo inicial
+00:53  Visibilidad del producto
+01:08  Permisos del equipo
+01:23  Acceso desde la caja
+01:35  Buscar y revisar
+01:46  Añadir desde el POS
+01:56  Pasar la venta a una mesa
+02:09  Enviar la ronda
+02:24  Cierre
+
+Antes de abrir el servicio, verifica que la empresa tenga el módulo activo y que cada persona cuente con el acceso adecuado. Después veremos cómo enviar productos desde el punto de venta.
+
+En las preferencias de la empresa, localiza Punto de venta y caja. Activa Atención y pedidos y guarda los cambios. Aquí el servicio ya está habilitado. Apagarlo conserva los datos del local.
+
+El enlace Configurar la carta abre la configuración del local. Elige la caja que se propondrá al abrir un turno. Si prefieres, deja que el cajero elija en ese momento.
+
+Si tienes permisos de catálogo, revisa Crear carta de ejemplo. Incluye cuatro artículos sin control de inventario. Verifica los precios antes de crearla.
+
+Esta casilla permite mostrar los nuevos productos en la tienda y en la carta que se abre con el código QR. Aunque descartes el menú, los productos se conservan. Aquí cancelamos porque ya tenemos carta.
+
+En Seguridad, al registrar una persona, asigna los roles necesarios para su trabajo. Atender, tomar pedidos de mostrador, preparar, entregar, cobrar, coordinar y configurar son permisos distintos.
+
+En el punto de venta, abre los pedidos con el botón junto al buscador o con la tecla F3. El botón indica cuántas cuentas han solicitado los clientes.
+
+En Por cobrar puedes filtrar los pedidos sin salir de caja. Busca la mesa tres. Revisa los platos y el total antes de abrir el cobro.
+
+Supongamos que la mesa cuatro pide un postre. En la venta actual busca flan, añade el artículo y abre de nuevo los pedidos del local.
+
+En Mis mesas, selecciona la mesa cuatro. Pulsa Añadir la venta actual a esta cuenta. Revisa el destino, el producto y la cantidad antes de confirmar la transferencia.
+
+Puedes incluir una nota para la estación. Cancelar conserva la venta. Si eliges enviar, los artículos pasan al pedido y el carrito queda vacío. El cobro se hace en la cuenta del cliente.
+
+Ya puedes trabajar desde el punto de venta sin perder de vista los pedidos del restaurante.

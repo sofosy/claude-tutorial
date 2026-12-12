@@ -4,32 +4,44 @@ Atención y pedidos · Cocina, bar y entrega
 
 DESCRIPCIÓN
 ============================================================
+Consulta las comandas por estación. Identifica los platos pendientes, avisa cuando estén listos y confirma la entrega en sala o en el mostrador.
+
 ⏱️ CAPÍTULOS
-00:00  De qué trata
-00:13  La estación
-00:40  Empezar y marcar listo
-01:27  Entrega de un pedido para llevar
-
-📋 EN ESTE VIDEO APRENDERÁS
-• Leer la estación: por preparar, en preparación y listos
-• Empezar a preparar y marcar listo cada plato
-• Devolver a preparación lo marcado listo por error y silenciar el aviso de sonido
-• Qué significan los colores del tiempo
-• Registrar la entrega de un pedido para llevar
-
-⚠️ ERRORES COMUNES
-• Marcar listo sin haber empezado: se puede, pero el equipo pierde el dato de qué se está preparando
-• Confirmar la entrega antes de que todo esté listo: el botón espera a que no quede nada en preparación
+00:00  Presentación
+00:11  Elegir estación
+00:23  Leer la cola
+00:37  Interpretar la comanda
+00:50  Empezar y terminar
+01:02  Corregir un estado
+01:15  Tiempo y avisos
+01:28  Servir en sala
+01:42  Retiro en mostrador
+01:54  Cierre
 
 🏷️ ETIQUETAS
-Germiva, ERP, facturación electrónica, DGII, República Dominicana, tutorial, software de gestión
+Germiva, ERP, restaurantes, atención y pedidos, República Dominicana, punto de venta, tutorial
 
 —
-Duración: 01:57
+Duración · 02:04
 
 TRANSCRIPCIÓN
 ============================================================
-En este video de Atención y pedidos verás cómo la cocina y el bar reciben los platos en su estación, los empiezan y los marcan listos, y cómo se entrega un pedido para llevar.
-La cocina y el bar trabajan en Mi estación. Arriba se elige la estación; quien atiende varias cambia aquí entre Cocina y Bar. Cada plato que envía un mesero llega como un ticket y avanza por tres columnas: Por preparar, En preparación y Listos para servir. Cada ticket dice cuántos son, de qué pedido y mesa vienen, cuánto tiempo lleva y, resaltada en amarillo, la nota del mesero, como este mofongo sin cebolla.
-El cocinero toma los Tostones y pulsa Empezar a preparar: el ticket pasa a la columna del medio. El mofongo ya salió, así que pulsa Marcar listo. El ticket pasa a Listos para servir y el mesero lo ve al instante: su mesa se pone azul en el plano. Si lo marcó por error, Devolver a preparación lo regresa a la columna del medio. El tiempo de cada ticket se pone ámbar a los diez minutos y rojo a los veinte, para ver qué se está atrasando. Cuando llegan platos nuevos suena un aviso; el botón Sonido lo silencia en este equipo. Si algo se acaba, Se agotó lo quita de la carta del personal y del código cu erre al momento. Imprimir comanda saca en papel lo pendiente de la estación. En el bar todo funciona igual, con las bebidas.
-Quien entrega trabaja en Para entregar, donde aparecen los pedidos con algo listo. El pedido para llevar de Ana Pérez ya tiene todo en Listo. Cuando ella llega al mostrador, anoto su nombre en Recibido por y pulso Confirmar entrega. El pedido sale de la lista y queda a la espera del cobro, si todavía no se pagó. Si quedara algún plato en preparación, el botón seguiría apagado y avisaría que faltan artículos.
+¿Qué tienes que preparar primero? Vamos a revisar las comandas de cocina y del bar. Después veremos cómo registrar la entrega en el salón.
+
+En «Mi estación» aparecen las áreas a las que tienes acceso. Selecciona el bar para ver las bebidas pendientes. Después vuelve a cocina.
+
+A la izquierda está lo pendiente. En el centro, lo que estás preparando. A la derecha aparecen los artículos listos para servir. Cada contador indica cuántas líneas hay.
+
+Antes de cocinar, comprueba la mesa y el número de pedido. Lee las exclusiones, los extras y el término de la carne. Cocina debe recibir el churrasco sin cebolla.
+
+Cuando empieces los tostones, pulsa Empezar a preparar. Aparecen en la columna central. Para avisar a sala de que el mofongo está listo, pulsa Marcar listo.
+
+Si marcaste el plato antes de tiempo, devuélvelo a preparación. Cuando esté terminado, vuelve a marcarlo como listo. La sala verá el estado actualizado.
+
+A los diez minutos, el contador cambia de color. A los veinte, se pone rojo. Puedes activar el sonido de las nuevas comandas e imprimir las que estén pendientes.
+
+Abre Para entregar y selecciona la mesa uno. Comprueba el comensal y sus indicaciones. Marca el mofongo como servido al entregarlo. El resto del pedido mantiene su estado.
+
+Busca el pedido de Ana. Aunque ya esté listo, el aviso de pago pendiente impide entregarlo. Una vez cobrado, verifica el nombre y confirma el retiro.
+
+La comanda sigue su recorrido hasta la entrega. Mantén cada estado al día para que sala y cocina vean lo mismo.

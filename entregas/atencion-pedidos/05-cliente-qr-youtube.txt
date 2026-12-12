@@ -1,36 +1,53 @@
 TÍTULO
 ============================================================
-Atención y pedidos · El cliente pide por QR
+Atención y pedidos · Pedidos por código QR
 
 DESCRIPCIÓN
 ============================================================
+Genera y prueba el código de una mesa. Sigue la experiencia del cliente desde la carta hasta el envío y aprende a gestionar solicitudes y reseñas en el salón.
+
 ⏱️ CAPÍTULOS
-00:00  De qué trata
-00:14  El QR de cada mesa
-00:48  Lo que ve el cliente
-01:36  Reseñas y sugerencias
-01:56  Confirmar lo que llega del QR
-
-📋 EN ESTE VIDEO APRENDERÁS
-• Generar el QR de una mesa e imprimirlo
-• Qué ve y qué puede hacer el cliente en la carta
-• Confirmar o descartar lo que llega desde el QR
-• Renovar un QR cuando el impreso se pierde
-
-⚠️ ERRORES COMUNES
-• Esperar que el pedido del QR llegue solo a la cocina: el personal lo confirma primero
-• Renovar el QR sin reemplazar el impreso: el viejo deja de funcionar
+00:00  Presentación
+00:12  Códigos del local
+00:23  Comprobar el enlace
+00:39  Renovar o desactivar
+00:52  La vista del cliente
+01:03  Detalles del plato
+01:14  Enviar al personal
+01:29  Opinión del cliente
+01:42  Revisar solicitudes
+01:54  Descartar con motivo
+02:06  Reseñas y seguimiento
+02:17  Cierre
 
 🏷️ ETIQUETAS
-Germiva, ERP, facturación electrónica, DGII, República Dominicana, tutorial, software de gestión
+Germiva, ERP, restaurantes, atención y pedidos, República Dominicana, punto de venta, tutorial
 
 —
-Duración: 02:31
+Duración · 02:26
 
 TRANSCRIPCIÓN
 ============================================================
-En este video de Atención y pedidos verás cómo el cliente pide desde su teléfono con el código QR de la mesa, cómo deja una reseña o una sugerencia, y cómo el mesero confirma lo que llega.
-Cada mesa tiene su propio código. Se genera en Configuración, con Editar plano: toco la Mesa 2 y abro Código QR para clientes. Si la mesa aún no lo tiene, se pulsa Generar QR. Esta ya lo tiene: puedo abrir la carta para ver lo que verá el cliente, o pulsar Descargar QR para imprimirlo y ponerlo en la mesa. Si el impreso se pierde o se daña, Renovar crea un código nuevo. Antes avisa que el anterior dejará de funcionar. Como no hace falta, lo dejo como está y vuelvo.
-Al escanear el código, el cliente abre la carta en su teléfono, sin instalar nada y sin crear una cuenta. La página ya sabe que está en la Mesa 2. Ve solo lo que el local sirve a esa hora, con fotos y precios con ITBIS. Añade unos Tostones con queso frito y un Morir soñando. El Churrasco pregunta primero el término de la carne: elige Medio. Puede añadirle un extra, como tocineta, que muestra su precio, o tocar lo que no quiere, y pulsa Añadir al pedido. Si algo se agotó, sale marcado y no se puede pedir. Pulsa Ver pedido, revisa las cantidades y lo envía. La carta le confirma que el pedido fue recibido y que el personal lo revisará. Desde ahí vuelve a la carta por si quiere algo más.
-Al final de la carta, el cliente puede dejar una reseña o una sugerencia. Pulsa Dejar reseña, marca cinco estrellas, escribe un comentario si quiere, por ejemplo, que la atención fue muy buena y el mofongo estaba delicioso, y al final pulsa Enviar reseña. Las sugerencias funcionan igual, sin estrellas.
-Del lado del personal, todo lo que envían las mesas llega a Solicitudes QR, en el plano del mesero. Cada solicitud dice de qué mesa viene y qué pide. Confirmar pedido incorpora los artículos a la cuenta de la mesa, listos para enviarlos a la cocina. Si el pedido llegó repetido o por error, se pulsa Descartar. Las reseñas y sugerencias se leen aquí mismo y se archivan con Marcar leído. Así el cliente pide a su ritmo y el equipo mantiene el control de lo que entra a la cocina.
+Con el código QR de la mesa, los clientes pueden pedir desde su teléfono. Veamos cómo funciona la carta y cómo recibe el equipo cada solicitud.
+
+En Configuración puedes activar los códigos de todas las mesas y descargarlos juntos. Para revisar uno solo, entra en Editar plano y elige la mesa dos.
+
+Abre «Código QR para clientes». Si la mesa todavía no tiene uno, genéralo. Pulsa «Abrir carta» para verificar el enlace. Después descarga el código para colocarlo en la mesa.
+
+Renovar invalida el código impreso. Hazlo solo si puedes reemplazarlo. Cancelamos para conservar este. Desactivar deja el enlace fuera de servicio.
+
+Al escanear, comprueba el restaurante y la mesa en la cabecera. Puedes recorrer las categorías o buscar un plato. Vamos a pedir un churrasco.
+
+Elige el término y el acompañante. Agrega queso extra y quita la cebolla. Revisa el precio y el resumen antes de añadirlo al pedido.
+
+Abre el pedido. Aquí puedes cambiar las cantidades o volver a la carta. Si está correcto, envíalo. El aviso Por confirmar significa que falta la aceptación del local.
+
+Vuelve a la carta. Para dejar una reseña, selecciona las estrellas, escribe tu comentario y pulsa Enviar reseña. También puedes enviar sugerencias al equipo.
+
+De vuelta en el salón, abre «Solicitudes QR». Comprueba la mesa, el plato y sus modificaciones. Confirma el churrasco para incorporarlo al pedido.
+
+Si una solicitud se duplicó, pulsa Descartar. Escribe el motivo que verá el cliente y confirma el descarte. Esta acción no se puede deshacer.
+
+Lee las reseñas y pulsa Marcar leído para archivarlas. El cliente puede consultar el estado de su solicitud desde la misma pestaña de la carta.
+
+Antes de imprimir los códigos, prueba cada mesa y comprueba que su pedido llegue a la bandeja correcta.

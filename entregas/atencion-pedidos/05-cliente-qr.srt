@@ -1,159 +1,158 @@
 1
-00:00:03,097 --> 00:00:07,163
-En este video de Atención y pedidos verás cómo el cliente pide desde su teléfono
+00:00:00,680 --> 00:00:06,052
+Con el código QR de la mesa, los
+clientes pueden pedir desde su teléfono.
 
 2
-00:00:06,974 --> 00:00:11,487
-con el código QR de la mesa, cómo deja una reseña o una sugerencia,
+00:00:06,052 --> 00:00:11,133
+Veamos cómo funciona la carta y cómo
+recibe el equipo cada solicitud.
 
 3
-00:00:11,564 --> 00:00:13,660
-y cómo el mesero confirma lo que llega.
+00:00:12,453 --> 00:00:16,932
+En Configuración puedes activar
+los códigos de todas las mesas
 
 4
-00:00:15,002 --> 00:00:17,109
-Cada mesa tiene su propio código.
+00:00:16,932 --> 00:00:20,202
+y descargarlos juntos.
+Para revisar uno solo,
 
 5
-00:00:17,742 --> 00:00:20,478
-Se genera en Configuración, con Editar plano:
+00:00:20,202 --> 00:00:23,258
+entra en Editar plano y elige la mesa dos.
 
 6
-00:00:20,579 --> 00:00:23,919
-toco la Mesa 2 y abro Código QR para clientes.
+00:00:24,078 --> 00:00:29,531
+Abre «Código QR para clientes».
+Si la mesa todavía no tiene uno,
 
 7
-00:00:24,566 --> 00:00:27,821
-Si la mesa aún no lo tiene, se pulsa Generar QR.
+00:00:29,531 --> 00:00:34,229
+genéralo. Pulsa «Abrir carta»
+para verificar el enlace.
 
 8
-00:00:27,632 --> 00:00:29,500
-Esta ya lo tiene:
+00:00:34,229 --> 00:00:38,758
+Después descarga el código
+para colocarlo en la mesa.
 
 9
-00:00:29,311 --> 00:00:32,240
-puedo abrir la carta para ver lo que verá el cliente,
+00:00:39,578 --> 00:00:45,381
+Renovar invalida el código impreso.
+Hazlo solo si puedes reemplazarlo.
 
 10
-00:00:32,295 --> 00:00:35,525
-o pulsar Descargar QR para imprimirlo y ponerlo en la mesa.
+00:00:45,381 --> 00:00:47,997
+Cancelamos para conservar este.
 
 11
-00:00:35,338 --> 00:00:40,247
-Si el impreso se pierde o se daña, Renovar crea un código nuevo.
+00:00:47,997 --> 00:00:51,675
+Desactivar deja el enlace
+fuera de servicio.
 
 12
-00:00:40,060 --> 00:00:44,052
-Antes avisa que el anterior dejará de funcionar.
+00:00:52,495 --> 00:00:57,309
+Al escanear, comprueba el restaurante
+y la mesa en la cabecera.
 
 13
-00:00:44,698 --> 00:00:47,653
-Como no hace falta, lo dejo como está y vuelvo.
+00:00:57,309 --> 00:01:01,069
+Puedes recorrer las
+categorías o buscar un plato.
 
 14
-00:00:48,987 --> 00:00:52,509
-Al escanear el código, el cliente abre la carta en su teléfono,
+00:01:01,069 --> 00:01:03,175
+Vamos a pedir un churrasco.
 
 15
-00:00:52,624 --> 00:00:55,167
-sin instalar nada y sin crear una cuenta.
+00:01:03,995 --> 00:01:09,845
+Elige el término y el acompañante.
+Agrega queso extra y quita la cebolla.
 
 16
-00:00:55,810 --> 00:00:58,414
-La página ya sabe que está en la Mesa 2.
+00:01:09,845 --> 00:01:14,508
+Revisa el precio y el resumen
+antes de añadirlo al pedido.
 
 17
-00:00:59,058 --> 00:01:03,341
-Ve solo lo que el local sirve a esa hora, con fotos y precios con ITBIS.
+00:01:15,328 --> 00:01:21,083
+Abre el pedido. Aquí puedes cambiar
+las cantidades o volver a la carta.
 
 18
-00:01:03,987 --> 00:01:07,301
-Añade unos Tostones con queso frito y un Morir soñando.
+00:01:21,083 --> 00:01:25,079
+Si está correcto, envíalo.
+El aviso Por confirmar
 
 19
-00:01:07,936 --> 00:01:10,659
-El Churrasco pregunta primero el término de la carne:
+00:01:25,079 --> 00:01:28,675
+significa que falta la
+aceptación del local.
 
 20
-00:01:10,725 --> 00:01:11,722
-elige Medio.
+00:01:29,495 --> 00:01:34,683
+Vuelve a la carta. Para dejar una
+reseña, selecciona las estrellas,
 
 21
-00:01:12,355 --> 00:01:16,143
-Puede añadirle un extra, como tocineta, que muestra su precio,
+00:01:34,683 --> 00:01:38,117
+escribe tu comentario
+y pulsa Enviar reseña.
 
 22
-00:01:16,173 --> 00:01:19,162
-o tocar lo que no quiere, y pulsa Añadir al pedido.
+00:01:38,117 --> 00:01:41,550
+También puedes enviar
+sugerencias al equipo.
 
 23
-00:01:19,795 --> 00:01:23,185
-Si algo se agotó, sale marcado y no se puede pedir.
+00:01:42,370 --> 00:01:47,645
+De vuelta en el salón, abre
+«Solicitudes QR». Comprueba la mesa,
 
 24
-00:01:23,817 --> 00:01:27,013
-Pulsa Ver pedido, revisa las cantidades y lo envía.
+00:01:47,645 --> 00:01:50,161
+el plato y sus modificaciones.
 
 25
-00:01:27,646 --> 00:01:31,746
-La carta le confirma que el pedido fue recibido y que el personal lo revisará.
+00:01:50,161 --> 00:01:54,300
+Confirma el churrasco para
+incorporarlo al pedido.
 
 26
-00:01:32,391 --> 00:01:35,262
-Desde ahí vuelve a la carta por si quiere algo más.
+00:01:55,120 --> 00:01:58,688
+Si una solicitud se
+duplicó, pulsa Descartar.
 
 27
-00:01:36,606 --> 00:01:40,936
-Al final de la carta, el cliente puede dejar una reseña o una sugerencia.
+00:01:58,688 --> 00:02:03,496
+Escribe el motivo que verá el
+cliente y confirma el descarte.
 
 28
-00:01:41,581 --> 00:01:46,057
-Pulsa Dejar reseña, marca cinco estrellas, escribe un comentario si quiere,
+00:02:03,496 --> 00:02:06,133
+Esta acción no se puede deshacer.
 
 29
-00:01:46,109 --> 00:01:50,079
-por ejemplo, que la atención fue muy buena y el mofongo estaba delicioso,
+00:02:06,953 --> 00:02:10,794
+Lee las reseñas y pulsa Marcar
+leído para archivarlas.
 
 30
-00:01:50,048 --> 00:01:51,962
-y al final pulsa Enviar reseña.
+00:02:10,794 --> 00:02:13,796
+El cliente puede consultar el estado de su
 
 31
-00:01:52,608 --> 00:01:55,646
-Las sugerencias funcionan igual, sin estrellas.
+00:02:13,796 --> 00:02:17,008
+solicitud desde la misma
+pestaña de la carta.
 
 32
-00:01:57,010 --> 00:02:01,390
-Del lado del personal, todo lo que envían las mesas llega a Solicitudes QR,
+00:02:18,138 --> 00:02:21,361
+Antes de imprimir los
+códigos, prueba cada mesa y
 
 33
-00:02:01,201 --> 00:02:02,646
-en el plano del mesero.
-
-34
-00:02:02,457 --> 00:02:06,304
-Cada solicitud dice de qué mesa viene y qué pide.
-
-35
-00:02:06,115 --> 00:02:10,192
-Confirmar pedido incorpora los artículos a la cuenta de la mesa,
-
-36
-00:02:10,004 --> 00:02:12,486
-listos para enviarlos a la cocina.
-
-37
-00:02:13,120 --> 00:02:17,039
-Si el pedido llegó repetido o por error, se pulsa Descartar.
-
-38
-00:02:17,674 --> 00:02:21,883
-Las reseñas y sugerencias se leen aquí mismo y se archivan con Marcar leído.
-
-39
-00:02:22,516 --> 00:02:26,520
-Así el cliente pide a su ritmo y el equipo mantiene el control de lo que entra a la
-
-40
-00:02:26,332 --> 00:02:27,003
-cocina.
+00:02:21,361 --> 00:02:24,842
+comprueba que su pedido
+llegue a la bandeja correcta.

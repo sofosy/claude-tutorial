@@ -1,0 +1,131 @@
+1
+00:00:00,680 --> 00:00:04,702
+Dos mesas quieren pagar juntas
+y el mesero termina su turno.
+
+2
+00:00:04,702 --> 00:00:08,395
+Vamos a reunir el consumo,
+pasar la mesa a un compañero
+
+3
+00:00:08,395 --> 00:00:11,758
+y revisar qué hacer si
+abrimos una mesa por error.
+
+4
+00:00:13,078 --> 00:00:18,130
+En el salón, la mesa dos ya tiene
+un pedido. En la mesa seis,
+
+5
+00:00:18,130 --> 00:00:23,508
+abrimos una cuenta para una persona.
+El cliente quiere un postre.
+
+6
+00:00:24,328 --> 00:00:28,716
+Selecciona el flan de leche,
+añádelo a la ronda y envíala.
+
+7
+00:00:28,716 --> 00:00:32,508
+La cuenta que vamos a mover
+es la de la mesa seis.
+
+8
+00:00:33,328 --> 00:00:38,651
+Abre Más acciones. En Unir con la
+cuenta de, selecciona la mesa dos.
+
+9
+00:00:38,651 --> 00:00:41,583
+Comprueba también el número de pedido
+
+10
+00:00:41,583 --> 00:00:44,592
+para identificar la cuenta de destino.
+
+11
+00:00:45,412 --> 00:00:50,497
+Pulsa Unir cuentas. Antes de
+confirmar, lee qué mesa se libera
+
+12
+00:00:50,497 --> 00:00:56,550
+y cuál conserva el consumo. Si el
+destino no es el correcto, pulsa Volver.
+
+13
+00:00:57,370 --> 00:01:02,335
+Confirma la unión. El flan aparece
+ahora junto a los artículos
+
+14
+00:01:02,335 --> 00:01:07,300
+de la mesa dos. La mesa seis
+queda disponible para otro grupo.
+
+15
+00:01:08,120 --> 00:01:12,000
+Abre de nuevo la mesa dos
+y despliega Más acciones.
+
+16
+00:01:12,000 --> 00:01:15,357
+En Pasar la mesa a,
+selecciona a otro mesero
+
+17
+00:01:15,357 --> 00:01:18,342
+de la zona o a un supervisor del local.
+
+18
+00:01:19,162 --> 00:01:23,129
+Verifica el nombre y pulsa
+Transferir. El nuevo responsable
+
+19
+00:01:23,129 --> 00:01:25,707
+podrá continuar la atención de la mesa
+
+20
+00:01:25,707 --> 00:01:28,550
+con los artículos que ya se habían pedido.
+
+21
+00:01:29,370 --> 00:01:34,769
+Veamos otro caso. Por error abrimos
+la mesa seis, pero sigue vacía.
+
+22
+00:01:34,769 --> 00:01:37,787
+Si esto ocurre, entra en Más acciones
+
+23
+00:01:37,787 --> 00:01:40,883
+y explica el motivo de la cancelación.
+
+24
+00:01:41,703 --> 00:01:47,072
+Elige Cancelar pedido. Comprueba
+el número, la mesa y el motivo.
+
+25
+00:01:47,072 --> 00:01:49,550
+La cancelación es definitiva.
+
+26
+00:01:49,550 --> 00:01:54,258
+Confirma y verifica en el
+plano que la mesa quedó libre.
+
+27
+00:01:55,388 --> 00:01:58,734
+Recuerda comprobar la cuenta
+de destino al unir mesas y
+
+28
+00:01:58,734 --> 00:02:02,258
+el nombre del responsable antes
+de transferir el servicio.

@@ -1,0 +1,48 @@
+Germiva ERP · Mesero y mostrador
+Pedidos por persona y para llevar
+
+00:00  Presentación
+00:08  Ubicar la mesa
+00:20  Personas y capacidad
+00:34  Buscar en la carta
+00:46  Personalizar el plato
+00:59  Pasar al siguiente
+01:10  Repetir con cambios
+01:26  Un pedido compartido
+01:37  Revisar el borrador
+01:50  Enviar a cocina
+02:01  Servir y pedir la cuenta
+02:13  Cambio de mesa
+02:26  Para llevar
+02:37  Enviar el pedido
+02:47  Cierre
+
+Vamos a tomar una ronda para dos personas, hacer un cambio antes de enviarla y abrir un pedido para llevar.
+
+La primera pestaña reúne tus mesas o puntos de atención. Alterna las zonas, revisa la leyenda y selecciona una mesa libre. Usaremos la cinco.
+
+Indicar la cantidad de personas es opcional. Esta mesa admite cuatro. Escribe dos y pulsa Abrir pedido. Si llega alguien más, actualiza la cantidad desde la cuenta.
+
+Empezamos con el primer comensal. Puedes filtrar por categoría o escribir parte del nombre o el código del producto. Elegimos mofongo.
+
+Elige arroz blanco como acompañante. Añade queso con el signo más. Toca Cebolla para quitarla. La cruz y el texto Sin cebolla confirman la exclusión.
+
+Anota una indicación para cocina. Añadir a la ronda permite seguir con esta persona. Como ya terminó, usamos Añadir y avanzar.
+
+El segundo comensal pide el mismo plato. Pulsa el botón para copiar la preparación anterior. Se copian el acompañante, los extras y las exclusiones. La nota y la cantidad son independientes.
+
+Esta vez sí quiere cebolla. Tócala de nuevo y añade el plato. Para la bebida que van a compartir, selecciona Para compartir y toca el jugo.
+
+En Ver ronda, revisa las líneas agrupadas por persona. El lápiz edita y la papelera elimina. Vamos a quitar el jugo y cambiar el acompañante del primer plato.
+
+Comprueba el subtotal con impuestos. Todavía es un borrador. Pulsa Enviar ronda y verifica que los artículos figuren como enviados.
+
+En la mesa uno, el jugo ya está listo. Marca Servido solo después de entregarlo. Cuando te pidan la cuenta, pulsa Solicitar cuenta para avisar a caja.
+
+Si el grupo se mueve, abre su pedido y despliega Más acciones. Elige una mesa libre y confirma el cambio. Aquí pasamos de la cuatro a la seis.
+
+En Mostrador, identifica a quien retira el pedido. Escribe el nombre y pulsa Abrir pedido. No tienes que asignar una mesa.
+
+Busca una bebida y añádela a la ronda. Envía la ronda. Para entregar un pedido de mostrador tiene que estar preparado y pagado.
+
+Recuerda revisar la ronda antes de enviarla. Así cada persona recibe lo que pidió.

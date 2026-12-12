@@ -1,0 +1,39 @@
+Germiva ERP · Pedidos por QR
+La carta del cliente y la bandeja de sala
+
+00:00  Presentación
+00:12  Códigos del local
+00:23  Comprobar el enlace
+00:39  Renovar o desactivar
+00:52  La vista del cliente
+01:03  Detalles del plato
+01:14  Enviar al personal
+01:29  Opinión del cliente
+01:42  Revisar solicitudes
+01:54  Descartar con motivo
+02:06  Reseñas y seguimiento
+02:17  Cierre
+
+Con el código QR de la mesa, los clientes pueden pedir desde su teléfono. Veamos cómo funciona la carta y cómo recibe el equipo cada solicitud.
+
+En Configuración puedes activar los códigos de todas las mesas y descargarlos juntos. Para revisar uno solo, entra en Editar plano y elige la mesa dos.
+
+Abre «Código QR para clientes». Si la mesa todavía no tiene uno, genéralo. Pulsa «Abrir carta» para verificar el enlace. Después descarga el código para colocarlo en la mesa.
+
+Renovar invalida el código impreso. Hazlo solo si puedes reemplazarlo. Cancelamos para conservar este. Desactivar deja el enlace fuera de servicio.
+
+Al escanear, comprueba el restaurante y la mesa en la cabecera. Puedes recorrer las categorías o buscar un plato. Vamos a pedir un churrasco.
+
+Elige el término y el acompañante. Agrega queso extra y quita la cebolla. Revisa el precio y el resumen antes de añadirlo al pedido.
+
+Abre el pedido. Aquí puedes cambiar las cantidades o volver a la carta. Si está correcto, envíalo. El aviso Por confirmar significa que falta la aceptación del local.
+
+Vuelve a la carta. Para dejar una reseña, selecciona las estrellas, escribe tu comentario y pulsa Enviar reseña. También puedes enviar sugerencias al equipo.
+
+De vuelta en el salón, abre «Solicitudes QR». Comprueba la mesa, el plato y sus modificaciones. Confirma el churrasco para incorporarlo al pedido.
+
+Si una solicitud se duplicó, pulsa Descartar. Escribe el motivo que verá el cliente y confirma el descarte. Esta acción no se puede deshacer.
+
+Lee las reseñas y pulsa Marcar leído para archivarlas. El cliente puede consultar el estado de su solicitud desde la misma pestaña de la carta.
+
+Antes de imprimir los códigos, prueba cada mesa y comprueba que su pedido llegue a la bandeja correcta.

@@ -1,235 +1,176 @@
 1
-00:00:03,097 --> 00:00:07,235
-En este video de Atención y pedidos verás las funciones propias de un restaurante:
+00:00:00,680 --> 00:00:04,685
+El grupo quiere una entrada
+ahora y el plato fuerte después.
 
 2
-00:00:07,336 --> 00:00:11,051
-abrir una mesa en un paso, las opciones y extras de los platos,
+00:00:04,685 --> 00:00:06,917
+Vamos a coordinar ambos tiempos y
 
 3
-00:00:11,141 --> 00:00:14,215
-retener y disparar tiempos, marcar un plato agotado,
+00:00:06,917 --> 00:00:09,675
+resolver cambios sin perder el historial.
 
 4
-00:00:14,231 --> 00:00:18,743
-la precuenta y dividir la cuenta, unir mesas y anular con la clave del supervisor.
+00:00:10,995 --> 00:00:16,038
+Abre la mesa cinco. Selecciona
+una pechuga y elige tostones.
 
 5
-00:00:20,089 --> 00:00:22,054
-En esta vista entramos como mesero.
+00:00:16,038 --> 00:00:19,841
+Añádela a la ronda y
+pulsa Guardar en espera.
 
 6
-00:00:22,685 --> 00:00:25,434
-Llega una pareja y se sienta en la Mesa 5.
+00:00:19,841 --> 00:00:24,883
+El plato ya está en la cuenta,
+pero cocina aún no lo recibe.
 
 7
-00:00:26,067 --> 00:00:30,325
-La toco y el panel ofrece indicar cuántas personas se sientan, pero es opcional:
+00:00:25,703 --> 00:00:29,882
+Elige una porción de tostones
+como entrada y envía esa ronda.
 
 8
-00:00:30,439 --> 00:00:33,127
-si hay prisa, se puede dejar para después.
+00:00:29,882 --> 00:00:32,578
+Cuando sea el momento del plato fuerte,
 
 9
-00:00:33,771 --> 00:00:37,378
-Pulso Abrir pedido y la mesa queda en atención con un solo toque.
+00:00:32,578 --> 00:00:35,342
+manda a preparar lo que quedó en espera.
 
 10
-00:00:38,719 --> 00:00:40,018
-Piden un Churrasco.
+00:00:36,162 --> 00:00:40,721
+Nos piden cambiar el acompañante.
+Pulsa el lápiz junto a la
 
 11
-00:00:40,661 --> 00:00:42,142
-Lo busco y lo elijo.
+00:00:40,721 --> 00:00:46,116
+pechuga que enviaste a cocina. Elige
+arroz blanco y escribe el motivo.
 
 12
-00:00:42,776 --> 00:00:44,630
-Debajo aparecen sus opciones:
+00:00:46,116 --> 00:00:50,675
+Si tu perfil lo requiere,
+solicita la clave del supervisor.
 
 13
-00:00:44,707 --> 00:00:46,731
-el término de la carne es obligatoria,
+00:00:51,495 --> 00:00:55,921
+Revisa el cambio y confirma la
+corrección. La línea anterior
 
 14
-00:00:46,858 --> 00:00:49,474
-así que el botón de añadir espera a que la elija;
+00:00:55,921 --> 00:00:59,622
+queda anulada y el reemplazo
+vuelve a preparación.
 
 15
-00:00:49,503 --> 00:00:51,320
-el acompañante es opcional.
+00:00:59,622 --> 00:01:03,758
+Avisa a cocina para evitar
+que el plato salga dos veces.
 
 16
-00:00:51,954 --> 00:00:54,015
-Toco Tres cuartos y Tostones.
+00:01:04,578 --> 00:01:09,678
+Si se acaba el churrasco, abre el
+artículo y pulsa «Marcar agotado».
 
 17
-00:00:54,660 --> 00:00:56,320
-Los extras se cobran aparte:
+00:01:09,678 --> 00:01:13,447
+Confirma el cambio. El
+personal y los clientes que
 
 18
-00:00:56,362 --> 00:01:00,487
-un toque en más añade un queso extra, que irá en la factura con su precio.
+00:01:13,447 --> 00:01:17,217
+usen el código QR verán
+que ya no está disponible.
 
 19
-00:01:01,121 --> 00:01:03,519
-Y lo que el cliente no quiere se quita con un toque:
+00:01:18,037 --> 00:01:22,702
+Cuando recibas más producto, abre
+Agotados y reactiva el artículo.
 
 20
-00:01:03,633 --> 00:01:04,545
-sin cebolla.
+00:01:22,702 --> 00:01:27,925
+Antes de darlo por disponible, comprueba
+que la estación pueda prepararlo.
 
 21
-00:01:05,179 --> 00:01:07,540
-Listo, y pulso Añadir a la ronda.
+00:01:28,745 --> 00:01:33,857
+Para repartir el total entre varias
+personas, pulsa Partes iguales.
 
 22
-00:01:08,186 --> 00:01:11,901
-La cocina verá todo eso en el ticket, sin escribir notas.
+00:01:33,857 --> 00:01:38,518
+Ajusta el número de personas y
+revisa cuánto toca a cada una.
 
 23
-00:01:13,262 --> 00:01:15,902
-El plato fuerte no debe salir antes que la entrada.
+00:01:38,518 --> 00:01:41,300
+Este cálculo no crea cuentas nuevas.
 
 24
-00:01:16,546 --> 00:01:17,868
-Pulso Guardar en espera:
+00:01:42,120 --> 00:01:47,212
+Para cobrar una parte por separado,
+selecciona Dividir por artículos.
 
 25
-00:01:17,995 --> 00:01:21,311
-queda en la cuenta como En espera y la cocina todavía no lo ve.
+00:01:47,212 --> 00:01:50,558
+Pasa la entrada a otra
+cuenta y deja el plato
 
 26
-00:01:21,956 --> 00:01:23,001
-Ahora la entrada:
+00:01:50,558 --> 00:01:54,050
+fuerte en la principal.
+Confirma la separación.
 
 27
-00:01:23,128 --> 00:01:26,649
-busco los tostones, un toque en Tostones con queso frito lo añade,
+00:01:54,870 --> 00:01:59,286
+Con los botones de la mesa puedes
+pasar de una cuenta a otra.
 
 28
-00:01:26,727 --> 00:01:29,379
-y pulso Enviar ronda, que sale de inmediato.
+00:01:59,286 --> 00:02:02,134
+Cada cuenta conserva su propio consumo.
 
 29
-00:01:30,024 --> 00:01:33,412
-Cuando terminan la entrada, un solo botón manda lo retenido:
+00:02:02,134 --> 00:02:06,550
+La mesa seguirá ocupada mientras
+quede alguna cuenta abierta.
 
 30
-00:01:33,502 --> 00:01:35,247
-Enviar a cocina lo que espera.
+00:02:07,370 --> 00:02:12,555
+En la mesa uno, vamos a retirar un
+artículo que aún no se ha servido.
 
 31
-00:01:36,596 --> 00:01:38,934
-La cocina avisa que se acabó el pescado.
+00:02:12,555 --> 00:02:15,444
+En «Más acciones», registra el motivo.
 
 32
-00:01:39,566 --> 00:01:42,519
-Lo busco, lo elijo y pulso Marcar agotado.
+00:02:15,444 --> 00:02:20,258
+Pulsa la papelera en la línea
+correcta y revisa la confirmación.
 
 33
-00:01:43,165 --> 00:01:46,420
-Desde ese momento aparece tachado y nadie lo puede pedir:
+00:02:21,078 --> 00:02:24,722
+Confirmamos la anulación
+y revisamos el resultado.
 
 34
-00:01:46,546 --> 00:01:49,704
-ni los meseros ni los clientes desde el código cu erre.
+00:02:24,722 --> 00:02:28,365
+Una línea servida ya no se
+puede editar ni anular.
 
 35
-00:01:50,338 --> 00:01:53,871
-En la lista de Agotados se reactiva con un toque cuando vuelva a haber.
+00:02:28,365 --> 00:02:33,508
+Tampoco se puede cancelar toda una
+cuenta que contenga platos servidos.
 
 36
-00:01:55,225 --> 00:01:57,720
-Para revisar antes de pagar está Imprimir precuenta,
+00:02:34,638 --> 00:02:38,156
+Antes de modificar una
+cuenta, confirma la mesa,
 
 37
-00:01:57,834 --> 00:01:59,604
-que saca el detalle con el total;
-
-38
-00:01:59,706 --> 00:02:01,476
-no es un comprobante fiscal.
-
-39
-00:02:02,108 --> 00:02:06,716
-Si quieren dividir en partes iguales, pulso Partes iguales y subo a tres personas:
-
-40
-00:02:06,830 --> 00:02:10,508
-el sistema dice cuánto paga cada uno, con el ITBIS incluido.
-
-41
-00:02:11,141 --> 00:02:15,061
-Si prefieren pagar cada quien lo suyo, uso Dividir por artículos.
-
-42
-00:02:15,706 --> 00:02:18,540
-Marco los tostones y pulso Separar en otra cuenta.
-
-43
-00:02:19,185 --> 00:02:23,201
-Se crea una Cuenta separada con ese plato, lista para cobrarse aparte,
-
-44
-00:02:23,254 --> 00:02:25,097
-y la mesa sigue con lo demás.
-
-45
-00:02:26,462 --> 00:02:29,174
-Los amigos de la Mesa 6 se pasan con la pareja.
-
-46
-00:02:29,818 --> 00:02:32,276
-Toco la Mesa 6 y abro Más acciones.
-
-47
-00:02:32,921 --> 00:02:36,189
-En Unir con la cuenta de elijo la Mesa 5 y pulso Unir cuentas.
-
-48
-00:02:36,002 --> 00:02:40,090
-El aviso dice qué pasa a la otra cuenta antes de hacerlo;
-
-49
-00:02:39,902 --> 00:02:40,465
-confirmo.
-
-50
-00:02:40,507 --> 00:02:46,563
-Todo lo pedido pasa a la Mesa 5 y la Mesa 6 queda libre para otros clientes.
-
-51
-00:02:47,921 --> 00:02:49,570
-Por último, anular.
-
-52
-00:02:50,213 --> 00:02:52,745
-Un café se pidió por error y pulso Anular.
-
-53
-00:02:53,379 --> 00:02:55,111
-Como el mesero no es supervisor,
-
-54
-00:02:55,251 --> 00:02:58,831
-el sistema pide el motivo y la clave de un supervisor del local.
-
-55
-00:02:59,478 --> 00:03:03,180
-El supervisor escribe su clave, que no se guarda en ningún lado;
-
-56
-00:03:03,270 --> 00:03:04,689
-vuelvo a pulsar Anular.
-
-57
-00:03:05,323 --> 00:03:08,639
-El aviso repite el artículo y el motivo para revisarlos;
-
-58
-00:03:08,668 --> 00:03:09,448
-confirmo.
-
-59
-00:03:10,093 --> 00:03:14,665
-El café queda anulado, no se cobra, y en el historial queda quién lo aprobó.
+00:02:38,156 --> 00:02:40,883
+el comensal y el estado del artículo.

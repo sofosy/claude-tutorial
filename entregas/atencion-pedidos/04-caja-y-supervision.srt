@@ -1,163 +1,151 @@
 1
-00:00:03,097 --> 00:00:07,211
-En este video de Atención y pedidos verás cómo caja cobra las cuentas en el mismo
+00:00:00,680 --> 00:00:05,763
+Vamos a revisar la cuenta de una mesa
+y a cobrar un pedido de mostrador.
 
 2
-00:00:07,022 --> 00:00:10,193
-panel, con el cliente, el comprobante y el descuento;
+00:00:05,763 --> 00:00:08,967
+Después verificaremos
+quién retiró el pedido.
 
 3
-00:00:10,344 --> 00:00:12,380
-cómo el supervisor ve todo el local,
+00:00:10,287 --> 00:00:14,934
+Abre Por cobrar. Las solicitudes
+de cuenta tienen prioridad.
 
 4
-00:00:12,457 --> 00:00:16,195
-y cómo se anula un artículo o se cancela un pedido con su motivo.
+00:00:14,934 --> 00:00:18,058
+Filtra por mesas, por mostrador o vuelve
 
 5
-00:00:17,545 --> 00:00:19,208
-Caja trabaja en Por cobrar.
+00:00:18,058 --> 00:00:21,258
+a todas para ver los pedidos disponibles.
 
 6
-00:00:19,850 --> 00:00:22,262
-Ahí están todas las cuentas pendientes del local,
+00:00:22,078 --> 00:00:26,400
+Busca la mesa por su número o
+nombre. Selecciona la tres.
 
 7
-00:00:22,338 --> 00:00:25,160
-y con los filtros de arriba se ven solo las solicitadas,
+00:00:26,400 --> 00:00:30,871
+Compara las unidades de cada
+artículo con lo que se sirvió.
 
 8
-00:00:25,225 --> 00:00:27,079
-las de mesas o las de mostrador.
+00:00:30,871 --> 00:00:35,342
+Puedes imprimir la precuenta
+para revisarla con el cliente.
 
 9
-00:00:27,713 --> 00:00:29,676
-La Mesa 3 ya pidió la suya.
+00:00:36,162 --> 00:00:39,711
+Revisa el subtotal, el
+impuesto y la propina legal.
 
 10
-00:00:30,310 --> 00:00:34,361
-Al abrirla aparecen sus artículos, cuántos de cada uno y el total.
+00:00:39,711 --> 00:00:42,645
+En esta mesa se aplica la propina según la
 
 11
-00:00:35,718 --> 00:00:40,000
-Al abrir la cuenta, el cobro está ahí mismo, sin cambiar de pantalla.
+00:00:42,645 --> 00:00:45,717
+configuración del local
+y el tipo de pedido.
 
 12
-00:00:40,632 --> 00:00:41,883
-Arriba está el total:
+00:00:46,537 --> 00:00:51,193
+Antes de cobrar, comprueba a
+nombre de quién saldrá la factura.
 
 13
-00:00:42,009 --> 00:00:43,199
-subtotal e ITBIS;
+00:00:51,193 --> 00:00:55,050
+Para elegir otra persona o
+empresa, pulsa «Cambiar».
 
 14
-00:00:43,313 --> 00:00:46,327
-si la caja cobra la propina legal, también aparece,
+00:00:55,050 --> 00:00:59,633
+Selecciona el comprobante y revisa
+los descuentos disponibles.
 
 15
-00:00:46,393 --> 00:00:49,866
-y se puede quitar si el cliente no la acepta.
+00:01:00,453 --> 00:01:05,788
+Ahora busca a Ana. Es un pedido de
+mostrador. Comprueba el importe,
 
 16
-00:00:49,678 --> 00:00:52,752
-Por omisión sale a consumidor final.
+00:01:05,788 --> 00:01:10,967
+pulsa Cobrar y revisa el número
+del pedido en la ventana de pago.
 
 17
-00:00:52,564 --> 00:00:55,410
-Si el cliente quiere la factura con crédito fiscal,
+00:01:11,787 --> 00:01:17,022
+Con tarjeta o transferencia, registra
+los datos que te pide el formulario.
 
 18
-00:00:55,221 --> 00:00:58,537
-en Cliente se busca su empresa por el RNC y se elige el comprobante.
+00:01:17,022 --> 00:01:19,954
+Volvemos a efectivo, que permite calcular
 
 19
-00:00:58,349 --> 00:01:03,465
-Ahí también se aplica un descuento del catálogo, y el total baja al momento;
+00:01:19,954 --> 00:01:22,467
+el cambio con los importes rápidos.
 
 20
-00:01:03,277 --> 00:01:07,087
-una cortesía de la casa es un descuento del cien por ciento.
+00:01:23,287 --> 00:01:28,234
+Para combinar medios, escribe el
+primer importe y pulsa Agregar
 
 21
-00:01:07,734 --> 00:01:11,641
-Cobrar, o la tecla F12, abre el pago del punto de venta:
+00:01:28,234 --> 00:01:31,095
+pago parcial. El saldo se actualiza.
 
 22
-00:01:11,742 --> 00:01:15,445
-efectivo, tarjeta, transferencia o una combinación.
+00:01:31,095 --> 00:01:34,342
+Completa el resto solo cuando lo recibas.
 
 23
-00:01:16,091 --> 00:01:18,936
-Al terminar, la mesa queda libre en el plano.
+00:01:35,162 --> 00:01:40,417
+Recibimos el resto exacto. Verifica
+que el pendiente sea cero.
 
 24
-00:01:20,291 --> 00:01:24,186
-El supervisor entra en Vista del local y ve todas las mesas y los pedidos de
+00:01:40,417 --> 00:01:44,839
+Confirma una sola vez y
+espera el número de factura.
 
 25
-00:01:23,999 --> 00:01:26,506
-mostrador, sin importar quién los atiende.
+00:01:44,839 --> 00:01:47,425
+Pulsa Nueva venta para volver.
 
 26
-00:01:27,137 --> 00:01:29,946
-Los colores del plano dicen el estado de cada mesa:
+00:01:48,245 --> 00:01:52,081
+En Para entregar, localiza
+el pedido pagado de Ana.
 
 27
-00:01:30,060 --> 00:01:33,678
-libre, ocupada, con algo listo o esperando la cuenta.
+00:01:52,081 --> 00:01:57,467
+Comprueba que esté listo, escribe
+quién lo recibe y confirma la entrega.
 
 28
-00:01:34,323 --> 00:01:36,758
-Toco la Mesa 1 y abro Más acciones.
+00:01:58,287 --> 00:02:03,084
+Desde Vista del local, el responsable
+puede consultar todas las mesas.
 
 29
-00:01:37,403 --> 00:01:41,758
-Si el mesero termina su turno, el supervisor, o el propio mesero en su mesa,
+00:02:03,084 --> 00:02:06,666
+Abre los pedidos del local,
+selecciona Ver historial
 
 30
-00:01:41,835 --> 00:01:44,367
-elige otro responsable y pulsa Transferir:
+00:02:06,666 --> 00:02:09,842
+y despliega el registro
+que necesites revisar.
 
 31
-00:01:44,480 --> 00:01:46,975
-la mesa pasa a la lista de esa persona.
+00:02:10,972 --> 00:02:16,374
+Antes de cerrar, confirma que todos los
+pedidos estén pagados y entregados.
 
 32
-00:01:48,332 --> 00:01:51,552
-Cuando un plato ya enviado no se va a servir, se anula.
-
-33
-00:01:52,183 --> 00:01:55,826
-Primero escribo el motivo, por ejemplo que el cliente cambió de idea,
-
-34
-00:01:55,903 --> 00:01:57,818
-y pulso Anular en el artículo.
-
-35
-00:01:58,451 --> 00:02:00,391
-El sistema pide una confirmación:
-
-36
-00:02:00,480 --> 00:02:03,023
-al anularlo, la estación deja de prepararlo,
-
-37
-00:02:03,053 --> 00:02:06,224
-no se cobra y el motivo queda en el historial con quién lo hizo.
-
-38
-00:02:06,857 --> 00:02:09,316
-Esta vez no lo confirmo y pulso Volver.
-
-39
-00:02:09,961 --> 00:02:14,182
-Un mesero también puede anular, pero con la clave de un supervisor del local.
-
-40
-00:02:14,828 --> 00:02:17,215
-El mismo motivo sirve para Cancelar pedido,
-
-41
-00:02:17,316 --> 00:02:19,919
-que cierra la cuenta completa y libera la mesa.
+00:02:16,374 --> 00:02:20,425
+La mesa queda libre cuando se
+cierran todas sus cuentas.

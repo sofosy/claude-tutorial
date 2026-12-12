@@ -1,0 +1,45 @@
+Germiva ERP · Atención y pedidos
+De la mesa a la caja
+
+00:00  Presentación
+00:08  El salón
+00:16  Una mesa para dos
+00:25  Un plato a su gusto
+00:37  El segundo comensal
+00:47  Una sola ronda
+00:57  En cocina
+01:09  Servicio en mesa
+01:21  Carta por QR
+01:31  Confirmación en sala
+01:39  Una cuenta para dos
+01:49  En caja
+01:59  Fin del servicio
+02:09  Cierre
+
+Atención y pedidos es el módulo de Germiva que conecta el salón, la cocina y la caja de tu restaurante.
+
+En el plano del salón puedes ver qué mesas están libres, dónde hay platos listos y quién espera la cuenta.
+
+En la mesa cinco, dos personas piden mofongo. Abrimos el pedido y vemos la carta con fotos y precios.
+
+El primer comensal elige mofongo con arroz blanco. Añadimos queso y retiramos la cebolla. El resumen muestra los cambios y el precio al instante.
+
+Pulsamos «Añadir y avanzar». Para el segundo comensal, copiamos la preparación anterior y volvemos a incluir la cebolla.
+
+Antes de enviar la ronda, comprobamos que solo el primer plato diga «sin cebolla». Ahora sí, enviamos los dos a cocina.
+
+Cada comanda indica la mesa y el comensal. Cocina prepara el primero sin cebolla y lo marca como listo. Con el segundo, sigue el mismo proceso.
+
+En la pestaña «Para entregar», el mesero ve qué debe recoger y a quién servir cada plato. Al confirmar la entrega, ambos quedan registrados como servidos.
+
+En otra mesa, basta con escanear el código QR para abrir la carta, elegir un flan y enviar la solicitud desde el teléfono.
+
+El equipo revisa la solicitud antes de aceptarla. Así, cada mesa conserva su propia cuenta.
+
+Volvamos a la mesa cinco. Los dos platos figuran como servidos. Ya podemos revisar la precuenta antes de cobrar.
+
+La cuenta aparece en caja con el consumo y los impuestos. Podemos comprobar los importes, abrir el cobro y elegir cómo pagar.
+
+Recibimos el importe exacto y confirmamos. Con la cuenta pagada y los dos platos entregados, la mesa queda libre otra vez.
+
+De la primera ronda a la última cuenta. Descubre Germiva en germiva.com.
