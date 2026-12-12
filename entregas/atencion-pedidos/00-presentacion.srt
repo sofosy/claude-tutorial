@@ -1,323 +1,119 @@
 1
-00:00:03,097 --> 00:00:06,233
-Atención y pedidos organiza el servicio de un restaurante,
+00:00:03,097 --> 00:00:08,141
+Atención y pedidos es el módulo de Germiva para restaurantes, cafeterías y bares.
 
 2
-00:00:06,394 --> 00:00:08,817
-desde que el cliente se sienta hasta que paga.
+00:00:08,785 --> 00:00:11,448
+En dos minutos verás cómo funciona tu local con él:
 
 3
-00:00:09,461 --> 00:00:12,463
-Arriba están las funciones del local, una por cada rol:
+00:00:11,563 --> 00:00:15,856
+el cliente pide, la cocina prepara y la caja cobra, todo conectado.
 
 4
-00:00:12,541 --> 00:00:16,268
-el mesero atiende sus mesas, el mostrador toma pedidos para llevar,
+00:00:17,210 --> 00:00:19,367
+Todo empieza en el plano de tu salón.
 
 5
-00:00:16,393 --> 00:00:20,554
-la cocina y el bar preparan, entrega lleva los platos, caja cobra,
+00:00:20,011 --> 00:00:22,203
+Cada mesa muestra con un color cómo va:
 
 6
-00:00:20,681 --> 00:00:24,733
-el supervisor ve todo el local y quien configura arma el plano y la carta.
+00:00:22,257 --> 00:00:26,092
+libre, en atención, con platos listos o esperando la cuenta.
 
 7
-00:00:25,379 --> 00:00:27,838
-Cada persona ve solo las funciones de su rol;
+00:00:26,737 --> 00:00:29,086
+De un vistazo sabes qué pasa en el local.
 
 8
-00:00:27,890 --> 00:00:31,557
-aquí entramos como supervisora, así que las vemos todas.
+00:00:30,438 --> 00:00:32,752
+Tus clientes pueden pedir desde su mesa.
 
 9
-00:00:32,203 --> 00:00:33,816
-Este es el plano del salón:
+00:00:33,396 --> 00:00:38,101
+El cliente escanea el código QR y ve tu carta en su teléfono, con sus precios,
 
 10
-00:00:33,942 --> 00:00:37,801
-cada figura es una mesa con sus sillas, y su color dice cómo va.
+00:00:38,166 --> 00:00:39,441
+sin descargar nada.
 
 11
-00:00:38,435 --> 00:00:39,746
-Blanca está libre.
+00:00:40,074 --> 00:00:44,538
+Elige, lo envía, y el mesero lo confirma antes de pasarlo a la cocina.
 
 12
-00:00:40,378 --> 00:00:41,920
-Verde está en atención.
+00:00:45,876 --> 00:00:48,625
+El mesero trabaja desde una tableta o su teléfono:
 
 13
-00:00:42,564 --> 00:00:44,853
-Azul tiene platos listos para servir.
+00:00:48,690 --> 00:00:52,417
+abre la mesa y pide los platos de la carta con sus opciones y extras,
 
 14
-00:00:45,487 --> 00:00:47,343
-Y naranja ya pidió la cuenta.
+00:00:52,470 --> 00:00:54,881
+o toma un pedido para llevar en el mostrador.
 
 15
-00:00:47,987 --> 00:00:51,328
-La leyenda de abajo cuenta cuántas mesas hay en cada estado.
+00:00:55,524 --> 00:00:57,391
+Cada plato va solo a su estación:
 
 16
-00:00:52,701 --> 00:00:54,290
-Empecemos por el cliente.
-
-17
-00:00:54,935 --> 00:00:57,320
-Cada mesa tiene su propio código QR.
-
-18
-00:00:57,132 --> 00:01:02,247
-Al escanearlo, el cliente ve la carta en su teléfono, sin descargar nada,
-
-19
-00:01:02,060 --> 00:01:04,905
-y la página ya sabe que está en la Mesa 2.
-
-20
-00:01:04,718 --> 00:01:07,406
-Los precios incluyen el ITBIS.
-
-21
-00:01:07,218 --> 00:01:09,640
-Toca Añadir en lo que quiere:
-
-22
-00:01:09,451 --> 00:01:12,561
-un Mofongo de chicharrón y un Jugo de chinola.
-
-23
-00:01:13,195 --> 00:01:15,882
-Después revisa su pedido y lo envía al personal.
-
-24
-00:01:16,528 --> 00:01:18,674
-El pedido no pasa directo a la cocina:
-
-25
-00:01:18,727 --> 00:01:20,569
-el mesero lo confirma primero.
-
-26
-00:01:21,203 --> 00:01:25,509
-Desde la carta también puede dejar una reseña de una a cinco estrellas o enviar una
-
-27
-00:01:25,320 --> 00:01:26,173
-sugerencia.
-
-28
-00:01:27,535 --> 00:01:29,014
-Volvemos al personal.
-
-29
-00:01:29,658 --> 00:01:32,310
-El mesero ve el aviso en Solicitudes QR.
-
-30
-00:01:32,122 --> 00:01:35,100
-Lo abre y revisa lo que pidió la mesa.
-
-31
-00:01:34,912 --> 00:01:38,650
-Pulsa Confirmar pedido y los platos pasan a preparación.
-
-32
-00:01:38,463 --> 00:01:45,100
-Si el cliente llega sin usar el QR, el mesero toca una mesa libre, como la Mesa 5,
-
-33
-00:01:44,912 --> 00:01:49,593
-puede indicar cuántas personas se sientan, aunque es opcional, y abre el pedido.
-
-34
-00:01:49,405 --> 00:01:53,300
-Toca una categoría de la carta, como Platos fuertes,
-
-35
-00:01:53,112 --> 00:01:56,211
-y con un toque en el Sancocho lo añade a la ronda;
-
-36
-00:01:56,023 --> 00:01:57,986
-otro toque suma uno más.
-
-37
-00:01:57,798 --> 00:02:03,239
-Debajo puede dejar una nota para la cocina, por ejemplo, sin cilantro.
-
-38
-00:02:03,885 --> 00:02:08,228
-Cuando la ronda está completa, con Enviar ronda, cada plato va a su estación:
-
-39
-00:02:08,318 --> 00:02:10,896
+00:00:57,481 --> 00:01:00,048
 la comida a la cocina y las bebidas al bar.
 
-40
-00:02:12,250 --> 00:02:16,352
-En la cocina, cada estación ve solo lo que le toca, en tres columnas:
+17
+00:01:01,408 --> 00:01:05,871
+En la cocina y el bar, cada estación ve sus pedidos en pantalla, por preparar,
 
-41
-00:02:16,393 --> 00:02:19,346
-por preparar, en preparación y listos para servir.
+18
+00:01:05,948 --> 00:01:10,218
+en preparación y listos, con el tiempo de cada uno para que nada se atrase.
 
-42
-00:02:19,990 --> 00:02:22,835
-La nota del mesero sale resaltada en el ticket.
+19
+00:01:10,862 --> 00:01:12,331
+Sin comandas de papel.
 
-43
-00:02:23,481 --> 00:02:27,786
-El cocinero pulsa Empezar a preparar y, cuando el plato sale, Marcar listo.
+20
+00:01:13,700 --> 00:01:16,871
+Cuando el cliente pide la cuenta, caja la cobra ahí mismo:
 
-44
-00:02:28,420 --> 00:02:32,401
-El tiempo de cada ticket se pone ámbar a los diez minutos y rojo a los veinte,
+21
+00:01:16,972 --> 00:01:20,989
+con efectivo, tarjeta o transferencia, con su descuento si aplica,
 
-45
-00:02:32,369 --> 00:02:34,804
-para ver de un vistazo qué se está atrasando.
-
-46
-00:02:35,437 --> 00:02:39,599
-Cuando llegan platos nuevos suena un aviso, y si alguien marcó listo por error,
-
-47
-00:02:39,712 --> 00:02:41,168
-lo devuelve a preparación.
-
-48
-00:02:41,814 --> 00:02:44,321
-El bar trabaja igual, con las bebidas.
-
-49
-00:02:45,687 --> 00:02:47,975
-Lo que está listo aparece en Para entregar.
-
-50
-00:02:48,608 --> 00:02:52,322
-En una mesa, quien sirve lleva el plato y lo marca como Servido.
-
-51
-00:02:52,955 --> 00:02:56,441
-En un pedido para llevar, como el de Ana Pérez en el mostrador,
-
-52
-00:02:56,579 --> 00:03:01,127
-se comprueba que esté todo listo, se anota quién lo recibe y se confirma la entrega.
-
-53
-00:03:01,760 --> 00:03:05,510
-Si todavía queda algo en preparación, el botón no se habilita.
-
-54
-00:03:06,859 --> 00:03:08,543
-Caja ve las cuentas del local.
-
-55
-00:03:09,188 --> 00:03:11,007
-La Mesa 3 pidió la cuenta.
-
-56
-00:03:11,651 --> 00:03:16,344
-Al abrirla se ven sus artículos y en qué quedó cada uno, y debajo, el cobro:
-
-57
-00:03:16,375 --> 00:03:20,016
-el cliente, el comprobante y un descuento si la casa lo aplica.
-
-58
-00:03:20,650 --> 00:03:25,294
-Cobrar abre el pago del punto de venta, con efectivo, tarjeta o transferencia,
-
-59
-00:03:25,371 --> 00:03:27,239
+22
+00:01:20,983 --> 00:01:22,801
 y emite el comprobante fiscal.
 
-60
-00:03:27,883 --> 00:03:32,165
-También desde el punto de venta, el botón Mesas abre el plano para cobrar una mesa,
+23
+00:01:24,168 --> 00:01:27,087
+El supervisor ve todas las mesas y pedidos del local,
 
-61
-00:03:32,231 --> 00:03:34,569
-y Para llevar manda un pedido a la cocina.
+24
+00:01:27,164 --> 00:01:30,637
+y lo que se anula o se cancela queda en el historial con su motivo.
 
-62
-00:03:35,927 --> 00:03:40,367
-En Mis mesas, cada cuenta trae además lo que un restaurante usa a diario.
+25
+00:01:31,974 --> 00:01:34,034
+Y tú decides cómo trabaja tu local:
 
-63
-00:03:41,010 --> 00:03:44,592
-Al tocar la Mesa 1 aparecen la precuenta para revisar antes de pagar,
+26
+00:01:34,136 --> 00:01:38,721
+dibujas el plano, armas la carta por horario y defines las opciones y los extras de
 
-64
-00:03:44,621 --> 00:03:47,901
-dividir la cuenta por artículos y calcular partes iguales.
+27
+00:01:38,532 --> 00:01:39,396
+cada plato.
 
-65
-00:03:48,546 --> 00:03:53,129
-Al pedir, el mesero elige las opciones de cada plato, como el término de la carne,
+28
+00:01:40,763 --> 00:01:42,086
+Atención y pedidos:
 
-66
-00:03:53,100 --> 00:03:56,935
-puede guardar los platos fuertes en espera y mandarlos a cocina cuando toca,
+29
+00:01:42,152 --> 00:01:45,999
+tu restaurante, de la mesa a la caja, en un solo sistema.
 
-67
-00:03:56,927 --> 00:03:59,628
-y marcar un plato agotado para que nadie lo pida.
-
-68
-00:04:00,260 --> 00:04:02,731
-También puede unir dos mesas en una sola cuenta,
-
-69
-00:04:02,822 --> 00:04:05,908
-un compañero de la misma zona puede ayudarle con sus mesas,
-
-70
-00:04:05,938 --> 00:04:09,520
-y para anular un artículo necesita la clave de un supervisor.
-
-71
-00:04:10,153 --> 00:04:13,795
-Todo esto se ve paso a paso en el video Funciones del restaurante.
-
-72
-00:04:15,147 --> 00:04:17,230
-El supervisor ve todo el local.
-
-73
-00:04:17,875 --> 00:04:20,079
-Al tocar la cuenta de mesa de la Mesa 4,
-
-74
-00:04:20,230 --> 00:04:23,763
-en Más acciones puede cambiarla a otra mesa cuando los clientes se mudan,
-
-75
-00:04:23,769 --> 00:04:26,987
-transferirla a otro mesero o cancelarla con su motivo.
-
-76
-00:04:27,634 --> 00:04:31,179
-Lo que no se puede deshacer pide confirmación y queda en el historial.
-
-77
-00:04:31,812 --> 00:04:35,297
-Por último, en Configuración se decide cómo trabaja el local:
-
-78
-00:04:35,375 --> 00:04:39,367
-si usa plano de mesas, si prepara por estaciones y si tiene entrega.
-
-79
-00:04:40,001 --> 00:04:43,316
-Ahí también se dibuja el plano, se arma la carta por horario,
-
-80
-00:04:43,418 --> 00:04:46,662
-se definen las opciones de los platos y se elige al personal.
-
-81
-00:04:47,307 --> 00:04:50,189
-Cada función tiene su propio video en esta serie.
+30
+00:01:46,643 --> 00:01:49,766
+Si quieres verlo con tu propia carta, escríbenos.

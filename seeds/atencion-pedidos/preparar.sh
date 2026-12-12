@@ -7,6 +7,9 @@
 set -e
 API="${GERMIVA_API:-$(cd "$(dirname "$0")/../../../.." && pwd)/Germiva-api}"
 cd "$API"
+# Una base recién cargada trae el módulo apagado para la empresa: se activa primero.
+docker exec -i germiva-dev-mysql mysql -uroot germiva -e \
+  "INSERT INTO service_order_companies (company_id, enabled) VALUES (1, 1) ON DUPLICATE KEY UPDATE enabled=1"
 node tests/qa/editor-plano/harness.mjs operation >&2
 if [ "${1:-}" = "funciones" ]; then
   node tests/qa/editor-plano/restaurante.mjs --mesero >&2
