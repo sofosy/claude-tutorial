@@ -299,7 +299,7 @@
     {
       "id": "06-caja",
       "ruta": "Atención y pedidos › Por cobrar",
-      "texto_pantalla": "Por cobrar · revisar la cuenta y cobrar en caja",
+      "texto_pantalla": "Por cobrar · revisar la cuenta y cobrarla ahí mismo",
       "rotulo": "Caja",
       "capitulo": "Caja",
       "acciones": [
@@ -317,17 +317,17 @@
           "al_decir": "sus artículos"
         },
         {
-          "resaltar": "button:has-text('Cobrar en caja')",
-          "durante_ms": 4000,
-          "al_decir": "Cobrar en caja"
+          "resaltar": "section.checkout .pay-grid",
+          "durante_ms": 4500,
+          "al_decir": "cliente"
         },
         {
-          "resaltar": "button:has-text('Cliente, comprobante o descuento')",
+          "resaltar": "section.checkout button.charge",
           "durante_ms": 4000,
-          "al_decir": "Cliente, comprobante o descuento"
+          "al_decir": "Cobrar"
         }
       ],
-      "narracion": "Caja ve las cuentas del local. La Mesa 3 pidió la cuenta. Al abrirla se ven sus artículos y en qué quedó cada uno. Cobrar en caja abre el cobro del punto de venta, con efectivo, tarjeta o transferencia, y emite el comprobante fiscal. Si el cliente quiere la factura a nombre de su empresa, o la casa le aplica un descuento o una cortesía, Cliente, comprobante o descuento permite elegirlo antes de cobrar."
+      "narracion": "Caja ve las cuentas del local. La Mesa 3 pidió la cuenta. Al abrirla se ven sus artículos y en qué quedó cada uno, y debajo, el cobro: el cliente, el comprobante y un descuento si la casa lo aplica. Cobrar abre el pago del punto de venta, con efectivo, tarjeta o transferencia, y emite el comprobante fiscal. También desde el punto de venta, el botón Mesas abre el plano para cobrar una mesa, y Para llevar manda un pedido a la cocina."
     },
     {
       "id": "065-funciones-restaurante",

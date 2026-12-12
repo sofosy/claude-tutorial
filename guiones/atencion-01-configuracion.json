@@ -61,6 +61,7 @@
     "Elegir si el local usa plano, preparación por estaciones y entrega",
     "Asignar el personal del local y de cada estación",
     "Armar las cartas del QR por días y horario",
+    "Definir opciones de los platos: alternativas, extras con precio e ingredientes que se pueden quitar",
     "Editar el plano: añadir, duplicar, girar, bloquear y retirar mesas"
   ],
   "errores_comunes": [
@@ -183,13 +184,13 @@
     {
       "id": "035-opciones",
       "ruta": "Atención y pedidos › Configuración",
-      "texto_pantalla": "Opciones de los platos · término, acompañante y más",
+      "texto_pantalla": "Opciones de los platos · alternativas, extras y quitar",
       "rotulo": "Opciones de los platos",
       "capitulo": "Opciones de los platos",
       "acciones": [
         {
           "resaltar": "section.card:has(h2:has-text('Opciones de los platos'))",
-          "durante_ms": 5000,
+          "durante_ms": 4500,
           "al_decir": "Opciones de los platos"
         },
         {
@@ -198,12 +199,22 @@
           "al_decir": "Término"
         },
         {
+          "resaltar": "section.card:has(h2:has-text('Opciones de los platos')) .extras-config >> nth=0",
+          "durante_ms": 5000,
+          "al_decir": "Extras"
+        },
+        {
+          "resaltar": "section.card:has(h2:has-text('Opciones de los platos')) fieldset >> nth=3",
+          "durante_ms": 4000,
+          "al_decir": "Quitar"
+        },
+        {
           "resaltar": "button:has-text('Añadir opción')",
           "durante_ms": 3000,
           "al_decir": "Añadir opción"
         }
       ],
-      "narracion": "En Opciones de los platos se definen las preguntas que el mesero y el cliente responden con un toque al pedir. Aquí está el Término del churrasco, con medio, tres cuartos y bien cocido, y es obligatoria: no se puede enviar sin elegirla. El acompañante es opcional. Cada opción se aplica a categorías de la carta. Con Añadir opción se crea otra, como el tipo de leche del café."
+      "narracion": "En Opciones de los platos se definen las preguntas que el mesero y el cliente responden con un toque al pedir. Hay tres tipos. Una alternativa, como el Término del churrasco: medio, tres cuartos o bien cocido; si es obligatoria, no se puede enviar sin elegirla. Extras con precio, como el queso o la tocineta: cada extra es un artículo del catálogo, con su precio y un máximo por plato, y se cobra en la factura. Y Quitar ingredientes, como la cebolla o el tomate, sin costo; la cocina lo ve en rojo en el ticket. Cada opción se aplica a platos o categorías de la carta. Con Añadir opción se crea otra."
     },
     {
       "id": "04-plano",

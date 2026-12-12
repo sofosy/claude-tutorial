@@ -151,6 +151,10 @@
           "al_decir": "Medio"
         },
         {
+          "click": "cdk-dialog-container button[aria-label='Uno más de Tocineta']",
+          "al_decir": "tocineta"
+        },
+        {
           "click": "cdk-dialog-container button.primary",
           "al_decir": "Añadir al pedido"
         },
@@ -173,7 +177,7 @@
           "al_decir": "vuelve a la carta"
         }
       ],
-      "narracion": "Al escanear el código, el cliente abre la carta en su teléfono, sin instalar nada y sin crear una cuenta. La página ya sabe que está en la Mesa 2. Ve solo lo que el local sirve a esa hora, con fotos y precios con ITBIS. Añade unos Tostones con queso frito y un Morir soñando. El Churrasco pregunta primero el término de la carne: elige Medio y pulsa Añadir al pedido. Si algo se agotó, sale marcado y no se puede pedir. Pulsa Ver pedido, revisa las cantidades y lo envía. La carta le confirma que el pedido fue recibido y que el personal lo revisará. Desde ahí vuelve a la carta por si quiere algo más."
+      "narracion": "Al escanear el código, el cliente abre la carta en su teléfono, sin instalar nada y sin crear una cuenta. La página ya sabe que está en la Mesa 2. Ve solo lo que el local sirve a esa hora, con fotos y precios con ITBIS. Añade unos Tostones con queso frito y un Morir soñando. El Churrasco pregunta primero el término de la carne: elige Medio. Puede añadirle un extra, como tocineta, que muestra su precio, o tocar lo que no quiere, y pulsa Añadir al pedido. Si algo se agotó, sale marcado y no se puede pedir. Pulsa Ver pedido, revisa las cantidades y lo envía. La carta le confirma que el pedido fue recibido y que el personal lo revisará. Desde ahí vuelve a la carta por si quiere algo más."
     },
     {
       "id": "03-resena",
