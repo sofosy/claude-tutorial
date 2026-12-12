@@ -1,0 +1,36 @@
+Germiva ERP · Atención y pedidos
+Dos platos, dos preferencias
+
+00:00  Presentación
+00:08  Mesa para dos
+00:13  Cada detalle cuenta
+00:18  Por comensal
+00:24  Una sola ronda
+00:28  En cocina
+00:33  En sala
+00:38  Carta por QR
+00:44  En caja
+00:48  Mesa disponible
+00:53  Cierre
+
+Atención y pedidos es el módulo de Germiva que conecta el salón, la cocina y la caja de tu restaurante.
+
+Abrimos la mesa cinco. Dos personas piden mofongo.
+
+La primera lo quiere con arroz, queso extra y sin cebolla.
+
+Para la segunda, copiamos el plato y volvemos a incluir la cebolla.
+
+Revisamos los dos platos y enviamos la ronda.
+
+Cocina recibe cada detalle y avisa cuando el plato está listo.
+
+Así, el mesero sabe a quién servir cada plato.
+
+¿Un postre? También se puede pedir desde la mesa con un código QR.
+
+En caja, revisamos el consumo y el total.
+
+Confirmamos el cobro y la mesa vuelve a quedar libre.
+
+Conoce Germiva en germiva.com.

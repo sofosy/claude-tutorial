@@ -4,33 +4,50 @@ Atención y pedidos · Caja y supervisión
 
 DESCRIPCIÓN
 ============================================================
+Revisa la precuenta, los impuestos y los descuentos. Combina pagos, confirma el retiro de un pedido pagado y consulta el historial del local.
+
 ⏱️ CAPÍTULOS
-00:00  De qué trata
-00:17  Las cuentas por cobrar
-00:35  Cobrar la cuenta
-01:20  La vista del supervisor
-01:48  Anular y cancelar con motivo
-
-📋 EN ESTE VIDEO APRENDERÁS
-• Encontrar las cuentas que esperan cobro
-• Cobrar la cuenta ahí mismo: propina, cliente, comprobante y descuento
-• Supervisar todo el local y transferir una cuenta
-• Anular un artículo o cancelar un pedido con su motivo
-
-⚠️ ERRORES COMUNES
-• Cancelar sin motivo: el sistema lo pide y no deja seguir
-• Cobrar desde fuera de Atención y pedidos: la cuenta de la mesa queda abierta
+00:00  Presentación
+00:09  Prioridad en caja
+00:21  Revisión del consumo
+00:35  Impuestos y propina
+00:46  Cliente y comprobante
+01:00  Cobrar un retiro
+01:11  Elegir el medio de pago
+01:22  Combinar pagos
+01:34  Registrar la venta
+01:47  Identificar el retiro
+01:57  Supervisión e historial
+02:10  Cierre
 
 🏷️ ETIQUETAS
-Germiva, ERP, facturación electrónica, DGII, República Dominicana, tutorial, software de gestión
+Germiva, ERP, restaurantes, atención y pedidos, República Dominicana, punto de venta, tutorial
 
 —
-Duración: 02:24
+Duración · 02:21
 
 TRANSCRIPCIÓN
 ============================================================
-En este video de Atención y pedidos verás cómo caja cobra las cuentas en el mismo panel, con el cliente, el comprobante y el descuento; cómo el supervisor ve todo el local, y cómo se anula un artículo o se cancela un pedido con su motivo.
-Caja trabaja en Por cobrar. Ahí están todas las cuentas pendientes del local, y con los filtros de arriba se ven solo las solicitadas, las de mesas o las de mostrador. La Mesa 3 ya pidió la suya. Al abrirla aparecen sus artículos, cuántos de cada uno y el total.
-Al abrir la cuenta, el cobro está ahí mismo, sin cambiar de pantalla. Arriba está el total: subtotal e ITBIS; si la caja cobra la propina legal, también aparece, y se puede quitar si el cliente no la acepta. Por omisión sale a consumidor final. Si el cliente quiere la factura con crédito fiscal, en Cliente se busca su empresa por el RNC y se elige el comprobante. Ahí también se aplica un descuento del catálogo, y el total baja al momento; una cortesía de la casa es un descuento del cien por ciento. Cobrar, o la tecla F12, abre el pago del punto de venta: efectivo, tarjeta, transferencia o una combinación. Al terminar, la mesa queda libre en el plano.
-El supervisor entra en Vista del local y ve todas las mesas y los pedidos de mostrador, sin importar quién los atiende. Los colores del plano dicen el estado de cada mesa: libre, ocupada, con algo listo o esperando la cuenta. Toco la Mesa 1 y abro Más acciones. Si el mesero termina su turno, el supervisor, o el propio mesero en su mesa, elige otro responsable y pulsa Transferir: la mesa pasa a la lista de esa persona.
-Cuando un plato ya enviado no se va a servir, se anula. Primero escribo el motivo, por ejemplo que el cliente cambió de idea, y pulso Anular en el artículo. El sistema pide una confirmación: al anularlo, la estación deja de prepararlo, no se cobra y el motivo queda en el historial con quién lo hizo. Esta vez no lo confirmo y pulso Volver. Un mesero también puede anular, pero con la clave de un supervisor del local. El mismo motivo sirve para Cancelar pedido, que cierra la cuenta completa y libera la mesa.
+Vamos a revisar la cuenta de una mesa y a cobrar un pedido de mostrador. Después verificaremos quién retiró el pedido.
+
+Abre Por cobrar. Las solicitudes de cuenta tienen prioridad. Filtra por mesas, por mostrador o vuelve a todas para ver los pedidos disponibles.
+
+Busca la mesa por su número o nombre. Selecciona la tres. Compara las unidades de cada artículo con lo que se sirvió. Puedes imprimir la precuenta para revisarla con el cliente.
+
+Revisa el subtotal, el impuesto y la propina legal. En esta mesa se aplica la propina según la configuración del local y el tipo de pedido.
+
+Antes de cobrar, comprueba a nombre de quién saldrá la factura. Para elegir otra persona o empresa, pulsa «Cambiar». Selecciona el comprobante y revisa los descuentos disponibles.
+
+Ahora busca a Ana. Es un pedido de mostrador. Comprueba el importe, pulsa Cobrar y revisa el número del pedido en la ventana de pago.
+
+Con tarjeta o transferencia, registra los datos que te pide el formulario. Volvemos a efectivo, que permite calcular el cambio con los importes rápidos.
+
+Para combinar medios, escribe el primer importe y pulsa Agregar pago parcial. El saldo se actualiza. Completa el resto solo cuando lo recibas.
+
+Recibimos el resto exacto. Verifica que el pendiente sea cero. Confirma una sola vez y espera el número de factura. Pulsa Nueva venta para volver.
+
+En Para entregar, localiza el pedido pagado de Ana. Comprueba que esté listo, escribe quién lo recibe y confirma la entrega.
+
+Desde Vista del local, el responsable puede consultar todas las mesas. Abre los pedidos del local, selecciona Ver historial y despliega el registro que necesites revisar.
+
+Antes de cerrar, confirma que todos los pedidos estén pagados y entregados. La mesa queda libre cuando se cierran todas sus cuentas.

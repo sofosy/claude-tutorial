@@ -1,0 +1,33 @@
+Germiva ERP · Cocina, bar y entrega
+De la comanda al servicio
+
+00:00  Presentación
+00:11  Elegir estación
+00:23  Leer la cola
+00:37  Interpretar la comanda
+00:50  Empezar y terminar
+01:02  Corregir un estado
+01:15  Tiempo y avisos
+01:28  Servir en sala
+01:42  Retiro en mostrador
+01:54  Cierre
+
+¿Qué tienes que preparar primero? Vamos a revisar las comandas de cocina y del bar. Después veremos cómo registrar la entrega en el salón.
+
+En «Mi estación» aparecen las áreas a las que tienes acceso. Selecciona el bar para ver las bebidas pendientes. Después vuelve a cocina.
+
+A la izquierda está lo pendiente. En el centro, lo que estás preparando. A la derecha aparecen los artículos listos para servir. Cada contador indica cuántas líneas hay.
+
+Antes de cocinar, comprueba la mesa y el número de pedido. Lee las exclusiones, los extras y el término de la carne. Cocina debe recibir el churrasco sin cebolla.
+
+Cuando empieces los tostones, pulsa Empezar a preparar. Aparecen en la columna central. Para avisar a sala de que el mofongo está listo, pulsa Marcar listo.
+
+Si marcaste el plato antes de tiempo, devuélvelo a preparación. Cuando esté terminado, vuelve a marcarlo como listo. La sala verá el estado actualizado.
+
+A los diez minutos, el contador cambia de color. A los veinte, se pone rojo. Puedes activar el sonido de las nuevas comandas e imprimir las que estén pendientes.
+
+Abre Para entregar y selecciona la mesa uno. Comprueba el comensal y sus indicaciones. Marca el mofongo como servido al entregarlo. El resto del pedido mantiene su estado.
+
+Busca el pedido de Ana. Aunque ya esté listo, el aviso de pago pendiente impide entregarlo. Una vez cobrado, verifica el nombre y confirma el retiro.
+
+La comanda sigue su recorrido hasta la entrega. Mantén cada estado al día para que sala y cocina vean lo mismo.

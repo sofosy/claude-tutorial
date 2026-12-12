@@ -1,0 +1,48 @@
+Germiva ERP · Configuración del local
+Personal, estaciones, carta y plano
+
+00:00  Presentación
+00:09  Estado del servicio
+00:24  Funciones del local
+00:37  Quién puede operar
+00:50  Supervisión
+01:02  Cocina y bar
+01:14  Destino de las bebidas
+01:28  Horarios de la carta
+01:42  Opciones obligatorias
+01:56  Extras e ingredientes
+02:08  Editar el salón
+02:22  Duplicar y girar
+02:34  Publicar o descartar
+02:46  Guardar la configuración
+02:59  Cierre
+
+Vamos a preparar el restaurante para el primer servicio. Necesitas acceso a la configuración de Atención y pedidos.
+
+En Configuración, selecciona «Activo» para abrir pedidos. Con «Pausar altas», puedes terminar los que ya abriste sin recibir pedidos nuevos. Volvemos a «Activo».
+
+Elige las funciones que usas. El plano organiza las mesas. Preparación envía las comandas a sus estaciones. Entrega identifica a quien retira el pedido.
+
+Abre Personal del local. Busca a cada persona autorizada. La selección limita el acceso a este local, pero cada usuario también necesita permisos para su función.
+
+Las claves sirven para autorizar cambios. Aquí puedes verificar si el supervisor ya tiene una activa. Solo un usuario autorizado puede configurarla.
+
+En Estaciones de preparación, revisa el nombre y el personal asignado. En este local, Cocina recibe las entradas, los platos fuertes y los postres.
+
+Selecciona Bar. Aquí están las bebidas. Para una excepción puedes buscar un producto concreto y asignarlo a esta estación. Los demás artículos sin destino van a la primera estación.
+
+Organiza la carta por categorías y días. Si sirves desayunos, desmarca «Todo el día» y define el horario. Aquí ofrecemos los platos durante toda la jornada.
+
+En Opciones de los platos, escribe las alternativas separadas por comas y asigna el grupo al artículo. El término de la carne es obligatorio. El acompañante va en su propio grupo.
+
+Los extras se cobran con el precio del producto vinculado. Aquí limitamos el queso a dos por plato. En el grupo para quitar ingredientes indicamos qué se puede excluir.
+
+Pulsa Editar plano. Elige una zona o crea otra. La paleta contiene mesas y obstáculos. Selecciona una mesa para cambiar su nombre, tamaño o asientos.
+
+Duplica la mesa y gira la copia. Si ya tienes la posición correcta, puedes bloquearla. Deshacer y Rehacer permiten probar otra distribución.
+
+Revisa los avisos antes de publicar. Como esta copia era una prueba, elige Descartar y confirma. El plano vuelve a su distribución publicada.
+
+Vuelve al local. Cuando termines de ajustar las estaciones o la carta, pulsa «Publicar configuración». Comprueba que el equipo vea las zonas correctas antes de abrir el salón.
+
+Ya tienes el salón, el equipo y la carta preparados para recibir pedidos.

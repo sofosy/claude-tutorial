@@ -1,0 +1,50 @@
+TÍTULO
+============================================================
+Atención y pedidos · Coordinación de mesas
+
+DESCRIPCIÓN
+============================================================
+Une dos cuentas, transfiere la atención de una mesa a otro mesero y cancela una apertura por error. Revisa el destino y el motivo antes de confirmar.
+
+⏱️ CAPÍTULOS
+00:00  Presentación
+00:12  Dos mesas abiertas
+00:23  Revisar el origen
+00:32  Elegir el destino
+00:45  Confirmar la unión
+00:57  Comprobar los platos
+01:07  Relevo del mesero
+01:18  Transferir el servicio
+01:29  Apertura por error
+01:41  Cancelar el pedido
+01:54  Cierre
+
+🏷️ ETIQUETAS
+Germiva, ERP, restaurantes, atención y pedidos, República Dominicana, punto de venta, tutorial
+
+—
+Duración · 02:03
+
+TRANSCRIPCIÓN
+============================================================
+Dos mesas quieren pagar juntas y el mesero termina su turno. Vamos a reunir el consumo, pasar la mesa a un compañero y revisar qué hacer si abrimos una mesa por error.
+
+En el salón, la mesa dos ya tiene un pedido. En la mesa seis, abrimos una cuenta para una persona. El cliente quiere un postre.
+
+Selecciona el flan de leche, añádelo a la ronda y envíala. La cuenta que vamos a mover es la de la mesa seis.
+
+Abre Más acciones. En Unir con la cuenta de, selecciona la mesa dos. Comprueba también el número de pedido para identificar la cuenta de destino.
+
+Pulsa Unir cuentas. Antes de confirmar, lee qué mesa se libera y cuál conserva el consumo. Si el destino no es el correcto, pulsa Volver.
+
+Confirma la unión. El flan aparece ahora junto a los artículos de la mesa dos. La mesa seis queda disponible para otro grupo.
+
+Abre de nuevo la mesa dos y despliega Más acciones. En Pasar la mesa a, selecciona a otro mesero de la zona o a un supervisor del local.
+
+Verifica el nombre y pulsa Transferir. El nuevo responsable podrá continuar la atención de la mesa con los artículos que ya se habían pedido.
+
+Veamos otro caso. Por error abrimos la mesa seis, pero sigue vacía. Si esto ocurre, entra en Más acciones y explica el motivo de la cancelación.
+
+Elige Cancelar pedido. Comprueba el número, la mesa y el motivo. La cancelación es definitiva. Confirma y verifica en el plano que la mesa quedó libre.
+
+Recuerda comprobar la cuenta de destino al unir mesas y el nombre del responsable antes de transferir el servicio.

@@ -1,39 +1,59 @@
 TÍTULO
 ============================================================
-Atención y pedidos · Presentación del módulo
+Atención y pedidos · De la mesa a la caja
 
 DESCRIPCIÓN
 ============================================================
-⏱️ CAPÍTULOS
-00:00  Qué es Atención y pedidos
-00:17  El plano del salón
-00:30  El cliente pide desde su mesa
-00:45  El mesero
-01:01  Cocina y bar
-01:13  Caja
-01:40  Cierre
+Dos personas piden mofongo y solo una lo quiere sin cebolla. Sigue el pedido desde la mesa hasta la caja y descubre cómo recibe cocina las indicaciones de cada comensal.
 
-📋 EN ESTE VIDEO APRENDERÁS
-• Qué es Atención y pedidos y para qué negocios sirve
-• Cómo se ve el plano del salón y el estado de cada mesa
-• Cómo pide el cliente desde el código QR de su mesa
-• Cómo trabajan el mesero, la cocina y el bar, la caja y el supervisor
-• Qué decide el local en la configuración
+⏱️ CAPÍTULOS
+00:00  Presentación
+00:08  El salón
+00:16  Una mesa para dos
+00:25  Un plato a su gusto
+00:37  El segundo comensal
+00:47  Una sola ronda
+00:57  En cocina
+01:09  Servicio en mesa
+01:21  Carta por QR
+01:31  Confirmación en sala
+01:39  Una cuenta para dos
+01:49  En caja
+01:59  Fin del servicio
+02:09  Cierre
 
 🏷️ ETIQUETAS
-Germiva, ERP, facturación electrónica, DGII, República Dominicana, tutorial, software de gestión
+Germiva, ERP, restaurantes, atención y pedidos, República Dominicana, punto de venta, tutorial
 
 —
-Duración: 01:54
+Duración · 02:18
 
 TRANSCRIPCIÓN
 ============================================================
-Atención y pedidos es el módulo de Germiva para restaurantes, cafeterías y bares. En dos minutos verás cómo funciona tu local con él: el cliente pide, la cocina prepara y la caja cobra, todo conectado.
-Todo empieza en el plano de tu salón. Cada mesa muestra con un color cómo va: libre, en atención, con platos listos o esperando la cuenta. De un vistazo sabes qué pasa en el local.
-Tus clientes pueden pedir desde su mesa. El cliente escanea el código QR y ve tu carta en su teléfono, con sus precios, sin descargar nada. Elige, lo envía, y el mesero lo confirma antes de pasarlo a la cocina.
-El mesero trabaja desde una tableta o su teléfono: abre la mesa y pide los platos de la carta con sus opciones y extras, o toma un pedido para llevar en el mostrador. Cada plato va solo a su estación: la comida a la cocina y las bebidas al bar.
-En la cocina y el bar, cada estación ve sus pedidos en pantalla, por preparar, en preparación y listos, con el tiempo de cada uno para que nada se atrase. Sin comandas de papel.
-Cuando el cliente pide la cuenta, caja la cobra ahí mismo: con efectivo, tarjeta o transferencia, con su descuento si aplica, y emite el comprobante fiscal.
-El supervisor ve todas las mesas y pedidos del local, y lo que se anula o se cancela queda en el historial con su motivo.
-Y tú decides cómo trabaja tu local: dibujas el plano, armas la carta por horario y defines las opciones y los extras de cada plato.
-Atención y pedidos: tu restaurante, de la mesa a la caja, en un solo sistema. Si quieres verlo con tu propia carta, escríbenos.
+Atención y pedidos es el módulo de Germiva que conecta el salón, la cocina y la caja de tu restaurante.
+
+En el plano del salón puedes ver qué mesas están libres, dónde hay platos listos y quién espera la cuenta.
+
+En la mesa cinco, dos personas piden mofongo. Abrimos el pedido y vemos la carta con fotos y precios.
+
+El primer comensal elige mofongo con arroz blanco. Añadimos queso y retiramos la cebolla. El resumen muestra los cambios y el precio al instante.
+
+Pulsamos «Añadir y avanzar». Para el segundo comensal, copiamos la preparación anterior y volvemos a incluir la cebolla.
+
+Antes de enviar la ronda, comprobamos que solo el primer plato diga «sin cebolla». Ahora sí, enviamos los dos a cocina.
+
+Cada comanda indica la mesa y el comensal. Cocina prepara el primero sin cebolla y lo marca como listo. Con el segundo, sigue el mismo proceso.
+
+En la pestaña «Para entregar», el mesero ve qué debe recoger y a quién servir cada plato. Al confirmar la entrega, ambos quedan registrados como servidos.
+
+En otra mesa, basta con escanear el código QR para abrir la carta, elegir un flan y enviar la solicitud desde el teléfono.
+
+El equipo revisa la solicitud antes de aceptarla. Así, cada mesa conserva su propia cuenta.
+
+Volvamos a la mesa cinco. Los dos platos figuran como servidos. Ya podemos revisar la precuenta antes de cobrar.
+
+La cuenta aparece en caja con el consumo y los impuestos. Podemos comprobar los importes, abrir el cobro y elegir cómo pagar.
+
+Recibimos el importe exacto y confirmamos. Con la cuenta pagada y los dos platos entregados, la mesa queda libre otra vez.
+
+De la primera ronda a la última cuenta. Descubre Germiva en germiva.com.

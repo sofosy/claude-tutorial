@@ -1,119 +1,146 @@
 1
-00:00:03,097 --> 00:00:08,141
-Atención y pedidos es el módulo de Germiva para restaurantes, cafeterías y bares.
+00:00:00,680 --> 00:00:05,130
+Atención y pedidos es el módulo
+de Germiva que conecta el salón,
 
 2
-00:00:08,785 --> 00:00:11,448
-En dos minutos verás cómo funciona tu local con él:
+00:00:05,130 --> 00:00:07,800
+la cocina y la caja de tu restaurante.
 
 3
-00:00:11,563 --> 00:00:15,856
-el cliente pide, la cocina prepara y la caja cobra, todo conectado.
+00:00:09,120 --> 00:00:12,878
+En el plano del salón puedes
+ver qué mesas están libres,
 
 4
-00:00:17,210 --> 00:00:19,367
-Todo empieza en el plano de tu salón.
+00:00:12,878 --> 00:00:16,175
+dónde hay platos listos y
+quién espera la cuenta.
 
 5
-00:00:20,011 --> 00:00:22,203
-Cada mesa muestra con un color cómo va:
+00:00:16,995 --> 00:00:20,722
+En la mesa cinco, dos
+personas piden mofongo.
 
 6
-00:00:22,257 --> 00:00:26,092
-libre, en atención, con platos listos o esperando la cuenta.
+00:00:20,722 --> 00:00:25,258
+Abrimos el pedido y vemos la
+carta con fotos y precios.
 
 7
-00:00:26,737 --> 00:00:29,086
-De un vistazo sabes qué pasa en el local.
+00:00:26,078 --> 00:00:29,955
+El primer comensal elige
+mofongo con arroz blanco.
 
 8
-00:00:30,438 --> 00:00:32,752
-Tus clientes pueden pedir desde su mesa.
+00:00:29,955 --> 00:00:32,919
+Añadimos queso y retiramos la cebolla.
 
 9
-00:00:33,396 --> 00:00:38,101
-El cliente escanea el código QR y ve tu carta en su teléfono, con sus precios,
+00:00:32,919 --> 00:00:37,175
+El resumen muestra los cambios
+y el precio al instante.
 
 10
-00:00:38,166 --> 00:00:39,441
-sin descargar nada.
+00:00:37,995 --> 00:00:42,149
+Pulsamos «Añadir y avanzar».
+Para el segundo comensal,
 
 11
-00:00:40,074 --> 00:00:44,538
-Elige, lo envía, y el mesero lo confirma antes de pasarlo a la cocina.
+00:00:42,149 --> 00:00:47,133
+copiamos la preparación anterior
+y volvemos a incluir la cebolla.
 
 12
-00:00:45,876 --> 00:00:48,625
-El mesero trabaja desde una tableta o su teléfono:
+00:00:47,953 --> 00:00:52,353
+Antes de enviar la ronda,
+comprobamos que solo el primer
 
 13
-00:00:48,690 --> 00:00:52,417
-abre la mesa y pide los platos de la carta con sus opciones y extras,
+00:00:52,353 --> 00:00:57,217
+plato diga «sin cebolla». Ahora
+sí, enviamos los dos a cocina.
 
 14
-00:00:52,470 --> 00:00:54,881
-o toma un pedido para llevar en el mostrador.
+00:00:58,037 --> 00:01:02,702
+Cada comanda indica la mesa y
+el comensal. Cocina prepara el
 
 15
-00:00:55,524 --> 00:00:57,391
-Cada plato va solo a su estación:
+00:01:02,702 --> 00:01:05,991
+primero sin cebolla y lo marca como listo.
 
 16
-00:00:57,481 --> 00:01:00,048
-la comida a la cocina y las bebidas al bar.
+00:01:05,991 --> 00:01:09,050
+Con el segundo, sigue el mismo proceso.
 
 17
-00:01:01,408 --> 00:01:05,871
-En la cocina y el bar, cada estación ve sus pedidos en pantalla, por preparar,
+00:01:09,870 --> 00:01:14,335
+En la pestaña «Para entregar»,
+el mesero ve qué debe recoger
 
 18
-00:01:05,948 --> 00:01:10,218
-en preparación y listos, con el tiempo de cada uno para que nada se atrase.
+00:01:14,335 --> 00:01:18,288
+y a quién servir cada plato.
+Al confirmar la entrega,
 
 19
-00:01:10,862 --> 00:01:12,331
-Sin comandas de papel.
+00:01:18,288 --> 00:01:21,217
+ambos quedan registrados como servidos.
 
 20
-00:01:13,700 --> 00:01:16,871
-Cuando el cliente pide la cuenta, caja la cobra ahí mismo:
+00:01:22,037 --> 00:01:26,810
+En otra mesa, basta con escanear
+el código QR para abrir la carta,
 
 21
-00:01:16,972 --> 00:01:20,989
-con efectivo, tarjeta o transferencia, con su descuento si aplica,
+00:01:26,810 --> 00:01:30,800
+elegir un flan y enviar la
+solicitud desde el teléfono.
 
 22
-00:01:20,983 --> 00:01:22,801
-y emite el comprobante fiscal.
+00:01:31,620 --> 00:01:35,749
+El equipo revisa la solicitud
+antes de aceptarla.
 
 23
-00:01:24,168 --> 00:01:27,087
-El supervisor ve todas las mesas y pedidos del local,
+00:01:35,749 --> 00:01:39,217
+Así, cada mesa conserva su propia cuenta.
 
 24
-00:01:27,164 --> 00:01:30,637
-y lo que se anula o se cancela queda en el historial con su motivo.
+00:01:40,037 --> 00:01:45,378
+Volvamos a la mesa cinco. Los dos
+platos figuran como servidos.
 
 25
-00:01:31,974 --> 00:01:34,034
-Y tú decides cómo trabaja tu local:
+00:01:45,378 --> 00:01:49,467
+Ya podemos revisar la
+precuenta antes de cobrar.
 
 26
-00:01:34,136 --> 00:01:38,721
-dibujas el plano, armas la carta por horario y defines las opciones y los extras de
+00:01:50,287 --> 00:01:54,512
+La cuenta aparece en caja con
+el consumo y los impuestos.
 
 27
-00:01:38,532 --> 00:01:39,396
-cada plato.
+00:01:54,512 --> 00:01:59,467
+Podemos comprobar los importes,
+abrir el cobro y elegir cómo pagar.
 
 28
-00:01:40,763 --> 00:01:42,086
-Atención y pedidos:
+00:02:00,287 --> 00:02:03,511
+Recibimos el importe exacto y confirmamos.
 
 29
-00:01:42,152 --> 00:01:45,999
-tu restaurante, de la mesa a la caja, en un solo sistema.
+00:02:03,511 --> 00:02:07,259
+Con la cuenta pagada y los
+dos platos entregados,
 
 30
-00:01:46,643 --> 00:01:49,766
-Si quieres verlo con tu propia carta, escríbenos.
+00:02:07,259 --> 00:02:09,508
+la mesa queda libre otra vez.
+
+31
+00:02:10,638 --> 00:02:17,008
+De la primera ronda a la última cuenta.
+Descubre Germiva en germiva.com.

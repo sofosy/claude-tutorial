@@ -1,0 +1,42 @@
+Germiva ERP · Funciones del restaurante
+Tiempos, cambios y cuentas separadas
+
+00:00  Presentación
+00:10  Guardar en espera
+00:25  Enviar por tiempos
+00:35  Corregir después del envío
+00:51  Conservar el historial
+01:04  Marcar un agotado
+01:17  Volver a ofrecerlo
+01:28  Partes iguales
+01:41  Dividir por artículos
+01:54  Una mesa, varias cuentas
+02:07  Anulación con motivo
+02:20  Protección de lo servido
+02:33  Cierre
+
+El grupo quiere una entrada ahora y el plato fuerte después. Vamos a coordinar ambos tiempos y resolver cambios sin perder el historial.
+
+Abre la mesa cinco. Selecciona una pechuga y elige tostones. Añádela a la ronda y pulsa Guardar en espera. El plato ya está en la cuenta, pero cocina aún no lo recibe.
+
+Elige una porción de tostones como entrada y envía esa ronda. Cuando sea el momento del plato fuerte, manda a preparar lo que quedó en espera.
+
+Nos piden cambiar el acompañante. Pulsa el lápiz junto a la pechuga que enviaste a cocina. Elige arroz blanco y escribe el motivo. Si tu perfil lo requiere, solicita la clave del supervisor.
+
+Revisa el cambio y confirma la corrección. La línea anterior queda anulada y el reemplazo vuelve a preparación. Avisa a cocina para evitar que el plato salga dos veces.
+
+Si se acaba el churrasco, abre el artículo y pulsa «Marcar agotado». Confirma el cambio. El personal y los clientes que usen el código QR verán que ya no está disponible.
+
+Cuando recibas más producto, abre Agotados y reactiva el artículo. Antes de darlo por disponible, comprueba que la estación pueda prepararlo.
+
+Para repartir el total entre varias personas, pulsa Partes iguales. Ajusta el número de personas y revisa cuánto toca a cada una. Este cálculo no crea cuentas nuevas.
+
+Para cobrar una parte por separado, selecciona Dividir por artículos. Pasa la entrada a otra cuenta y deja el plato fuerte en la principal. Confirma la separación.
+
+Con los botones de la mesa puedes pasar de una cuenta a otra. Cada cuenta conserva su propio consumo. La mesa seguirá ocupada mientras quede alguna cuenta abierta.
+
+En la mesa uno, vamos a retirar un artículo que aún no se ha servido. En «Más acciones», registra el motivo. Pulsa la papelera en la línea correcta y revisa la confirmación.
+
+Confirmamos la anulación y revisamos el resultado. Una línea servida ya no se puede editar ni anular. Tampoco se puede cancelar toda una cuenta que contenga platos servidos.
+
+Antes de modificar una cuenta, confirma la mesa, el comensal y el estado del artículo.
