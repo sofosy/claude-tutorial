@@ -166,10 +166,6 @@
           "al_decir": "Tostones con queso"
         },
         {
-          "click": "form.add > button",
-          "al_decir": "añado"
-        },
-        {
           "click": ".send-row button.primary",
           "al_decir": "Enviar ronda"
         },
@@ -178,7 +174,7 @@
           "al_decir": "Enviar a cocina lo que espera"
         }
       ],
-      "narracion": "El plato fuerte no debe salir antes que la entrada. Pulso Guardar en espera: queda en la cuenta como En espera y la cocina todavía no lo ve. Ahora la entrada: busco y elijo Tostones con queso frito, lo añado y pulso Enviar ronda, que sale de inmediato. Cuando terminan la entrada, un solo botón manda lo retenido: Enviar a cocina lo que espera."
+      "narracion": "El plato fuerte no debe salir antes que la entrada. Pulso Guardar en espera: queda en la cuenta como En espera y la cocina todavía no lo ve. Ahora la entrada: busco los tostones, un toque en Tostones con queso frito lo añade, y pulso Enviar ronda, que sale de inmediato. Cuando terminan la entrada, un solo botón manda lo retenido: Enviar a cocina lo que espera."
     },
     {
       "id": "04-agotado",

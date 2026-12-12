@@ -270,21 +270,17 @@
         },
         {
           "escribir": {
-            "sel": "form.add input[name='note']",
+            "sel": "ul.pending li:has-text('La bandera') input.line-note",
             "texto": "Para llevar"
           },
           "al_decir": "Para llevar"
-        },
-        {
-          "click": "form.add > button",
-          "al_decir": "añado"
         },
         {
           "click": "section.round button.primary",
           "al_decir": "envío"
         }
       ],
-      "narracion": "Para los pedidos que no van a una mesa está el Mostrador. Escribo el nombre de quien lo va a retirar, Luis Gómez, y pulso Abrir pedido. Lo demás es igual que en una mesa: busco la bandera, elijo La bandera dominicana, anoto Para llevar, lo añado y envío la ronda. Cuando esté listo, quien entrega registra que Luis lo recibió."
+      "narracion": "Para los pedidos que no van a una mesa está el Mostrador. Escribo el nombre de quien lo va a retirar, Luis Gómez, y pulso Abrir pedido. Lo demás es igual que en una mesa: busco la bandera y un toque en La bandera dominicana la añade; en la ronda anoto Para llevar y envío. Cuando esté listo, quien entrega registra que Luis lo recibió."
     }
   ]
 }
