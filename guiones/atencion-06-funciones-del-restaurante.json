@@ -132,11 +132,19 @@
           "al_decir": "Tostones"
         },
         {
+          "click": "button[aria-label='Uno más de Queso extra']",
+          "al_decir": "queso extra"
+        },
+        {
+          "click": ".option-group button.remove:has-text('Cebolla')",
+          "al_decir": "sin cebolla"
+        },
+        {
           "click": "form.add > button",
           "al_decir": "y pulso"
         }
       ],
-      "narracion": "Piden un Churrasco. Lo busco y lo elijo. Debajo aparecen sus opciones: el término de la carne es obligatoria, así que el botón de añadir espera a que la elija; el acompañante es opcional. Toco Tres cuartos y Tostones, y pulso Añadir a la ronda. La cocina verá esas opciones en el ticket, sin escribir notas."
+      "narracion": "Piden un Churrasco. Lo busco y lo elijo. Debajo aparecen sus opciones: el término de la carne es obligatoria, así que el botón de añadir espera a que la elija; el acompañante es opcional. Toco Tres cuartos y Tostones. Los extras se cobran aparte: un toque en más añade un queso extra, que irá en la factura con su precio. Y lo que el cliente no quiere se quita con un toque: sin cebolla. Listo, y pulso Añadir a la ronda. La cocina verá todo eso en el ticket, sin escribir notas."
     },
     {
       "id": "03-tiempos",

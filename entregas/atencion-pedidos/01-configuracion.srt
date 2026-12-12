@@ -43,149 +43,169 @@ En Personal del local se eligen las personas que pueden operar aquí;
 una lista vacía deja entrar a todo el que tenga el permiso.
 
 12
-00:00:45,292 --> 00:00:47,533
+00:00:45,293 --> 00:00:47,534
 Las estaciones son los lugares donde se prepara:
 
 13
-00:00:47,611 --> 00:00:49,828
+00:00:47,612 --> 00:00:49,829
 aquí hay dos, Cocina y Bar.
 
 14
-00:00:50,460 --> 00:00:53,172
+00:00:50,461 --> 00:00:53,173
 De cada una se elige quién la atiende y qué le llega,
 
 15
-00:00:53,286 --> 00:00:56,203
+00:00:53,287 --> 00:00:56,204
 por categorías de la carta o por artículos sueltos.
 
 16
-00:00:56,837 --> 00:01:00,358
+00:00:56,838 --> 00:01:00,359
 La Cocina recibe Entradas, Platos fuertes y Postres.
 
 17
-00:01:01,003 --> 00:01:03,981
+00:01:01,004 --> 00:01:03,982
 Si cambio a Bar, se ve que recibe las Bebidas.
 
 18
-00:01:04,626 --> 00:01:09,668
+00:01:04,628 --> 00:01:09,670
 Así, cuando el mesero envía una ronda, cada plato va solo a la estación que le toca.
 
 19
-00:01:11,023 --> 00:01:15,173
+00:01:11,025 --> 00:01:15,176
 En Menús de la carta QR se arma lo que ve el cliente desde el código de su mesa.
 
 20
-00:01:14,985 --> 00:01:18,057
+00:01:14,987 --> 00:01:18,060
 Cada menú tiene un nombre, sus categorías,
 
 21
-00:01:17,869 --> 00:01:21,065
+00:01:17,871 --> 00:01:21,067
 los días de la semana y el horario en que se sirve;
 
 22
-00:01:20,877 --> 00:01:24,506
+00:01:20,879 --> 00:01:24,509
 fuera de ese horario, el cliente lo ve como cerrado.
 
 23
-00:01:25,152 --> 00:01:27,925
+00:01:25,155 --> 00:01:27,927
 Aquí hay una sola carta, todos los días.
 
 24
-00:01:28,570 --> 00:01:30,594
+00:01:28,572 --> 00:01:30,596
 Con Añadir menú se puede crear otro,
 
 25
-00:01:30,696 --> 00:01:33,577
+00:01:30,698 --> 00:01:33,579
 por ejemplo un desayuno que solo salga por la mañana.
 
 26
-00:01:34,222 --> 00:01:38,263
+00:01:34,224 --> 00:01:38,265
 Las mismas categorías definen lo que el mesero encuentra al buscar en la carta.
 
 27
-00:01:39,610 --> 00:01:43,168
+00:01:39,617 --> 00:01:43,176
 En Opciones de los platos se definen las preguntas que el mesero y el cliente
 
 28
-00:01:42,980 --> 00:01:44,798
+00:01:42,987 --> 00:01:44,805
 responden con un toque al pedir.
 
 29
-00:01:45,430 --> 00:01:49,857
-Aquí está el Término del churrasco, con medio, tres cuartos y bien cocido,
+00:01:45,438 --> 00:01:46,798
+Hay tres tipos.
 
 30
-00:01:49,898 --> 00:01:50,992
-y es obligatoria:
+00:01:47,430 --> 00:01:50,165
+Una alternativa, como el Término del churrasco:
 
 31
-00:01:51,130 --> 00:01:52,925
-no se puede enviar sin elegirla.
+00:01:50,207 --> 00:01:52,497
+medio, tres cuartos o bien cocido;
 
 32
-00:01:53,570 --> 00:01:55,401
-El acompañante es opcional.
+00:01:52,599 --> 00:01:55,637
+si es obligatoria, no se puede enviar sin elegirla.
 
 33
-00:01:56,046 --> 00:01:58,746
-Cada opción se aplica a categorías de la carta.
+00:01:56,283 --> 00:01:59,175
+Extras con precio, como el queso o la tocineta:
 
 34
-00:01:59,379 --> 00:02:03,093
-Con Añadir opción se crea otra, como el tipo de leche del café.
+00:01:59,302 --> 00:02:03,837
+cada extra es un artículo del catálogo, con su precio y un máximo por plato,
 
 35
-00:02:04,454 --> 00:02:06,647
-El plano se dibuja con Editar plano.
+00:02:03,843 --> 00:02:05,250
+y se cobra en la factura.
 
 36
-00:02:07,291 --> 00:02:10,618
-A la izquierda están las mesas y los obstáculos que se pueden añadir:
+00:02:05,884 --> 00:02:09,877
+Y Quitar ingredientes, como la cebolla o el tomate, sin costo;
 
 37
-00:02:10,685 --> 00:02:16,138
-mesas cuadradas, redondas y largas, barras, columnas, paredes y puertas.
+00:02:09,978 --> 00:02:12,147
+la cocina lo ve en rojo en el ticket.
 
 38
-00:02:16,784 --> 00:02:19,725
-Al tocar un elemento se abren sus opciones junto a él.
+00:02:12,781 --> 00:02:15,915
+Cada opción se aplica a platos o categorías de la carta.
 
 39
-00:02:20,371 --> 00:02:21,621
-Toco la Mesa 5:
+00:02:16,560 --> 00:02:18,524
+Con Añadir opción se crea otra.
 
 40
-00:02:21,735 --> 00:02:25,908
-puedo duplicarla, girarla, bloquearla para que no se mueva por accidente,
+00:02:19,878 --> 00:02:22,070
+El plano se dibuja con Editar plano.
 
 41
-00:02:25,974 --> 00:02:27,853
-cambiar sus plazas o retirarla.
+00:02:22,715 --> 00:02:26,042
+A la izquierda están las mesas y los obstáculos que se pueden añadir:
 
 42
-00:02:28,498 --> 00:02:31,440
-Pulso Duplicar y aparece una copia con sus sillas;
+00:02:26,109 --> 00:02:31,562
+mesas cuadradas, redondas y largas, barras, columnas, paredes y puertas.
 
 43
-00:02:31,457 --> 00:02:32,515
-ahora la giro.
+00:02:32,207 --> 00:02:35,149
+Al tocar un elemento se abren sus opciones junto a él.
 
 44
-00:02:33,148 --> 00:02:34,665
-Todo esto es un borrador:
+00:02:35,795 --> 00:02:37,044
+Toco la Mesa 5:
 
 45
-00:02:34,803 --> 00:02:37,370
-el equipo no lo ve hasta pulsar Publicar plano.
+00:02:37,158 --> 00:02:41,331
+puedo duplicarla, girarla, bloquearla para que no se mueva por accidente,
 
 46
-00:02:38,015 --> 00:02:40,848
-Como era solo una prueba, pulso Descartar.
+00:02:41,397 --> 00:02:43,276
+cambiar sus plazas o retirarla.
 
 47
-00:02:41,482 --> 00:02:44,036
-El aviso recuerda que lo no publicado se pierde;
+00:02:43,921 --> 00:02:46,864
+Pulso Duplicar y aparece una copia con sus sillas;
 
 48
-00:02:44,030 --> 00:02:46,331
+00:02:46,881 --> 00:02:47,938
+ahora la giro.
+
+49
+00:02:48,572 --> 00:02:50,088
+Todo esto es un borrador:
+
+50
+00:02:50,227 --> 00:02:52,794
+el equipo no lo ve hasta pulsar Publicar plano.
+
+51
+00:02:53,438 --> 00:02:56,271
+Como era solo una prueba, pulso Descartar.
+
+52
+00:02:56,906 --> 00:02:59,460
+El aviso recuerda que lo no publicado se pierde;
+
+53
+00:02:59,454 --> 00:03:01,754
 confirmo y vuelvo a la configuración.

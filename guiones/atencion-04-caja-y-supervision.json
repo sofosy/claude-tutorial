@@ -60,7 +60,7 @@
   "portada_s": 4,
   "aprenderas": [
     "Encontrar las cuentas que esperan cobro",
-    "Cobrar en caja, elegir el cliente del comprobante y aplicar un descuento",
+    "Cobrar la cuenta ahí mismo: propina, cliente, comprobante y descuento",
     "Supervisar todo el local y transferir una cuenta",
     "Anular un artículo o cancelar un pedido con su motivo"
   ],
@@ -101,22 +101,27 @@
     {
       "id": "02-cobrar",
       "ruta": "Por cobrar › Mesa 3",
-      "texto_pantalla": "Cobrar en caja · Cliente, comprobante o descuento",
+      "texto_pantalla": "Cobrar · propina, cliente, comprobante y descuento",
       "rotulo": "Cobrar",
       "capitulo": "Cobrar la cuenta",
       "acciones": [
         {
-          "resaltar": "button:has-text('Cobrar en caja')",
+          "resaltar": "section.checkout .totals",
           "durante_ms": 4500,
-          "al_decir": "Cobrar en caja"
+          "al_decir": "el total"
         },
         {
-          "resaltar": "button:has-text('Cliente, comprobante o descuento')",
-          "durante_ms": 5000,
-          "al_decir": "Cliente, comprobante o descuento"
+          "resaltar": "section.checkout .pay-grid",
+          "durante_ms": 6000,
+          "al_decir": "consumidor final"
+        },
+        {
+          "resaltar": "section.checkout button.charge",
+          "durante_ms": 4500,
+          "al_decir": "Cobrar"
         }
       ],
-      "narracion": "Cobrar en caja abre el cobro del punto de venta con el total de la cuenta. Ahí se paga en efectivo, con tarjeta, por transferencia o combinando medios, se agrega la propina legal si aplica y se emite el comprobante fiscal. Si el cliente quiere la factura con crédito fiscal, Cliente, comprobante o descuento permite elegir la empresa por su RNC y el tipo de comprobante. Ahí también se aplica un descuento del catálogo de la empresa; una cortesía de la casa es un descuento del cien por ciento. Al terminar, la mesa queda libre en el plano."
+      "narracion": "Al abrir la cuenta, el cobro está ahí mismo, sin cambiar de pantalla. Arriba está el total: subtotal e ITBIS; si la caja cobra la propina legal, también aparece, y se puede quitar si el cliente no la acepta. Por omisión sale a consumidor final. Si el cliente quiere la factura con crédito fiscal, en Cliente se busca su empresa por el RNC y se elige el comprobante. Ahí también se aplica un descuento del catálogo, y el total baja al momento; una cortesía de la casa es un descuento del cien por ciento. Cobrar, o la tecla F12, abre el pago del punto de venta: efectivo, tarjeta, transferencia o una combinación. Al terminar, la mesa queda libre en el plano."
     },
     {
       "id": "03-supervisor",

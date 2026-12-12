@@ -39,101 +39,109 @@ Antes avisa que el anterior dejará de funcionar.
 Como no hace falta, lo dejo como está y vuelvo.
 
 11
-00:00:37,295 --> 00:00:40,817
+00:00:37,604 --> 00:00:41,126
 Al escanear el código, el cliente abre la carta en su teléfono,
 
 12
-00:00:40,931 --> 00:00:43,474
+00:00:41,240 --> 00:00:43,783
 sin instalar nada y sin crear una cuenta.
 
 13
-00:00:44,117 --> 00:00:46,721
+00:00:44,426 --> 00:00:47,030
 La página ya sabe que está en la Mesa 2.
 
 14
-00:00:47,365 --> 00:00:51,648
+00:00:47,676 --> 00:00:51,957
 Ve solo lo que el local sirve a esa hora, con fotos y precios con ITBIS.
 
 15
-00:00:52,294 --> 00:00:55,609
+00:00:52,603 --> 00:00:55,918
 Añade unos Tostones con queso frito y un Morir soñando.
 
 16
-00:00:56,243 --> 00:00:58,846
+00:00:56,552 --> 00:00:59,277
 El Churrasco pregunta primero el término de la carne:
 
 17
-00:00:58,936 --> 00:01:01,442
-elige Medio y pulsa Añadir al pedido.
+00:00:59,342 --> 00:01:00,340
+elige Medio.
 
 18
-00:01:02,076 --> 00:01:05,465
-Si algo se agotó, sale marcado y no se puede pedir.
+00:01:00,972 --> 00:01:04,759
+Puede añadirle un extra, como tocineta, que muestra su precio,
 
 19
-00:01:06,097 --> 00:01:09,294
-Pulsa Ver pedido, revisa las cantidades y lo envía.
+00:01:04,789 --> 00:01:07,780
+o tocar lo que no quiere, y pulsa Añadir al pedido.
 
 20
-00:01:09,926 --> 00:01:14,028
-La carta le confirma que el pedido fue recibido y que el personal lo revisará.
+00:01:08,412 --> 00:01:11,801
+Si algo se agotó, sale marcado y no se puede pedir.
 
 21
-00:01:14,673 --> 00:01:17,542
-Desde ahí vuelve a la carta por si quiere algo más.
+00:01:12,435 --> 00:01:15,629
+Pulsa Ver pedido, revisa las cantidades y lo envía.
 
 22
-00:01:18,888 --> 00:01:23,218
-Al final de la carta, el cliente puede dejar una reseña o una sugerencia.
+00:01:16,263 --> 00:01:20,364
+La carta le confirma que el pedido fue recibido y que el personal lo revisará.
 
 23
-00:01:23,862 --> 00:01:28,338
-Pulsa Dejar reseña, marca cinco estrellas, escribe un comentario si quiere,
+00:01:21,009 --> 00:01:23,879
+Desde ahí vuelve a la carta por si quiere algo más.
 
 24
-00:01:28,391 --> 00:01:32,360
-por ejemplo, que la atención fue muy buena y el mofongo estaba delicioso,
+00:01:25,222 --> 00:01:29,552
+Al final de la carta, el cliente puede dejar una reseña o una sugerencia.
 
 25
-00:01:32,329 --> 00:01:34,243
-y al final pulsa Enviar reseña.
+00:01:30,197 --> 00:01:34,673
+Pulsa Dejar reseña, marca cinco estrellas, escribe un comentario si quiere,
 
 26
-00:01:34,890 --> 00:01:37,929
-Las sugerencias funcionan igual, sin estrellas.
+00:01:34,725 --> 00:01:38,694
+por ejemplo, que la atención fue muy buena y el mofongo estaba delicioso,
 
 27
-00:01:39,291 --> 00:01:43,670
-Del lado del personal, todo lo que envían las mesas llega a Solicitudes QR,
+00:01:38,664 --> 00:01:40,578
+y al final pulsa Enviar reseña.
 
 28
-00:01:43,482 --> 00:01:44,926
-en el plano del mesero.
+00:01:41,224 --> 00:01:44,263
+Las sugerencias funcionan igual, sin estrellas.
 
 29
-00:01:44,738 --> 00:01:48,584
-Cada solicitud dice de qué mesa viene y qué pide.
+00:01:45,626 --> 00:01:50,006
+Del lado del personal, todo lo que envían las mesas llega a Solicitudes QR,
 
 30
-00:01:48,396 --> 00:01:52,473
-Confirmar pedido incorpora los artículos a la cuenta de la mesa,
+00:01:49,817 --> 00:01:51,262
+en el plano del mesero.
 
 31
-00:01:52,285 --> 00:01:54,767
-listos para enviarlos a la cocina.
+00:01:51,073 --> 00:01:54,919
+Cada solicitud dice de qué mesa viene y qué pide.
 
 32
-00:01:55,401 --> 00:01:59,320
-Si el pedido llegó repetido o por error, se pulsa Descartar.
+00:01:54,731 --> 00:01:58,808
+Confirmar pedido incorpora los artículos a la cuenta de la mesa,
 
 33
-00:01:59,954 --> 00:02:04,164
-Las reseñas y sugerencias se leen aquí mismo y se archivan con Marcar leído.
+00:01:58,620 --> 00:02:01,102
+listos para enviarlos a la cocina.
 
 34
-00:02:04,797 --> 00:02:08,801
-Así el cliente pide a su ritmo y el equipo mantiene el control de lo que entra a la
+00:02:01,736 --> 00:02:05,655
+Si el pedido llegó repetido o por error, se pulsa Descartar.
 
 35
-00:02:08,613 --> 00:02:09,284
+00:02:06,289 --> 00:02:10,500
+Las reseñas y sugerencias se leen aquí mismo y se archivan con Marcar leído.
+
+36
+00:02:11,132 --> 00:02:15,137
+Así el cliente pide a su ritmo y el equipo mantiene el control de lo que entra a la
+
+37
+00:02:14,949 --> 00:02:15,620
 cocina.
