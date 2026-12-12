@@ -294,10 +294,10 @@
         },
         {
           "click": "section.round button.primary",
-          "al_decir": "envío"
+          "al_decir": "la envío"
         }
       ],
-      "narracion": "Para los pedidos que no van a una mesa está el Mostrador. Escribo el nombre de quien lo va a retirar, Luis Gómez, y pulso Abrir pedido. Lo demás es igual que en una mesa: busco la bandera y toco La bandera dominicana y la añado; en la ronda anoto Para llevar y envío. Cuando esté listo, quien entrega registra que Luis lo recibió."
+      "narracion": "Para los pedidos que no van a una mesa está el Mostrador. Escribo el nombre de quien lo va a retirar, Luis Gómez, y pulso Abrir pedido. Lo demás es igual que en una mesa. Escribo bandera en el buscador, y aparece. Toco La bandera dominicana; como tiene extras, se abre su detalle, y sin cambiar nada la añado a la ronda. Ahí le anoto Para llevar, para la cocina, y con Enviar ronda la envío. Cuando esté listo, quien entrega registra que Luis lo recibió."
     }
   ]
 }
