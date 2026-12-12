@@ -181,6 +181,31 @@
       "narracion": "En Menús de la carta QR se arma lo que ve el cliente desde el código de su mesa. Cada menú tiene un nombre, sus categorías, los días de la semana y el horario en que se sirve; fuera de ese horario, el cliente lo ve como cerrado. Aquí hay una sola carta, todos los días. Con Añadir menú se puede crear otro, por ejemplo un desayuno que solo salga por la mañana. Las mismas categorías definen lo que el mesero encuentra al buscar en la carta."
     },
     {
+      "id": "035-opciones",
+      "ruta": "Atención y pedidos › Configuración",
+      "texto_pantalla": "Opciones de los platos · término, acompañante y más",
+      "rotulo": "Opciones de los platos",
+      "capitulo": "Opciones de los platos",
+      "acciones": [
+        {
+          "resaltar": "section.card:has(h2:has-text('Opciones de los platos'))",
+          "durante_ms": 5000,
+          "al_decir": "Opciones de los platos"
+        },
+        {
+          "resaltar": "section.card:has(h2:has-text('Opciones de los platos')) fieldset >> nth=0",
+          "durante_ms": 4000,
+          "al_decir": "Término"
+        },
+        {
+          "resaltar": "button:has-text('Añadir opción')",
+          "durante_ms": 3000,
+          "al_decir": "Añadir opción"
+        }
+      ],
+      "narracion": "En Opciones de los platos se definen las preguntas que el mesero y el cliente responden con un toque al pedir. Aquí está el Término del churrasco, con medio, tres cuartos y bien cocido, y es obligatoria: no se puede enviar sin elegirla. El acompañante es opcional. Cada opción se aplica a categorías de la carta. Con Añadir opción se crea otra, como el tipo de leche del café."
+    },
+    {
       "id": "04-plano",
       "ruta": "Configuración › Plano del local",
       "texto_pantalla": "Editor del plano · añadir, duplicar, girar y retirar",
@@ -197,7 +222,7 @@
           "al_decir": "izquierda"
         },
         {
-          "click": "app-floor-editor .point:has-text('Mesa 5')",
+          "click": "section.workspace .point:has-text('Mesa 5')",
           "al_decir": "toco la Mesa 5"
         },
         {
@@ -219,7 +244,12 @@
           "al_decir": "Descartar"
         },
         {
-          "click_opcional": "mat-dialog-container button:has-text('Sí, descartar')",
+          "resaltar": "mat-dialog-container",
+          "durante_ms": 2500,
+          "al_decir": "El aviso recuerda"
+        },
+        {
+          "click": "mat-dialog-container button:has-text('Sí, descartar')",
           "al_decir": "confirmo"
         },
         {
@@ -227,7 +257,7 @@
           "al_decir": "vuelvo"
         }
       ],
-      "narracion": "El plano se dibuja con Editar plano. A la izquierda están las mesas y los obstáculos que se pueden añadir: mesas cuadradas, redondas y largas, barras, columnas, paredes y puertas. Al tocar un elemento se abren sus opciones junto a él. Toco la Mesa 5: puedo duplicarla, girarla, bloquearla para que no se mueva por accidente, cambiar sus plazas o retirarla. Pulso Duplicar y aparece una copia con sus sillas; ahora la giro. Todo esto es un borrador: el equipo no lo ve hasta pulsar Publicar plano. Como era solo una prueba, pulso Descartar, confirmo que no quiero esos cambios y vuelvo a la configuración."
+      "narracion": "El plano se dibuja con Editar plano. A la izquierda están las mesas y los obstáculos que se pueden añadir: mesas cuadradas, redondas y largas, barras, columnas, paredes y puertas. Al tocar un elemento se abren sus opciones junto a él. Toco la Mesa 5: puedo duplicarla, girarla, bloquearla para que no se mueva por accidente, cambiar sus plazas o retirarla. Pulso Duplicar y aparece una copia con sus sillas; ahora la giro. Todo esto es un borrador: el equipo no lo ve hasta pulsar Publicar plano. Como era solo una prueba, pulso Descartar. El aviso recuerda que lo no publicado se pierde; confirmo y vuelvo a la configuración."
     }
   ]
 }

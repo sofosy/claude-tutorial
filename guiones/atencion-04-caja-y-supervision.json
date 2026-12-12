@@ -167,7 +167,7 @@
         },
         {
           "click": "ul.lines button:has-text('Anular') >> nth=0",
-          "al_decir": "Anular"
+          "al_decir": "pulso Anular"
         },
         {
           "resaltar": "mat-dialog-container",
@@ -177,7 +177,7 @@
         },
         {
           "click": "mat-dialog-container button:has-text('Volver')",
-          "al_decir": "Volver"
+          "al_decir": "pulso Volver"
         },
         {
           "resaltar": "details.more button.danger",
@@ -185,7 +185,7 @@
           "al_decir": "Cancelar pedido"
         }
       ],
-      "narracion": "Cuando un plato ya enviado no se va a servir, se anula. Primero escribo el motivo, por ejemplo que el cliente cambió de idea, y pulso Anular en el artículo. El sistema pide una confirmación: al anularlo, la estación deja de prepararlo, no se cobra y el motivo queda en el historial con quién lo hizo. Esta vez no lo confirmo y pulso Volver. El mismo motivo sirve para Cancelar pedido, que cierra la cuenta completa y libera la mesa."
+      "narracion": "Cuando un plato ya enviado no se va a servir, se anula. Primero escribo el motivo, por ejemplo que el cliente cambió de idea, y pulso Anular en el artículo. El sistema pide una confirmación: al anularlo, la estación deja de prepararlo, no se cobra y el motivo queda en el historial con quién lo hizo. Esta vez no lo confirmo y pulso Volver. Un mesero también puede anular, pero con la clave de un supervisor del local. El mismo motivo sirve para Cancelar pedido, que cierra la cuenta completa y libera la mesa."
     }
   ]
 }

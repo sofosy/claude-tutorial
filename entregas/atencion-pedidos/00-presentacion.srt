@@ -1,0 +1,303 @@
+1
+00:00:03,097 --> 00:00:06,233
+Atención y pedidos organiza el servicio de un restaurante,
+
+2
+00:00:06,394 --> 00:00:08,817
+desde que el cliente se sienta hasta que paga.
+
+3
+00:00:09,461 --> 00:00:12,463
+Arriba están las funciones del local, una por cada rol:
+
+4
+00:00:12,541 --> 00:00:16,268
+el mesero atiende sus mesas, el mostrador toma pedidos para llevar,
+
+5
+00:00:16,393 --> 00:00:20,554
+la cocina y el bar preparan, entrega lleva los platos, caja cobra,
+
+6
+00:00:20,681 --> 00:00:24,733
+el supervisor ve todo el local y quien configura arma el plano y la carta.
+
+7
+00:00:25,379 --> 00:00:27,838
+Cada persona ve solo las funciones de su rol;
+
+8
+00:00:27,890 --> 00:00:31,557
+aquí entramos como supervisora, así que las vemos todas.
+
+9
+00:00:32,203 --> 00:00:33,816
+Este es el plano del salón:
+
+10
+00:00:33,942 --> 00:00:37,801
+cada figura es una mesa con sus sillas, y su color dice cómo va.
+
+11
+00:00:38,435 --> 00:00:39,746
+Blanca está libre.
+
+12
+00:00:40,378 --> 00:00:41,920
+Verde está en atención.
+
+13
+00:00:42,564 --> 00:00:44,853
+Azul tiene platos listos para servir.
+
+14
+00:00:45,487 --> 00:00:47,343
+Y naranja ya pidió la cuenta.
+
+15
+00:00:47,987 --> 00:00:51,328
+La leyenda de abajo cuenta cuántas mesas hay en cada estado.
+
+16
+00:00:52,665 --> 00:00:54,254
+Empecemos por el cliente.
+
+17
+00:00:54,899 --> 00:00:57,284
+Cada mesa tiene su propio código QR.
+
+18
+00:00:57,096 --> 00:01:02,211
+Al escanearlo, el cliente ve la carta en su teléfono, sin descargar nada,
+
+19
+00:01:02,024 --> 00:01:04,869
+y la página ya sabe que está en la Mesa 2.
+
+20
+00:01:04,682 --> 00:01:07,370
+Los precios incluyen el ITBIS.
+
+21
+00:01:07,182 --> 00:01:09,603
+Toca Añadir en lo que quiere:
+
+22
+00:01:09,415 --> 00:01:12,525
+un Mofongo de chicharrón y un Jugo de chinola.
+
+23
+00:01:13,159 --> 00:01:15,846
+Después revisa su pedido y lo envía al personal.
+
+24
+00:01:16,492 --> 00:01:18,638
+El pedido no pasa directo a la cocina:
+
+25
+00:01:18,691 --> 00:01:20,533
+el mesero lo confirma primero.
+
+26
+00:01:21,167 --> 00:01:25,473
+Desde la carta también puede dejar una reseña de una a cinco estrellas o enviar una
+
+27
+00:01:25,284 --> 00:01:26,137
+sugerencia.
+
+28
+00:01:27,495 --> 00:01:28,974
+Volvemos al personal.
+
+29
+00:01:29,618 --> 00:01:32,270
+El mesero ve el aviso en Solicitudes QR.
+
+30
+00:01:32,082 --> 00:01:35,060
+Lo abre y revisa lo que pidió la mesa.
+
+31
+00:01:34,872 --> 00:01:39,275
+Pulsa Confirmar pedido y los platos pasan a preparación.
+
+32
+00:01:39,908 --> 00:01:45,060
+Si el cliente llega sin usar el QR, el mesero toca una mesa libre, como la Mesa 5,
+
+33
+00:01:44,872 --> 00:01:49,553
+puede indicar cuántas personas se sientan, aunque es opcional, y abre el pedido.
+
+34
+00:01:49,365 --> 00:01:52,596
+Busca en la carta escribiendo parte del nombre,
+
+35
+00:01:52,408 --> 00:01:57,064
+elige el Sancocho y deja una nota para la cocina, por ejemplo, sin cilantro.
+
+36
+00:01:56,877 --> 00:02:00,060
+Después lo añade a la ronda.
+
+37
+00:02:00,693 --> 00:02:05,037
+Cuando la ronda está completa, con Enviar ronda, cada plato va a su estación:
+
+38
+00:02:05,125 --> 00:02:07,705
+la comida a la cocina y las bebidas al bar.
+
+39
+00:02:09,040 --> 00:02:13,142
+En la cocina, cada estación ve solo lo que le toca, en tres columnas:
+
+40
+00:02:13,183 --> 00:02:16,136
+por preparar, en preparación y listos para servir.
+
+41
+00:02:16,780 --> 00:02:19,625
+La nota del mesero sale resaltada en el ticket.
+
+42
+00:02:20,271 --> 00:02:24,576
+El cocinero pulsa Empezar a preparar y, cuando el plato sale, Marcar listo.
+
+43
+00:02:25,210 --> 00:02:29,191
+El tiempo de cada ticket se pone ámbar a los diez minutos y rojo a los veinte,
+
+44
+00:02:29,159 --> 00:02:31,594
+para ver de un vistazo qué se está atrasando.
+
+45
+00:02:32,227 --> 00:02:34,734
+El bar trabaja igual, con las bebidas.
+
+46
+00:02:36,091 --> 00:02:38,380
+Lo que está listo aparece en Para entregar.
+
+47
+00:02:39,012 --> 00:02:42,726
+En una mesa, quien sirve lleva el plato y lo marca como Servido.
+
+48
+00:02:43,360 --> 00:02:46,845
+En un pedido para llevar, como el de Ana Pérez en el mostrador,
+
+49
+00:02:46,983 --> 00:02:51,531
+se comprueba que esté todo listo, se anota quién lo recibe y se confirma la entrega.
+
+50
+00:02:52,165 --> 00:02:55,915
+Si todavía queda algo en preparación, el botón no se habilita.
+
+51
+00:02:57,263 --> 00:02:58,948
+Caja ve las cuentas del local.
+
+52
+00:02:59,593 --> 00:03:01,411
+La Mesa 3 pidió la cuenta.
+
+53
+00:03:02,056 --> 00:03:06,423
+Al abrirla se ven sus artículos y en qué quedó cada uno.
+
+54
+00:03:06,235 --> 00:03:10,216
+Cobrar en caja abre el cobro del punto de venta, con efectivo,
+
+55
+00:03:10,027 --> 00:03:13,899
+tarjeta o transferencia, y emite el comprobante fiscal.
+
+56
+00:03:13,711 --> 00:03:16,797
+Si el cliente quiere la factura a nombre de su empresa,
+
+57
+00:03:16,609 --> 00:03:20,385
+Cliente y comprobante permite elegirlo con su RNC antes de cobrar.
+
+58
+00:03:21,745 --> 00:03:26,185
+En Mis mesas, cada cuenta trae además lo que un restaurante usa a diario.
+
+59
+00:03:26,828 --> 00:03:30,410
+Al tocar la Mesa 1 aparecen la precuenta para revisar antes de pagar,
+
+60
+00:03:30,439 --> 00:03:33,719
+dividir la cuenta por artículos y calcular partes iguales.
+
+61
+00:03:34,364 --> 00:03:38,948
+Al pedir, el mesero elige las opciones de cada plato, como el término de la carne,
+
+62
+00:03:38,918 --> 00:03:42,753
+puede guardar los platos fuertes en espera y mandarlos a cocina cuando toca,
+
+63
+00:03:42,746 --> 00:03:45,446
+y marcar un plato agotado para que nadie lo pida.
+
+64
+00:03:46,079 --> 00:03:48,574
+También puede unir dos mesas en una sola cuenta,
+
+65
+00:03:48,640 --> 00:03:52,234
+y para anular un artículo necesita la clave de un supervisor.
+
+66
+00:03:52,867 --> 00:03:56,509
+Todo esto se ve paso a paso en el video Funciones del restaurante.
+
+67
+00:03:57,894 --> 00:03:59,978
+El supervisor ve todo el local.
+
+68
+00:04:00,622 --> 00:04:02,827
+Al tocar la cuenta de mesa de la Mesa 4,
+
+69
+00:04:02,977 --> 00:04:06,510
+en Más acciones puede cambiarla a otra mesa cuando los clientes se mudan,
+
+70
+00:04:06,516 --> 00:04:09,735
+transferirla a otro mesero o cancelarla con su motivo.
+
+71
+00:04:10,381 --> 00:04:13,926
+Lo que no se puede deshacer pide confirmación y queda en el historial.
+
+72
+00:04:14,559 --> 00:04:18,044
+Por último, en Configuración se decide cómo trabaja el local:
+
+73
+00:04:18,122 --> 00:04:22,114
+si usa plano de mesas, si prepara por estaciones y si tiene entrega.
+
+74
+00:04:22,748 --> 00:04:26,063
+Ahí también se dibuja el plano, se arma la carta por horario,
+
+75
+00:04:26,166 --> 00:04:29,409
+se definen las opciones de los platos y se elige al personal.
+
+76
+00:04:30,054 --> 00:04:32,936
+Cada función tiene su propio video en esta serie.

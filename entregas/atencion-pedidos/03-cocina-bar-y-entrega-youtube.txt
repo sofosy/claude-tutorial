@@ -1,0 +1,32 @@
+TÍTULO
+============================================================
+Atención y pedidos · Cocina, bar y entrega
+
+DESCRIPCIÓN
+============================================================
+⏱️ CAPÍTULOS
+00:00  La estación
+00:30  Empezar y marcar listo
+01:06  Entrega de un pedido para llevar
+
+📋 EN ESTE VIDEO APRENDERÁS
+• Leer la estación: por preparar, en preparación y listos
+• Empezar a preparar y marcar listo cada plato
+• Qué significan los colores del tiempo
+• Registrar la entrega de un pedido para llevar
+
+⚠️ ERRORES COMUNES
+• Marcar listo sin haber empezado: se puede, pero el equipo pierde el dato de qué se está preparando
+• Confirmar la entrega antes de que todo esté listo: el botón espera a que no quede nada en preparación
+
+🏷️ ETIQUETAS
+Germiva, ERP, facturación electrónica, DGII, República Dominicana, tutorial, software de gestión
+
+—
+Duración: 01:36
+
+TRANSCRIPCIÓN
+============================================================
+La cocina y el bar trabajan en Mi estación. Arriba se elige la estación; quien atiende varias cambia aquí entre Cocina y Bar. Cada plato que envía un mesero llega como un ticket y avanza por tres columnas: Por preparar, En preparación y Listos para servir. Cada ticket dice cuántos son, de qué pedido y mesa vienen, cuánto tiempo lleva y, resaltada en amarillo, la nota del mesero, como este mofongo sin cebolla.
+El cocinero toma los Tostones y pulsa Empezar a preparar: el ticket pasa a la columna del medio. El mofongo ya salió, así que pulsa Marcar listo. El ticket pasa a Listos para servir y el mesero lo ve al instante: su mesa se pone azul en el plano. El tiempo de cada ticket se pone ámbar a los diez minutos y rojo a los veinte, para ver qué se está atrasando. Si algo se acaba, Se agotó lo quita de la carta del personal y del código cu erre al momento. Imprimir comanda saca en papel lo pendiente de la estación. En el bar todo funciona igual, con las bebidas.
+Quien entrega trabaja en Para entregar, donde aparecen los pedidos con algo listo. El pedido para llevar de Ana Pérez ya tiene todo en Listo. Cuando ella llega al mostrador, anoto su nombre en Recibido por y pulso Confirmar entrega. El pedido sale de la lista y queda a la espera del cobro, si todavía no se pagó. Si quedara algún plato en preparación, el botón seguiría apagado y avisaría que faltan artículos.

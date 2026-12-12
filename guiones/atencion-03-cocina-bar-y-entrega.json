@@ -135,11 +135,21 @@
           "al_decir": "ámbar"
         },
         {
+          "resaltar": ".ticket:has-text('Tostones') button:has-text('Se agotó')",
+          "durante_ms": 3000,
+          "al_decir": "Se agotó"
+        },
+        {
+          "resaltar": "button:has-text('Imprimir comanda')",
+          "durante_ms": 3000,
+          "al_decir": "Imprimir comanda"
+        },
+        {
           "click": ".station .segmented button:has-text('Bar')",
           "al_decir": "bar"
         }
       ],
-      "narracion": "El cocinero toma los Tostones y pulsa Empezar a preparar: el ticket pasa a la columna del medio. El mofongo ya salió, así que pulsa Marcar listo. El ticket pasa a Listos para servir y el mesero lo ve al instante: su mesa se pone azul en el plano. El tiempo de cada ticket se pone ámbar a los diez minutos y rojo a los veinte, para ver qué se está atrasando. En el bar todo funciona igual, con las bebidas."
+      "narracion": "El cocinero toma los Tostones y pulsa Empezar a preparar: el ticket pasa a la columna del medio. El mofongo ya salió, así que pulsa Marcar listo. El ticket pasa a Listos para servir y el mesero lo ve al instante: su mesa se pone azul en el plano. El tiempo de cada ticket se pone ámbar a los diez minutos y rojo a los veinte, para ver qué se está atrasando. Si algo se acaba, Se agotó lo quita de la carta del personal y del código cu erre al momento. Imprimir comanda saca en papel lo pendiente de la estación. En el bar todo funciona igual, con las bebidas."
     },
     {
       "id": "03-entrega",

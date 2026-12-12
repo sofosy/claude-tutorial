@@ -1,0 +1,191 @@
+1
+00:00:03,097 --> 00:00:06,932
+La configuración del local está en la última función, Configuración,
+
+2
+00:00:06,987 --> 00:00:09,313
+y la usa quien administra el restaurante.
+
+3
+00:00:09,957 --> 00:00:12,378
+Arriba se elige el estado del servicio:
+
+4
+00:00:12,457 --> 00:00:16,847
+Activo para trabajar, Altas en pausa para terminar lo abierto sin recibir pedidos
+
+5
+00:00:16,658 --> 00:00:20,095
+nuevos, por ejemplo al cerrar la cocina, o Desactivado.
+
+6
+00:00:20,728 --> 00:00:23,815
+Después, tres opciones según cómo trabaja el local.
+
+7
+00:00:24,460 --> 00:00:28,068
+Plano del local, para atender por mesa con el plano a la vista.
+
+8
+00:00:28,713 --> 00:00:32,486
+Preparación, para que cada plato llegue a la cola de su estación.
+
+9
+00:00:33,120 --> 00:00:36,811
+Y Entrega, para registrar quién recibe los pedidos para llevar.
+
+10
+00:00:37,457 --> 00:00:40,832
+En Personal del local se eligen las personas que pueden operar aquí;
+
+11
+00:00:40,911 --> 00:00:43,948
+una lista vacía deja entrar a todo el que tenga el permiso.
+
+12
+00:00:45,292 --> 00:00:47,533
+Las estaciones son los lugares donde se prepara:
+
+13
+00:00:47,611 --> 00:00:49,828
+aquí hay dos, Cocina y Bar.
+
+14
+00:00:50,460 --> 00:00:53,172
+De cada una se elige quién la atiende y qué le llega,
+
+15
+00:00:53,286 --> 00:00:56,203
+por categorías de la carta o por artículos sueltos.
+
+16
+00:00:56,837 --> 00:01:00,358
+La Cocina recibe Entradas, Platos fuertes y Postres.
+
+17
+00:01:01,003 --> 00:01:03,981
+Si cambio a Bar, se ve que recibe las Bebidas.
+
+18
+00:01:04,626 --> 00:01:09,668
+Así, cuando el mesero envía una ronda, cada plato va solo a la estación que le toca.
+
+19
+00:01:11,023 --> 00:01:15,173
+En Menús de la carta QR se arma lo que ve el cliente desde el código de su mesa.
+
+20
+00:01:14,985 --> 00:01:18,057
+Cada menú tiene un nombre, sus categorías,
+
+21
+00:01:17,869 --> 00:01:21,065
+los días de la semana y el horario en que se sirve;
+
+22
+00:01:20,877 --> 00:01:24,506
+fuera de ese horario, el cliente lo ve como cerrado.
+
+23
+00:01:25,152 --> 00:01:27,925
+Aquí hay una sola carta, todos los días.
+
+24
+00:01:28,570 --> 00:01:30,594
+Con Añadir menú se puede crear otro,
+
+25
+00:01:30,696 --> 00:01:33,577
+por ejemplo un desayuno que solo salga por la mañana.
+
+26
+00:01:34,222 --> 00:01:38,263
+Las mismas categorías definen lo que el mesero encuentra al buscar en la carta.
+
+27
+00:01:39,610 --> 00:01:43,168
+En Opciones de los platos se definen las preguntas que el mesero y el cliente
+
+28
+00:01:42,980 --> 00:01:44,798
+responden con un toque al pedir.
+
+29
+00:01:45,430 --> 00:01:49,857
+Aquí está el Término del churrasco, con medio, tres cuartos y bien cocido,
+
+30
+00:01:49,898 --> 00:01:50,992
+y es obligatoria:
+
+31
+00:01:51,130 --> 00:01:52,925
+no se puede enviar sin elegirla.
+
+32
+00:01:53,570 --> 00:01:55,401
+El acompañante es opcional.
+
+33
+00:01:56,046 --> 00:01:58,746
+Cada opción se aplica a categorías de la carta.
+
+34
+00:01:59,379 --> 00:02:03,093
+Con Añadir opción se crea otra, como el tipo de leche del café.
+
+35
+00:02:04,454 --> 00:02:06,647
+El plano se dibuja con Editar plano.
+
+36
+00:02:07,291 --> 00:02:10,618
+A la izquierda están las mesas y los obstáculos que se pueden añadir:
+
+37
+00:02:10,685 --> 00:02:16,138
+mesas cuadradas, redondas y largas, barras, columnas, paredes y puertas.
+
+38
+00:02:16,784 --> 00:02:19,725
+Al tocar un elemento se abren sus opciones junto a él.
+
+39
+00:02:20,371 --> 00:02:21,621
+Toco la Mesa 5:
+
+40
+00:02:21,735 --> 00:02:25,908
+puedo duplicarla, girarla, bloquearla para que no se mueva por accidente,
+
+41
+00:02:25,974 --> 00:02:27,853
+cambiar sus plazas o retirarla.
+
+42
+00:02:28,498 --> 00:02:31,440
+Pulso Duplicar y aparece una copia con sus sillas;
+
+43
+00:02:31,457 --> 00:02:32,515
+ahora la giro.
+
+44
+00:02:33,148 --> 00:02:34,665
+Todo esto es un borrador:
+
+45
+00:02:34,803 --> 00:02:37,370
+el equipo no lo ve hasta pulsar Publicar plano.
+
+46
+00:02:38,015 --> 00:02:40,848
+Como era solo una prueba, pulso Descartar.
+
+47
+00:02:41,482 --> 00:02:44,036
+El aviso recuerda que lo no publicado se pierde;
+
+48
+00:02:44,030 --> 00:02:46,331
+confirmo y vuelvo a la configuración.

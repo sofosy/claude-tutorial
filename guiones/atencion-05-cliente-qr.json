@@ -86,7 +86,7 @@
           "al_decir": "Editar plano"
         },
         {
-          "click": "app-floor-editor .point:has-text('Mesa 2')",
+          "click": "section.workspace .point:has-text('Mesa 2')",
           "al_decir": "Mesa 2"
         },
         {
@@ -143,6 +143,18 @@
           "al_decir": "Morir soñando"
         },
         {
+          "click": "button[aria-label='Elegir opción de Churrasco a la parrilla']",
+          "al_decir": "Churrasco"
+        },
+        {
+          "click": "cdk-dialog-container .choices button:has-text('Medio')",
+          "al_decir": "Medio"
+        },
+        {
+          "click": "cdk-dialog-container button.primary",
+          "al_decir": "Añadir al pedido"
+        },
+        {
           "click": ".bar button.primary",
           "al_decir": "Ver pedido"
         },
@@ -161,7 +173,7 @@
           "al_decir": "vuelve a la carta"
         }
       ],
-      "narracion": "Al escanear el código, el cliente abre la carta en su teléfono, sin instalar nada y sin crear una cuenta. La página ya sabe que está en la Mesa 2. Ve solo lo que el local sirve a esa hora, con fotos y precios con ITBIS. Añade unos Tostones con queso frito y un Morir soñando, pulsa Ver pedido, revisa las cantidades y lo envía. La carta le confirma que el pedido fue recibido y que el personal lo revisará. Desde ahí vuelve a la carta por si quiere algo más."
+      "narracion": "Al escanear el código, el cliente abre la carta en su teléfono, sin instalar nada y sin crear una cuenta. La página ya sabe que está en la Mesa 2. Ve solo lo que el local sirve a esa hora, con fotos y precios con ITBIS. Añade unos Tostones con queso frito y un Morir soñando. El Churrasco pregunta primero el término de la carne: elige Medio y pulsa Añadir al pedido. Si algo se agotó, sale marcado y no se puede pedir. Pulsa Ver pedido, revisa las cantidades y lo envía. La carta le confirma que el pedido fue recibido y que el personal lo revisará. Desde ahí vuelve a la carta por si quiere algo más."
     },
     {
       "id": "03-resena",
@@ -190,7 +202,7 @@
           "al_decir": "Enviar reseña"
         }
       ],
-      "narracion": "Al final de la carta, el cliente puede dejar una reseña o una sugerencia. Pulsa Dejar reseña, marca cinco estrellas, escribe un comentario si quiere y pulsa Enviar reseña. Las sugerencias funcionan igual, sin estrellas."
+      "narracion": "Al final de la carta, el cliente puede dejar una reseña o una sugerencia. Pulsa Dejar reseña, marca cinco estrellas, escribe un comentario si quiere, por ejemplo, que la atención fue muy buena y el mofongo estaba delicioso, y al final pulsa Enviar reseña. Las sugerencias funcionan igual, sin estrellas."
     },
     {
       "id": "04-bandeja",

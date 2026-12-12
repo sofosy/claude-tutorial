@@ -1,0 +1,34 @@
+TÍTULO
+============================================================
+Atención y pedidos · Caja y supervisión
+
+DESCRIPCIÓN
+============================================================
+⏱️ CAPÍTULOS
+00:00  Las cuentas por cobrar
+00:21  Cobrar la cuenta
+00:47  La vista del supervisor
+01:13  Anular y cancelar con motivo
+
+📋 EN ESTE VIDEO APRENDERÁS
+• Encontrar las cuentas que esperan cobro
+• Cobrar en caja y elegir el cliente del comprobante
+• Supervisar todo el local y transferir una cuenta
+• Anular un artículo o cancelar un pedido con su motivo
+
+⚠️ ERRORES COMUNES
+• Cancelar sin motivo: el sistema lo pide y no deja seguir
+• Cobrar desde fuera de Atención y pedidos: la cuenta de la mesa queda abierta
+
+🏷️ ETIQUETAS
+Germiva, ERP, facturación electrónica, DGII, República Dominicana, tutorial, software de gestión
+
+—
+Duración: 01:49
+
+TRANSCRIPCIÓN
+============================================================
+Caja trabaja en Por cobrar. Ahí están todas las cuentas pendientes del local, y con los filtros de arriba se ven solo las solicitadas, las de mesas o las de mostrador. La Mesa 3 ya pidió la suya. Al abrirla aparecen sus artículos, cuántos de cada uno y el total.
+Cobrar en caja abre el cobro del punto de venta con el total de la cuenta. Ahí se paga en efectivo, con tarjeta, por transferencia o combinando medios, se agrega la propina legal si aplica y se emite el comprobante fiscal. Si el cliente quiere la factura con crédito fiscal, Cliente y comprobante permite elegir la empresa por su RNC y el tipo de comprobante antes de cobrar. Al terminar, la mesa queda libre en el plano.
+El supervisor entra en Vista del local y ve todas las mesas y los pedidos de mostrador, sin importar quién los atiende. Los colores del plano dicen el estado de cada mesa: libre, ocupada, con algo listo o esperando la cuenta. Toco la Mesa 1 y abro Más acciones. Si el mesero termina su turno, el supervisor elige otro responsable y pulsa Transferir: la mesa pasa a la lista de esa persona.
+Cuando un plato ya enviado no se va a servir, se anula. Primero escribo el motivo, por ejemplo que el cliente cambió de idea, y pulso Anular en el artículo. El sistema pide una confirmación: al anularlo, la estación deja de prepararlo, no se cobra y el motivo queda en el historial con quién lo hizo. Esta vez no lo confirmo y pulso Volver. Un mesero también puede anular, pero con la clave de un supervisor del local. El mismo motivo sirve para Cancelar pedido, que cierra la cuenta completa y libera la mesa.

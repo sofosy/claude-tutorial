@@ -59,7 +59,7 @@
   },
   "portada_s": 4,
   "aprenderas": [
-    "Abrir una mesa indicando cuántas personas se sientan",
+    "Abrir una mesa; indicar cuántas personas se sientan es opcional",
     "Armar una ronda: buscar en la carta, cantidad, nota para la cocina, quitar antes de enviar",
     "Marcar servido, solicitar la cuenta y cambiar la cuenta de mesa",
     "Tomar un pedido para llevar en el mostrador"
@@ -109,7 +109,7 @@
           "al_decir": "Abrir pedido"
         }
       ],
-      "narracion": "El mesero trabaja en Mis mesas. Ve el plano con las mesas de su zona y el estado de cada una. Llega una familia y se sienta en la Mesa 5, que está libre. La toco y el panel pregunta cuántas personas se sientan: subo a cuatro personas. El sistema no deja pasar de las plazas que tiene la mesa en el plano. Pulso Abrir pedido y la mesa pasa a verde, en atención."
+      "narracion": "El mesero trabaja en Mis mesas. Ve el plano con las mesas de su zona y el estado de cada una. Llega una familia y se sienta en la Mesa 5, que está libre. La toco y el panel permite indicar cuántas personas se sientan, aunque es opcional: subo a cuatro personas. El sistema no deja pasar de las plazas que tiene la mesa en el plano. Pulso Abrir pedido y la mesa pasa a verde, en atención."
     },
     {
       "id": "02-ronda",

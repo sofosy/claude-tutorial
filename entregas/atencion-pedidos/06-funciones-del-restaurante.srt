@@ -1,0 +1,199 @@
+1
+00:00:03,097 --> 00:00:05,062
+En esta vista entramos como mesero.
+
+2
+00:00:05,692 --> 00:00:08,442
+Llega una pareja y se sienta en la Mesa 5.
+
+3
+00:00:09,074 --> 00:00:13,333
+La toco y el panel ofrece indicar cuántas personas se sientan, pero es opcional:
+
+4
+00:00:13,446 --> 00:00:16,134
+si hay prisa, se puede dejar para después.
+
+5
+00:00:16,780 --> 00:00:20,385
+Pulso Abrir pedido y la mesa queda en atención con un solo toque.
+
+6
+00:00:21,724 --> 00:00:23,023
+Piden un Churrasco.
+
+7
+00:00:23,667 --> 00:00:25,147
+Lo busco y lo elijo.
+
+8
+00:00:25,782 --> 00:00:27,635
+Debajo aparecen sus opciones:
+
+9
+00:00:27,713 --> 00:00:29,737
+el término de la carne es obligatoria,
+
+10
+00:00:29,863 --> 00:00:32,479
+así que el botón de añadir espera a que la elija;
+
+11
+00:00:32,509 --> 00:00:34,326
+el acompañante es opcional.
+
+12
+00:00:34,960 --> 00:00:38,469
+Toco Tres cuartos y Tostones, y pulso Añadir a la ronda.
+
+13
+00:00:39,114 --> 00:00:42,986
+La cocina verá esas opciones en el ticket, sin escribir notas.
+
+14
+00:00:44,334 --> 00:00:46,974
+El plato fuerte no debe salir antes que la entrada.
+
+15
+00:00:47,618 --> 00:00:48,941
+Pulso Guardar en espera:
+
+16
+00:00:49,067 --> 00:00:52,383
+queda en la cuenta como En espera y la cocina todavía no lo ve.
+
+17
+00:00:53,028 --> 00:00:54,037
+Ahora la entrada:
+
+18
+00:00:54,164 --> 00:00:58,192
+busco y elijo Tostones con queso frito, lo añado y pulso Enviar ronda,
+
+19
+00:00:58,294 --> 00:00:59,605
+que sale de inmediato.
+
+20
+00:01:00,251 --> 00:01:03,638
+Cuando terminan la entrada, un solo botón manda lo retenido:
+
+21
+00:01:03,729 --> 00:01:05,475
+Enviar a cocina lo que espera.
+
+22
+00:01:06,826 --> 00:01:09,165
+La cocina avisa que se acabó el pescado.
+
+23
+00:01:09,796 --> 00:01:12,750
+Lo busco, lo elijo y pulso Marcar agotado.
+
+24
+00:01:13,396 --> 00:01:16,650
+Desde ese momento aparece tachado y nadie lo puede pedir:
+
+25
+00:01:16,777 --> 00:01:19,935
+ni los meseros ni los clientes desde el código cu erre.
+
+26
+00:01:20,569 --> 00:01:24,102
+En la lista de Agotados se reactiva con un toque cuando vuelva a haber.
+
+27
+00:01:25,465 --> 00:01:27,960
+Para revisar antes de pagar está Imprimir precuenta,
+
+28
+00:01:28,073 --> 00:01:29,844
+que saca el detalle con el total;
+
+29
+00:01:29,945 --> 00:01:31,716
+no es un comprobante fiscal.
+
+30
+00:01:32,347 --> 00:01:36,956
+Si quieren dividir en partes iguales, pulso Partes iguales y subo a tres personas:
+
+31
+00:01:37,070 --> 00:01:40,748
+el sistema dice cuánto paga cada uno, con el ITBIS incluido.
+
+32
+00:01:41,382 --> 00:01:45,301
+Si prefieren pagar cada quien lo suyo, uso Dividir por artículos.
+
+33
+00:01:45,947 --> 00:01:48,780
+Marco los tostones y pulso Separar en otra cuenta.
+
+34
+00:01:49,425 --> 00:01:53,441
+Se crea una Cuenta separada con ese plato, lista para cobrarse aparte,
+
+35
+00:01:53,495 --> 00:01:55,337
+y la mesa sigue con lo demás.
+
+36
+00:01:56,692 --> 00:01:59,405
+Los amigos de la Mesa 6 se pasan con la pareja.
+
+37
+00:02:00,048 --> 00:02:02,507
+Toco la Mesa 6 y abro Más acciones.
+
+38
+00:02:03,152 --> 00:02:06,420
+En Unir con la cuenta de elijo la Mesa 5 y pulso Unir cuentas.
+
+39
+00:02:06,233 --> 00:02:10,320
+El aviso dice qué pasa a la otra cuenta antes de hacerlo;
+
+40
+00:02:10,133 --> 00:02:10,695
+confirmo.
+
+41
+00:02:10,737 --> 00:02:16,794
+Todo lo pedido pasa a la Mesa 5 y la Mesa 6 queda libre para otros clientes.
+
+42
+00:02:18,152 --> 00:02:19,801
+Por último, anular.
+
+43
+00:02:20,444 --> 00:02:22,975
+Un café se pidió por error y pulso Anular.
+
+44
+00:02:23,610 --> 00:02:25,342
+Como el mesero no es supervisor,
+
+45
+00:02:25,481 --> 00:02:29,062
+el sistema pide el motivo y la clave de un supervisor del local.
+
+46
+00:02:29,709 --> 00:02:33,411
+El supervisor escribe su clave, que no se guarda en ningún lado;
+
+47
+00:02:33,501 --> 00:02:34,920
+vuelvo a pulsar Anular.
+
+48
+00:02:35,554 --> 00:02:38,870
+El aviso repite el artículo y el motivo para revisarlos;
+
+49
+00:02:38,899 --> 00:02:39,679
+confirmo.
+
+50
+00:02:40,324 --> 00:02:44,896
+El café queda anulado, no se cobra, y en el historial queda quién lo aprobó.
