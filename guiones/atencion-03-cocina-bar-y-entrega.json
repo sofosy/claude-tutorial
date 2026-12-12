@@ -71,6 +71,19 @@
   ],
   "pasos": [
     {
+      "id": "00-introduccion",
+      "rotulo": "Introducción",
+      "capitulo": "De qué trata",
+      "texto_pantalla": "Atención y pedidos · Cocina, bar y entrega",
+      "tarjeta": {
+        "encabezado": "Atención y pedidos",
+        "titulo": "Cocina, bar y entrega",
+        "subtitulo": "Estación · Empezar y marcar listo · Entrega para llevar",
+        "pie": "Germiva ERP · Tutorial"
+      },
+      "narracion": "En este video de Atención y pedidos verás cómo la cocina y el bar reciben los platos en su estación, los empiezan y los marcan listos, y cómo se entrega un pedido para llevar."
+    },
+    {
       "id": "01-la-estacion",
       "navegar": "/atencion-pedidos",
       "ruta": "Atención y pedidos › Mi estación",

@@ -77,6 +77,19 @@
   ],
   "pasos": [
     {
+      "id": "00-introduccion",
+      "rotulo": "Introducción",
+      "capitulo": "De qué trata",
+      "texto_pantalla": "Atención y pedidos · Funciones del restaurante",
+      "tarjeta": {
+        "encabezado": "Atención y pedidos",
+        "titulo": "Funciones del restaurante",
+        "subtitulo": "Abrir en un paso · Opciones y extras · Tiempos · Agotados · Dividir y unir · Clave",
+        "pie": "Germiva ERP · Tutorial"
+      },
+      "narracion": "En este video de Atención y pedidos verás las funciones propias de un restaurante: abrir una mesa en un paso, las opciones y extras de los platos, retener y disparar tiempos, marcar un plato agotado, la precuenta y dividir la cuenta, unir mesas y anular con la clave del supervisor."
+    },
+    {
       "id": "01-abrir-sin-personas",
       "navegar": "/atencion-pedidos",
       "ruta": "Atención y pedidos › Mis mesas",

@@ -70,6 +70,19 @@
   ],
   "pasos": [
     {
+      "id": "00-introduccion",
+      "rotulo": "Introducción",
+      "capitulo": "Qué es Atención y pedidos",
+      "texto_pantalla": "Atención y pedidos · el servicio del restaurante, de la mesa a la caja",
+      "tarjeta": {
+        "encabezado": "Atención y pedidos",
+        "titulo": "El servicio del restaurante, de la mesa a la caja",
+        "subtitulo": "Mesero · Mostrador · Cocina y bar · Entrega · Caja · Supervisor · Pedidos por QR",
+        "pie": "Germiva ERP · Tutorial"
+      },
+      "narracion": "Este video presenta Atención y pedidos, el módulo de Germiva para restaurantes, cafeterías y bares. Con él, el local toma los pedidos en la mesa o en el mostrador, los manda a la cocina y al bar, los entrega y los cobra, todo en el mismo sistema. En los próximos minutos verás qué hace cada rol del local, cómo pide el cliente desde el código QR de su mesa y las funciones propias de un restaurante. Cada parte tiene después su propio video, con el detalle."
+    },
+    {
       "id": "01-el-local",
       "navegar": "/atencion-pedidos",
       "ruta": "Atención y pedidos",
@@ -113,7 +126,7 @@
           "al_decir": "leyenda"
         }
       ],
-      "narracion": "Atención y pedidos organiza el servicio de un restaurante, desde que el cliente se sienta hasta que paga. Arriba están las funciones del local, una por cada rol: el mesero atiende sus mesas, el mostrador toma pedidos para llevar, la cocina y el bar preparan, entrega lleva los platos, caja cobra, el supervisor ve todo el local y quien configura arma el plano y la carta. Cada persona ve solo las funciones de su rol; aquí entramos como supervisora, así que las vemos todas. Este es el plano del salón: cada figura es una mesa con sus sillas, y su color dice cómo va. Blanca está libre. Verde está en atención. Azul tiene platos listos para servir. Y naranja ya pidió la cuenta. La leyenda de abajo cuenta cuántas mesas hay en cada estado."
+      "narracion": "Lo encuentras en el menú lateral, como Atención y pedidos. Organiza el servicio desde que el cliente se sienta hasta que paga. Arriba están las funciones del local, una por cada rol: el mesero atiende sus mesas, el mostrador toma pedidos para llevar, la cocina y el bar preparan, entrega lleva los platos, caja cobra, el supervisor ve todo el local y quien configura arma el plano y la carta. Cada persona ve solo las funciones de su rol; aquí entramos como supervisora, así que las vemos todas. Este es el plano del salón: cada figura es una mesa con sus sillas, y su color dice cómo va. Blanca está libre. Verde está en atención. Azul tiene platos listos para servir. Y naranja ya pidió la cuenta. La leyenda de abajo cuenta cuántas mesas hay en cada estado."
     },
     {
       "id": "02-cliente-qr",
