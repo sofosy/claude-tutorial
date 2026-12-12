@@ -1,0 +1,37 @@
+TÍTULO
+============================================================
+Atención y pedidos · El mesero y el mostrador
+
+DESCRIPCIÓN
+============================================================
+⏱️ CAPÍTULOS
+00:00  Abrir una mesa
+00:29  Armar y enviar la ronda
+01:12  Servir y solicitar la cuenta
+01:34  Cambiar la cuenta de mesa
+01:55  Pedido para llevar
+
+📋 EN ESTE VIDEO APRENDERÁS
+• Abrir una mesa; indicar cuántas personas se sientan es opcional
+• Armar una ronda: categorías, añadir con un toque, cantidad y nota para la cocina
+• Marcar servido, solicitar la cuenta y cambiar la cuenta de mesa
+• Tomar un pedido para llevar en el mostrador
+
+⚠️ ERRORES COMUNES
+• Olvidar Enviar ronda: lo añadido no llega a la cocina hasta enviarlo
+• Escribir la nota en el artículo equivocado: cada artículo de la ronda tiene su propia nota
+• Querer abrir una segunda cuenta en una mesa ocupada: una mesa tiene una sola cuenta abierta
+
+🏷️ ETIQUETAS
+Germiva, ERP, facturación electrónica, DGII, República Dominicana, tutorial, software de gestión
+
+—
+Duración: 02:20
+
+TRANSCRIPCIÓN
+============================================================
+El mesero trabaja en Mis mesas. Ve el plano con las mesas de su zona y el estado de cada una. Llega una familia y se sienta en la Mesa 5, que está libre. La toco y el panel permite indicar cuántas personas se sientan, aunque es opcional: subo a cuatro personas. El sistema no deja pasar de las plazas que tiene la mesa en el plano. Pulso Abrir pedido y la mesa pasa a verde, en atención.
+Ahora la ronda. Debajo del buscador están las categorías de la carta. Toco Platos fuertes y un toque en Mofongo de chicharrón lo añade a la ronda; otro toque, y ya son dos. En la ronda escribo una nota para la cocina: Sin cebolla. Para buscar por nombre, escribo parte de él, jugo, y toco el de chinola. Abajo queda la ronda sin enviar: cada artículo tiene menos y más para la cantidad, Se agotó si la cocina avisa que no hay, y Quitar. Si un plato tiene opciones, como el término de la carne, primero se eligen. Cuando está lista, pulso Enviar ronda: la cocina recibe el mofongo y el bar el jugo, y en la cuenta cada artículo aparece como Enviado.
+Cierro el panel. La Mesa 1 está en azul: tiene algo listo para servir. La toco y veo que el Jugo de chinola dice Listo. Lo llevo a la mesa y pulso Servido. Cuando los clientes piden la cuenta, pulso Solicitar cuenta: la mesa se pone naranja, caja la ve en su lista y ya no se pueden añadir rondas.
+A veces los clientes se mudan de mesa. La pareja de la Mesa 4 prefiere la mesa larga. Toco la Mesa 4 y abro Más acciones. En Cambiar a la mesa solo aparecen las mesas libres con plazas suficientes; elijo la Mesa 6 y pulso Cambiar de mesa. La cuenta se muda con todo lo pedido y la Mesa 4 queda libre.
+Para los pedidos que no van a una mesa está el Mostrador. Escribo el nombre de quien lo va a retirar, Luis Gómez, y pulso Abrir pedido. Lo demás es igual que en una mesa: busco la bandera y un toque en La bandera dominicana la añade; en la ronda anoto Para llevar y envío. Cuando esté listo, quien entrega registra que Luis lo recibió.

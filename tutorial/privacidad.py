@@ -93,7 +93,11 @@ JS_APLICAR = """(pares) => {
 NO_PERSONALES = ("product", "producto", "item", "articulo", "artículo",
                  "servicio", "service", "categor", "marca", "brand",
                  "usuario", "username", "archivo", "file", "banco", "bank",
-                 "moneda", "currency", "plan", "template", "plantilla")
+                 "moneda", "currency", "plan", "template", "plantilla",
+                 # atención y pedidos: estaciones, zonas, cartas y opciones se
+                 # llaman «stationName», «menuName»… y no son de una persona
+                 "station", "estacion", "estación", "zone", "zona", "menu",
+                 "option", "opcion", "opción", "table", "mesa")
 
 
 def _tipo_de(sel_o_texto, elemento_info):
@@ -176,6 +180,12 @@ def sustituir(pag, cfg, previo=None):
     # grabación quedaba congelada. Tope corto y se sigue con el siguiente.
     for e in pag.locator("input,textarea").all():
         try:
+            # un buscador guarda lo que escribió el guion, no un dato de nadie:
+            # «Escribe parte del nombre» convertía «churr» en «Carmen» y, como
+            # la sustitución es sobre todo el texto, «tostones» en «María
+            # Fernandaones». Lo que encuentre lo cubren las reglas 1 y 3.
+            if (e.get_attribute("type", timeout=800) or "").lower() == "search":
+                continue
             pista = " ".join(filter(None, [e.get_attribute(a, timeout=800) for a in
                                            ("formcontrolname", "name", "id", "placeholder")]))
             tipo = _tipo_de(None, pista)

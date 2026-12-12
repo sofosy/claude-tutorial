@@ -1,0 +1,191 @@
+{
+  "titulo": "Atención y pedidos · Caja y supervisión",
+  "_comentario": "Video 5 de la serie. Datos de seeds/atencion-pedidos/preparar.sh: Mesa 3 pidió la cuenta; Mesa 1 con artículos en curso; Mesa 4 abierta y vacía.",
+  "base_url": "http://localhost:4200",
+  "sesion": {
+    "tipo": "api",
+    "url": "http://localhost:3001/api/auth/dev/login",
+    "cuerpo": {
+      "username": "admin",
+      "password": "admin"
+    },
+    "clave": "aut",
+    "extra": {
+      "__v": 2
+    },
+    "navegar": "/home"
+  },
+  "setup": {
+    "tipo": "shell",
+    "cmd": "sh seeds/atencion-pedidos/preparar.sh",
+    "guardar_en": "qr"
+  },
+  "voz": {
+    "id": "es-DO-RamonaNeural",
+    "velocidad": "+15%"
+  },
+  "musica": {
+    "archivo": "marca/musica/elevator-music-mcculloch.mp3",
+    "volumen_db": -32,
+    "ducking": true,
+    "fade_s": 2
+  },
+  "loudnorm": {
+    "lufs": -14,
+    "tp": -1.5
+  },
+  "marca_video": {
+    "entrada_s": 3,
+    "cierre_s": 3
+  },
+  "rotulo_paso": {
+    "segundos": 3.5
+  },
+  "pronunciacion": {
+    "QR": "cu erre",
+    "ITBIS": "itbís",
+    "RNC": "erre ene ce"
+  },
+  "privacidad": {
+    "permitidos": [
+      "germiva",
+      "sofosy",
+      "admin",
+      "ana pérez",
+      "pérez",
+      "luis gómez",
+      "gómez"
+    ]
+  },
+  "portada_s": 4,
+  "aprenderas": [
+    "Encontrar las cuentas que esperan cobro",
+    "Cobrar en caja, elegir el cliente del comprobante y aplicar un descuento",
+    "Supervisar todo el local y transferir una cuenta",
+    "Anular un artículo o cancelar un pedido con su motivo"
+  ],
+  "errores_comunes": [
+    "Cancelar sin motivo: el sistema lo pide y no deja seguir",
+    "Cobrar desde fuera de Atención y pedidos: la cuenta de la mesa queda abierta"
+  ],
+  "pasos": [
+    {
+      "id": "01-por-cobrar",
+      "navegar": "/atencion-pedidos",
+      "ruta": "Atención y pedidos › Por cobrar",
+      "texto_pantalla": "Por cobrar · las cuentas del local",
+      "rotulo": "Por cobrar",
+      "capitulo": "Las cuentas por cobrar",
+      "acciones": [
+        {
+          "click": ".tabs button:has-text('Por cobrar')",
+          "al_decir": "Por cobrar"
+        },
+        {
+          "resaltar": ".segmented.filters",
+          "durante_ms": 3500,
+          "al_decir": "filtros"
+        },
+        {
+          "click": ".queue-list button.choice:has-text('Mesa 3')",
+          "al_decir": "Mesa 3"
+        },
+        {
+          "resaltar": "ul.lines",
+          "durante_ms": 4000,
+          "al_decir": "artículos"
+        }
+      ],
+      "narracion": "Caja trabaja en Por cobrar. Ahí están todas las cuentas pendientes del local, y con los filtros de arriba se ven solo las solicitadas, las de mesas o las de mostrador. La Mesa 3 ya pidió la suya. Al abrirla aparecen sus artículos, cuántos de cada uno y el total."
+    },
+    {
+      "id": "02-cobrar",
+      "ruta": "Por cobrar › Mesa 3",
+      "texto_pantalla": "Cobrar en caja · Cliente, comprobante o descuento",
+      "rotulo": "Cobrar",
+      "capitulo": "Cobrar la cuenta",
+      "acciones": [
+        {
+          "resaltar": "button:has-text('Cobrar en caja')",
+          "durante_ms": 4500,
+          "al_decir": "Cobrar en caja"
+        },
+        {
+          "resaltar": "button:has-text('Cliente, comprobante o descuento')",
+          "durante_ms": 5000,
+          "al_decir": "Cliente, comprobante o descuento"
+        }
+      ],
+      "narracion": "Cobrar en caja abre el cobro del punto de venta con el total de la cuenta. Ahí se paga en efectivo, con tarjeta, por transferencia o combinando medios, se agrega la propina legal si aplica y se emite el comprobante fiscal. Si el cliente quiere la factura con crédito fiscal, Cliente, comprobante o descuento permite elegir la empresa por su RNC y el tipo de comprobante. Ahí también se aplica un descuento del catálogo de la empresa; una cortesía de la casa es un descuento del cien por ciento. Al terminar, la mesa queda libre en el plano."
+    },
+    {
+      "id": "03-supervisor",
+      "ruta": "Atención y pedidos › Vista del local",
+      "texto_pantalla": "Vista del local · todo el servicio de un vistazo",
+      "rotulo": "Supervisión",
+      "capitulo": "La vista del supervisor",
+      "acciones": [
+        {
+          "click": ".tabs button:has-text('Vista del local')",
+          "al_decir": "Vista del local"
+        },
+        {
+          "resaltar": ".floor-layout",
+          "durante_ms": 5000,
+          "cursor": false,
+          "al_decir": "colores"
+        },
+        {
+          "click": ".point:has-text('Mesa 1')",
+          "al_decir": "Mesa 1"
+        },
+        {
+          "click": "details.more summary",
+          "al_decir": "Más acciones"
+        },
+        {
+          "resaltar": "select[name='assignee']",
+          "durante_ms": 4000,
+          "al_decir": "Transferir"
+        }
+      ],
+      "narracion": "El supervisor entra en Vista del local y ve todas las mesas y los pedidos de mostrador, sin importar quién los atiende. Los colores del plano dicen el estado de cada mesa: libre, ocupada, con algo listo o esperando la cuenta. Toco la Mesa 1 y abro Más acciones. Si el mesero termina su turno, el supervisor, o el propio mesero en su mesa, elige otro responsable y pulsa Transferir: la mesa pasa a la lista de esa persona."
+    },
+    {
+      "id": "04-anular-y-cancelar",
+      "ruta": "Vista del local › Mesa 1",
+      "texto_pantalla": "Anular un artículo o cancelar el pedido",
+      "rotulo": "Anular y cancelar",
+      "capitulo": "Anular y cancelar con motivo",
+      "acciones": [
+        {
+          "escribir": {
+            "sel": "details.more input[placeholder^='Ej.']",
+            "texto": "El cliente cambió de idea"
+          },
+          "al_decir": "motivo"
+        },
+        {
+          "click": "ul.lines button:has-text('Anular') >> nth=0",
+          "al_decir": "pulso Anular"
+        },
+        {
+          "resaltar": "mat-dialog-container",
+          "durante_ms": 5000,
+          "cursor": false,
+          "al_decir": "confirmación"
+        },
+        {
+          "click": "mat-dialog-container button:has-text('Volver')",
+          "al_decir": "pulso Volver"
+        },
+        {
+          "resaltar": "details.more button.danger",
+          "durante_ms": 4000,
+          "al_decir": "Cancelar pedido"
+        }
+      ],
+      "narracion": "Cuando un plato ya enviado no se va a servir, se anula. Primero escribo el motivo, por ejemplo que el cliente cambió de idea, y pulso Anular en el artículo. El sistema pide una confirmación: al anularlo, la estación deja de prepararlo, no se cobra y el motivo queda en el historial con quién lo hizo. Esta vez no lo confirmo y pulso Volver. Un mesero también puede anular, pero con la clave de un supervisor del local. El mismo motivo sirve para Cancelar pedido, que cierra la cuenta completa y libera la mesa."
+    }
+  ]
+}

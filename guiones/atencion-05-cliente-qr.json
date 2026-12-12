@@ -1,0 +1,241 @@
+{
+  "titulo": "Atención y pedidos · El cliente pide por QR",
+  "_comentario": "Video 6 de la serie. Datos de seeds/atencion-pedidos/preparar.sh: QR activo en Mesa 2 (token en {{qr}}), con un pedido y una reseña ya enviados.",
+  "base_url": "http://localhost:4200",
+  "sesion": {
+    "tipo": "api",
+    "url": "http://localhost:3001/api/auth/dev/login",
+    "cuerpo": {
+      "username": "admin",
+      "password": "admin"
+    },
+    "clave": "aut",
+    "extra": {
+      "__v": 2
+    },
+    "navegar": "/home"
+  },
+  "setup": {
+    "tipo": "shell",
+    "cmd": "sh seeds/atencion-pedidos/preparar.sh",
+    "guardar_en": "qr"
+  },
+  "voz": {
+    "id": "es-DO-RamonaNeural",
+    "velocidad": "+15%"
+  },
+  "musica": {
+    "archivo": "marca/musica/elevator-music-mcculloch.mp3",
+    "volumen_db": -32,
+    "ducking": true,
+    "fade_s": 2
+  },
+  "loudnorm": {
+    "lufs": -14,
+    "tp": -1.5
+  },
+  "marca_video": {
+    "entrada_s": 3,
+    "cierre_s": 3
+  },
+  "rotulo_paso": {
+    "segundos": 3.5
+  },
+  "pronunciacion": {
+    "QR": "cu erre",
+    "ITBIS": "itbís",
+    "RNC": "erre ene ce"
+  },
+  "privacidad": {
+    "permitidos": [
+      "germiva",
+      "sofosy",
+      "admin",
+      "ana pérez",
+      "pérez",
+      "luis gómez",
+      "gómez"
+    ]
+  },
+  "portada_s": 4,
+  "aprenderas": [
+    "Generar el QR de una mesa e imprimirlo",
+    "Qué ve y qué puede hacer el cliente en la carta",
+    "Confirmar o descartar lo que llega desde el QR",
+    "Renovar un QR cuando el impreso se pierde"
+  ],
+  "errores_comunes": [
+    "Esperar que el pedido del QR llegue solo a la cocina: el personal lo confirma primero",
+    "Renovar el QR sin reemplazar el impreso: el viejo deja de funcionar"
+  ],
+  "pasos": [
+    {
+      "id": "01-generar-qr",
+      "navegar": "/atencion-pedidos",
+      "ruta": "Configuración › Editar plano",
+      "texto_pantalla": "Código QR para clientes",
+      "rotulo": "Generar el QR",
+      "capitulo": "El QR de cada mesa",
+      "acciones": [
+        {
+          "click": ".tabs button:has-text('Configuración')",
+          "al_decir": "Configuración"
+        },
+        {
+          "click": "button:has-text('Editar plano')",
+          "al_decir": "Editar plano"
+        },
+        {
+          "click": "section.workspace .point:has-text('Mesa 2')",
+          "al_decir": "Mesa 2"
+        },
+        {
+          "click": "app-point-qr summary",
+          "al_decir": "Código QR para clientes"
+        },
+        {
+          "resaltar": "app-point-qr .qr",
+          "durante_ms": 6000,
+          "cursor": false,
+          "al_decir": "Descargar QR"
+        },
+        {
+          "click": "app-point-qr button:has-text('Renovar')",
+          "al_decir": "Renovar"
+        },
+        {
+          "resaltar": "app-point-qr .qr p",
+          "durante_ms": 4500,
+          "cursor": false,
+          "al_decir": "dejará de funcionar"
+        },
+        {
+          "click": "app-point-qr button:has-text('Cancelar')",
+          "al_decir": "lo dejo"
+        },
+        {
+          "click": "button[aria-label='Volver al local']",
+          "al_decir": "vuelvo"
+        }
+      ],
+      "narracion": "Cada mesa tiene su propio código. Se genera en Configuración, con Editar plano: toco la Mesa 2 y abro Código QR para clientes. Si la mesa aún no lo tiene, se pulsa Generar QR. Esta ya lo tiene: puedo abrir la carta para ver lo que verá el cliente, o pulsar Descargar QR para imprimirlo y ponerlo en la mesa. Si el impreso se pierde o se daña, Renovar crea un código nuevo. Antes avisa que el anterior dejará de funcionar. Como no hace falta, lo dejo como está y vuelvo."
+    },
+    {
+      "id": "02-la-carta",
+      "navegar": "/carta/mesa/{{qr}}",
+      "al_decir_navegar": "teléfono",
+      "ruta": "Carta de la mesa (QR)",
+      "texto_pantalla": "La carta en el teléfono del cliente",
+      "rotulo": "La carta",
+      "capitulo": "Lo que ve el cliente",
+      "acciones": [
+        {
+          "resaltar": "header.brand",
+          "durante_ms": 3500,
+          "al_decir": "Mesa 2"
+        },
+        {
+          "click": "button[aria-label='Añadir Tostones con queso frito']",
+          "al_decir": "Tostones"
+        },
+        {
+          "click": "button[aria-label='Añadir Morir soñando']",
+          "al_decir": "Morir soñando"
+        },
+        {
+          "click": "button[aria-label='Elegir opción de Churrasco a la parrilla']",
+          "al_decir": "Churrasco"
+        },
+        {
+          "click": "cdk-dialog-container .choices button:has-text('Medio')",
+          "al_decir": "Medio"
+        },
+        {
+          "click": "cdk-dialog-container button.primary",
+          "al_decir": "Añadir al pedido"
+        },
+        {
+          "click": ".bar button.primary",
+          "al_decir": "Ver pedido"
+        },
+        {
+          "click": ".sendbar button.primary",
+          "al_decir": "envía"
+        },
+        {
+          "resaltar": "section.sent",
+          "durante_ms": 4500,
+          "cursor": false,
+          "al_decir": "recibido"
+        },
+        {
+          "click": "section.sent button.primary",
+          "al_decir": "vuelve a la carta"
+        }
+      ],
+      "narracion": "Al escanear el código, el cliente abre la carta en su teléfono, sin instalar nada y sin crear una cuenta. La página ya sabe que está en la Mesa 2. Ve solo lo que el local sirve a esa hora, con fotos y precios con ITBIS. Añade unos Tostones con queso frito y un Morir soñando. El Churrasco pregunta primero el término de la carne: elige Medio y pulsa Añadir al pedido. Si algo se agotó, sale marcado y no se puede pedir. Pulsa Ver pedido, revisa las cantidades y lo envía. La carta le confirma que el pedido fue recibido y que el personal lo revisará. Desde ahí vuelve a la carta por si quiere algo más."
+    },
+    {
+      "id": "03-resena",
+      "ruta": "Carta de la mesa (QR)",
+      "texto_pantalla": "Reseñas y sugerencias",
+      "rotulo": "Reseña",
+      "capitulo": "Reseñas y sugerencias",
+      "acciones": [
+        {
+          "click": ".extras button:has-text('Dejar reseña')",
+          "al_decir": "Dejar reseña"
+        },
+        {
+          "click": "fieldset.stars button[aria-label='5 de 5']",
+          "al_decir": "cinco estrellas"
+        },
+        {
+          "escribir": {
+            "sel": "textarea[name='comment']",
+            "texto": "Muy buena atención y el mofongo delicioso."
+          },
+          "al_decir": "comentario"
+        },
+        {
+          "click": "button:has-text('Enviar reseña')",
+          "al_decir": "Enviar reseña"
+        }
+      ],
+      "narracion": "Al final de la carta, el cliente puede dejar una reseña o una sugerencia. Pulsa Dejar reseña, marca cinco estrellas, escribe un comentario si quiere, por ejemplo, que la atención fue muy buena y el mofongo estaba delicioso, y al final pulsa Enviar reseña. Las sugerencias funcionan igual, sin estrellas."
+    },
+    {
+      "id": "04-bandeja",
+      "navegar": "/atencion-pedidos",
+      "ruta": "Atención y pedidos › Mis mesas › Solicitudes QR",
+      "texto_pantalla": "Solicitudes QR · confirmar o descartar",
+      "rotulo": "La bandeja",
+      "capitulo": "Confirmar lo que llega del QR",
+      "acciones": [
+        {
+          "click": "button:has-text('Solicitudes QR')",
+          "al_decir": "Solicitudes QR"
+        },
+        {
+          "resaltar": "app-guest-inbox ul.list",
+          "durante_ms": 5000,
+          "cursor": false,
+          "al_decir": "de qué mesa viene"
+        },
+        {
+          "click": "app-guest-inbox button:has-text('Confirmar pedido') >> nth=0",
+          "al_decir": "Confirmar pedido"
+        },
+        {
+          "click": "app-guest-inbox button:has-text('Descartar') >> nth=0",
+          "al_decir": "Descartar"
+        },
+        {
+          "click": "app-guest-inbox button:has-text('Marcar leído') >> nth=0",
+          "al_decir": "Marcar leído"
+        }
+      ],
+      "narracion": "Del lado del personal, todo lo que envían las mesas llega a Solicitudes QR, en el plano del mesero. Cada solicitud dice de qué mesa viene y qué pide. Confirmar pedido incorpora los artículos a la cuenta de la mesa, listos para enviarlos a la cocina. Si el pedido llegó repetido o por error, se pulsa Descartar. Las reseñas y sugerencias se leen aquí mismo y se archivan con Marcar leído. Así el cliente pide a su ritmo y el equipo mantiene el control de lo que entra a la cocina."
+    }
+  ]
+}

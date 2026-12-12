@@ -1,0 +1,353 @@
+{
+  "base_url": "http://localhost:4200",
+  "voz": {
+    "id": "es-DO-RamonaNeural",
+    "velocidad": "+15%"
+  },
+  "musica": {
+    "archivo": "marca/musica/elevator-music-mcculloch.mp3",
+    "volumen_db": -32,
+    "ducking": true,
+    "fade_s": 2
+  },
+  "loudnorm": {
+    "lufs": -14,
+    "tp": -1.5
+  },
+  "marca_video": {
+    "entrada_s": 3,
+    "cierre_s": 3
+  },
+  "rotulo_paso": {
+    "segundos": 3.5
+  },
+  "privacidad": {
+    "permitidos": [
+      "germiva",
+      "sofosy",
+      "admin",
+      "ana pérez",
+      "pérez",
+      "luis gómez",
+      "gómez",
+      "harold",
+      "mueller",
+      "harold mueller"
+    ]
+  },
+  "pronunciacion": {
+    "QR": "cu erre",
+    "ITBIS": "itbís",
+    "RNC": "erre ene ce"
+  },
+  "portada_s": 4,
+  "titulo": "Atención y pedidos · Funciones del restaurante",
+  "_comentario": "Opciones de los platos, tiempos (retener y disparar), agotados, precuenta, dividir la cuenta, unir mesas y anular con la clave del supervisor. Se graba con la sesión del mesero de prueba (rol con solo «Atender mesas»).",
+  "setup": {
+    "tipo": "shell",
+    "cmd": "sh seeds/atencion-pedidos/preparar.sh funciones",
+    "guardar_en": "qr"
+  },
+  "sesion": {
+    "tipo": "api",
+    "url": "http://localhost:3001/api/auth/dev/login",
+    "cuerpo": {
+      "username": "harold.mueller52",
+      "password": "admin"
+    },
+    "clave": "aut",
+    "extra": {
+      "__v": 2
+    },
+    "navegar": "/atencion-pedidos"
+  },
+  "aprenderas": [
+    "Abrir una mesa sin tener que indicar cuántas personas",
+    "Elegir las opciones de un plato, como el término de la carne",
+    "Guardar los platos fuertes en espera y mandarlos a cocina cuando toca",
+    "Marcar un plato agotado desde el salón",
+    "Imprimir la precuenta, dividir la cuenta y calcular partes iguales",
+    "Unir dos mesas en una sola cuenta",
+    "Anular un artículo con la clave de un supervisor"
+  ],
+  "errores_comunes": [
+    "Olvidar enviar lo que quedó en espera: la cocina no lo ve hasta pulsar «Enviar a cocina lo que espera»",
+    "Buscar «Añadir a la ronda» sin elegir la opción obligatoria: el botón espera a que la elijas",
+    "Esperar que la clave del supervisor quede guardada: se pide cada vez y no se guarda"
+  ],
+  "pasos": [
+    {
+      "id": "01-abrir-sin-personas",
+      "navegar": "/atencion-pedidos",
+      "ruta": "Atención y pedidos › Mis mesas",
+      "texto_pantalla": "Abrir una mesa · indicar las personas es opcional",
+      "rotulo": "Abrir mesa en un paso",
+      "capitulo": "Abrir una mesa en un paso",
+      "acciones": [
+        {
+          "click": ".point:has-text('Mesa 5')",
+          "al_decir": "Mesa 5"
+        },
+        {
+          "resaltar": ".open-form .stepper",
+          "durante_ms": 3000,
+          "al_decir": "opcional"
+        },
+        {
+          "click": ".open-form button.primary",
+          "al_decir": "Abrir pedido"
+        }
+      ],
+      "narracion": "En esta vista entramos como mesero. Llega una pareja y se sienta en la Mesa 5. La toco y el panel ofrece indicar cuántas personas se sientan, pero es opcional: si hay prisa, se puede dejar para después. Pulso Abrir pedido y la mesa queda en atención con un solo toque."
+    },
+    {
+      "id": "02-opciones",
+      "ruta": "Atención y pedidos › Mis mesas",
+      "texto_pantalla": "Opciones del plato · el término de la carne y el acompañante",
+      "rotulo": "Opciones de los platos",
+      "capitulo": "Opciones de los platos",
+      "acciones": [
+        {
+          "escribir": {
+            "sel": "section.round input[type='search']",
+            "texto": "churr"
+          },
+          "al_decir": "Churrasco"
+        },
+        {
+          "click": ".results button:has-text('Churrasco a la parrilla')",
+          "al_decir": "lo elijo"
+        },
+        {
+          "resaltar": ".option-group >> nth=0",
+          "durante_ms": 3500,
+          "al_decir": "obligatoria"
+        },
+        {
+          "click": ".option-group button:has-text('Tres cuartos')",
+          "al_decir": "Tres cuartos"
+        },
+        {
+          "click": ".option-group button:has-text('Tostones')",
+          "al_decir": "Tostones"
+        },
+        {
+          "click": "form.add > button",
+          "al_decir": "y pulso"
+        }
+      ],
+      "narracion": "Piden un Churrasco. Lo busco y lo elijo. Debajo aparecen sus opciones: el término de la carne es obligatoria, así que el botón de añadir espera a que la elija; el acompañante es opcional. Toco Tres cuartos y Tostones, y pulso Añadir a la ronda. La cocina verá esas opciones en el ticket, sin escribir notas."
+    },
+    {
+      "id": "03-tiempos",
+      "ruta": "Atención y pedidos › Mis mesas",
+      "texto_pantalla": "Tiempos · guardar en espera y enviar a cocina cuando toca",
+      "rotulo": "Retener y disparar",
+      "capitulo": "Tiempos: retener y disparar",
+      "acciones": [
+        {
+          "click": ".send-row button:has-text('Guardar en espera')",
+          "al_decir": "Guardar en espera"
+        },
+        {
+          "resaltar": "ul.lines",
+          "durante_ms": 3000,
+          "al_decir": "En espera"
+        },
+        {
+          "escribir": {
+            "sel": "section.round input[type='search']",
+            "texto": "tost"
+          },
+          "al_decir": "Ahora la entrada"
+        },
+        {
+          "click": ".results button:has-text('Tostones con queso frito')",
+          "al_decir": "Tostones con queso"
+        },
+        {
+          "click": ".send-row button.primary",
+          "al_decir": "Enviar ronda"
+        },
+        {
+          "click": "button.fire",
+          "al_decir": "Enviar a cocina lo que espera"
+        }
+      ],
+      "narracion": "El plato fuerte no debe salir antes que la entrada. Pulso Guardar en espera: queda en la cuenta como En espera y la cocina todavía no lo ve. Ahora la entrada: busco los tostones, un toque en Tostones con queso frito lo añade, y pulso Enviar ronda, que sale de inmediato. Cuando terminan la entrada, un solo botón manda lo retenido: Enviar a cocina lo que espera."
+    },
+    {
+      "id": "04-agotado",
+      "ruta": "Atención y pedidos › Mis mesas",
+      "texto_pantalla": "Agotado · se marca desde el salón y deja de ofrecerse",
+      "rotulo": "Agotado",
+      "capitulo": "Marcar un plato agotado",
+      "acciones": [
+        {
+          "escribir": {
+            "sel": "section.round input[type='search']",
+            "texto": "pesca"
+          },
+          "al_decir": "se acabó"
+        },
+        {
+          "click": ".results button:has-text('Pescado frito')",
+          "al_decir": "lo elijo"
+        },
+        {
+          "click": "button:has-text('Marcar agotado')",
+          "al_decir": "Marcar agotado"
+        },
+        {
+          "resaltar": ".results",
+          "durante_ms": 3500,
+          "al_decir": "tachado"
+        },
+        {
+          "resaltar": "details.soldout",
+          "durante_ms": 3000,
+          "al_decir": "Agotados"
+        }
+      ],
+      "narracion": "La cocina avisa que se acabó el pescado. Lo busco, lo elijo y pulso Marcar agotado. Desde ese momento aparece tachado y nadie lo puede pedir: ni los meseros ni los clientes desde el código cu erre. En la lista de Agotados se reactiva con un toque cuando vuelva a haber."
+    },
+    {
+      "id": "05-precuenta-y-dividir",
+      "ruta": "Atención y pedidos › Mis mesas",
+      "texto_pantalla": "Precuenta, dividir por artículos y partes iguales",
+      "rotulo": "Precuenta y dividir",
+      "capitulo": "Precuenta y dividir la cuenta",
+      "acciones": [
+        {
+          "resaltar": "button:has-text('Imprimir precuenta')",
+          "durante_ms": 3500,
+          "al_decir": "Imprimir precuenta"
+        },
+        {
+          "click": "button:has-text('Partes iguales')",
+          "al_decir": "Partes iguales"
+        },
+        {
+          "click": ".split .stepper button[aria-label='Una persona más']",
+          "al_decir": "tres"
+        },
+        {
+          "resaltar": ".share-row",
+          "durante_ms": 3500,
+          "al_decir": "cada uno"
+        },
+        {
+          "click": "button:has-text('Partes iguales')",
+          "al_decir": "Si prefieren"
+        },
+        {
+          "click": "button:has-text('Dividir por artículos')",
+          "al_decir": "Dividir por artículos"
+        },
+        {
+          "click": ".split li:has-text('Tostones con queso') button[aria-label='Uno más']",
+          "al_decir": "Marco los"
+        },
+        {
+          "click": "button:has-text('Separar en otra cuenta')",
+          "al_decir": "Separar en otra cuenta"
+        },
+        {
+          "resaltar": ".eyebrow",
+          "durante_ms": 3000,
+          "al_decir": "Cuenta separada"
+        }
+      ],
+      "narracion": "Para revisar antes de pagar está Imprimir precuenta, que saca el detalle con el total; no es un comprobante fiscal. Si quieren dividir en partes iguales, pulso Partes iguales y subo a tres personas: el sistema dice cuánto paga cada uno, con el ITBIS incluido. Si prefieren pagar cada quien lo suyo, uso Dividir por artículos. Marco los tostones y pulso Separar en otra cuenta. Se crea una Cuenta separada con ese plato, lista para cobrarse aparte, y la mesa sigue con lo demás."
+    },
+    {
+      "id": "06-unir-mesas",
+      "ruta": "Atención y pedidos › Mis mesas",
+      "texto_pantalla": "Unir mesas · las dos cuentas quedan en una",
+      "rotulo": "Unir mesas",
+      "capitulo": "Unir dos mesas",
+      "acciones": [
+        {
+          "click": ".point:has-text('Mesa 6')",
+          "al_decir": "Mesa 6"
+        },
+        {
+          "click": "details.more summary",
+          "al_decir": "Más acciones"
+        },
+        {
+          "presionar": {
+            "sel": "select[name='mergeTarget']",
+            "tecla": "ArrowDown"
+          },
+          "al_decir": "Unir con la cuenta de"
+        },
+        {
+          "click": "button:has-text('Unir cuentas')",
+          "al_decir": "Unir cuentas"
+        },
+        {
+          "resaltar": "mat-dialog-container",
+          "durante_ms": 2500,
+          "al_decir": "El aviso dice"
+        },
+        {
+          "click": "button:has-text('Sí, unir')",
+          "al_decir": "confirmo"
+        },
+        {
+          "resaltar": "section.plan",
+          "durante_ms": 3500,
+          "al_decir": "Todo lo pedido"
+        }
+      ],
+      "narracion": "Los amigos de la Mesa 6 se pasan con la pareja. Toco la Mesa 6 y abro Más acciones. En Unir con la cuenta de elijo la Mesa 5 y pulso Unir cuentas. El aviso dice qué pasa a la otra cuenta antes de hacerlo; confirmo. Todo lo pedido pasa a la Mesa 5 y la Mesa 6 queda libre para otros clientes."
+    },
+    {
+      "id": "07-anular-con-clave",
+      "ruta": "Atención y pedidos › Mis mesas",
+      "texto_pantalla": "Anular · con el motivo y la clave de un supervisor",
+      "rotulo": "Anular con la clave",
+      "capitulo": "Anular con la clave del supervisor",
+      "acciones": [
+        {
+          "click": "ul.lines li:has-text('Café dominicano') button:has-text('Anular')",
+          "al_decir": "Anular"
+        },
+        {
+          "escribir": {
+            "sel": "input[placeholder*='cambió de idea']",
+            "texto": "El cliente cambió de idea"
+          },
+          "al_decir": "motivo"
+        },
+        {
+          "escribir": {
+            "sel": "label.pin input",
+            "texto": "4321"
+          },
+          "al_decir": "clave"
+        },
+        {
+          "click": "ul.lines li:has-text('Café dominicano') button:has-text('Anular')",
+          "al_decir": "vuelvo a pulsar"
+        },
+        {
+          "resaltar": "mat-dialog-container",
+          "durante_ms": 2500,
+          "al_decir": "El aviso repite"
+        },
+        {
+          "click": "button:has-text('Sí, anular')",
+          "al_decir": "confirmo"
+        },
+        {
+          "resaltar": "ul.lines",
+          "durante_ms": 3500,
+          "al_decir": "historial"
+        }
+      ],
+      "narracion": "Por último, anular. Un café se pidió por error y pulso Anular. Como el mesero no es supervisor, el sistema pide el motivo y la clave de un supervisor del local. El supervisor escribe su clave, que no se guarda en ningún lado; vuelvo a pulsar Anular. El aviso repite el artículo y el motivo para revisarlos; confirmo. El café queda anulado, no se cobra, y en el historial queda quién lo aprobó."
+    }
+  ]
+}

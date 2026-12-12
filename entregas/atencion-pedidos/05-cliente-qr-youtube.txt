@@ -1,0 +1,34 @@
+TÍTULO
+============================================================
+Atención y pedidos · El cliente pide por QR
+
+DESCRIPCIÓN
+============================================================
+⏱️ CAPÍTULOS
+00:00  El QR de cada mesa
+00:37  Lo que ve el cliente
+01:18  Reseñas y sugerencias
+01:39  Confirmar lo que llega del QR
+
+📋 EN ESTE VIDEO APRENDERÁS
+• Generar el QR de una mesa e imprimirlo
+• Qué ve y qué puede hacer el cliente en la carta
+• Confirmar o descartar lo que llega desde el QR
+• Renovar un QR cuando el impreso se pierde
+
+⚠️ ERRORES COMUNES
+• Esperar que el pedido del QR llegue solo a la cocina: el personal lo confirma primero
+• Renovar el QR sin reemplazar el impreso: el viejo deja de funcionar
+
+🏷️ ETIQUETAS
+Germiva, ERP, facturación electrónica, DGII, República Dominicana, tutorial, software de gestión
+
+—
+Duración: 02:13
+
+TRANSCRIPCIÓN
+============================================================
+Cada mesa tiene su propio código. Se genera en Configuración, con Editar plano: toco la Mesa 2 y abro Código QR para clientes. Si la mesa aún no lo tiene, se pulsa Generar QR. Esta ya lo tiene: puedo abrir la carta para ver lo que verá el cliente, o pulsar Descargar QR para imprimirlo y ponerlo en la mesa. Si el impreso se pierde o se daña, Renovar crea un código nuevo. Antes avisa que el anterior dejará de funcionar. Como no hace falta, lo dejo como está y vuelvo.
+Al escanear el código, el cliente abre la carta en su teléfono, sin instalar nada y sin crear una cuenta. La página ya sabe que está en la Mesa 2. Ve solo lo que el local sirve a esa hora, con fotos y precios con ITBIS. Añade unos Tostones con queso frito y un Morir soñando. El Churrasco pregunta primero el término de la carne: elige Medio y pulsa Añadir al pedido. Si algo se agotó, sale marcado y no se puede pedir. Pulsa Ver pedido, revisa las cantidades y lo envía. La carta le confirma que el pedido fue recibido y que el personal lo revisará. Desde ahí vuelve a la carta por si quiere algo más.
+Al final de la carta, el cliente puede dejar una reseña o una sugerencia. Pulsa Dejar reseña, marca cinco estrellas, escribe un comentario si quiere, por ejemplo, que la atención fue muy buena y el mofongo estaba delicioso, y al final pulsa Enviar reseña. Las sugerencias funcionan igual, sin estrellas.
+Del lado del personal, todo lo que envían las mesas llega a Solicitudes QR, en el plano del mesero. Cada solicitud dice de qué mesa viene y qué pide. Confirmar pedido incorpora los artículos a la cuenta de la mesa, listos para enviarlos a la cocina. Si el pedido llegó repetido o por error, se pulsa Descartar. Las reseñas y sugerencias se leen aquí mismo y se archivan con Marcar leído. Así el cliente pide a su ritmo y el equipo mantiene el control de lo que entra a la cocina.
