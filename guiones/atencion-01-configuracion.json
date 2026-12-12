@@ -202,8 +202,8 @@
       "capitulo": "Opciones de los platos",
       "acciones": [
         {
-          "resaltar": "section.card:has(h2:has-text('Opciones de los platos'))",
-          "durante_ms": 4500,
+          "resaltar": "section.card h2:has-text('Opciones de los platos')",
+          "durante_ms": 3000,
           "al_decir": "Opciones de los platos"
         },
         {
