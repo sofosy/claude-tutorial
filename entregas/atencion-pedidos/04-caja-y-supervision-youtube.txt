@@ -5,10 +5,11 @@ Atención y pedidos · Caja y supervisión
 DESCRIPCIÓN
 ============================================================
 ⏱️ CAPÍTULOS
-00:00  Las cuentas por cobrar
-00:21  Cobrar la cuenta
-01:05  La vista del supervisor
-01:33  Anular y cancelar con motivo
+00:00  De qué trata
+00:17  Las cuentas por cobrar
+00:35  Cobrar la cuenta
+01:20  La vista del supervisor
+01:48  Anular y cancelar con motivo
 
 📋 EN ESTE VIDEO APRENDERÁS
 • Encontrar las cuentas que esperan cobro
@@ -24,10 +25,11 @@ DESCRIPCIÓN
 Germiva, ERP, facturación electrónica, DGII, República Dominicana, tutorial, software de gestión
 
 —
-Duración: 02:09
+Duración: 02:24
 
 TRANSCRIPCIÓN
 ============================================================
+En este video de Atención y pedidos verás cómo caja cobra las cuentas en el mismo panel, con el cliente, el comprobante y el descuento; cómo el supervisor ve todo el local, y cómo se anula un artículo o se cancela un pedido con su motivo.
 Caja trabaja en Por cobrar. Ahí están todas las cuentas pendientes del local, y con los filtros de arriba se ven solo las solicitadas, las de mesas o las de mostrador. La Mesa 3 ya pidió la suya. Al abrirla aparecen sus artículos, cuántos de cada uno y el total.
 Al abrir la cuenta, el cobro está ahí mismo, sin cambiar de pantalla. Arriba está el total: subtotal e ITBIS; si la caja cobra la propina legal, también aparece, y se puede quitar si el cliente no la acepta. Por omisión sale a consumidor final. Si el cliente quiere la factura con crédito fiscal, en Cliente se busca su empresa por el RNC y se elige el comprobante. Ahí también se aplica un descuento del catálogo, y el total baja al momento; una cortesía de la casa es un descuento del cien por ciento. Cobrar, o la tecla F12, abre el pago del punto de venta: efectivo, tarjeta, transferencia o una combinación. Al terminar, la mesa queda libre en el plano.
 El supervisor entra en Vista del local y ve todas las mesas y los pedidos de mostrador, sin importar quién los atiende. Los colores del plano dicen el estado de cada mesa: libre, ocupada, con algo listo o esperando la cuenta. Toco la Mesa 1 y abro Más acciones. Si el mesero termina su turno, el supervisor, o el propio mesero en su mesa, elige otro responsable y pulsa Transferir: la mesa pasa a la lista de esa persona.

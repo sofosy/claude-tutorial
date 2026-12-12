@@ -1,6 +1,6 @@
 {
-  "titulo": "Atención y pedidos · Cómo funciona todo el servicio",
-  "_comentario": "Video 1 (presentación) de la serie Atención y pedidos (restaurante). Datos: seeds/atencion-pedidos/preparar.sh sobre el entorno local sembrado (empresa 1, local principal): plano conocido, carta de restaurante, Cocina y Bar, pedidos en cada estado y el QR de Mesa 2 (su token queda en {{qr}}). Se graba como admin, que tiene las siete funciones: la narración lo dice.",
+  "titulo": "Atención y pedidos · Presentación del módulo",
+  "_comentario": "Video 1 de la serie: presentación corta para enviar a un cliente. Recorre el módulo como lo ve el local y como lo ve el comensal, sin el paso a paso (eso queda en los videos 01–06). Datos: seeds/atencion-pedidos/preparar.sh sobre el entorno local sembrado (empresa 1, local principal).",
   "base_url": "http://localhost:4200",
   "sesion": {
     "tipo": "api",
@@ -57,174 +57,112 @@
     "RNC": "erre ene ce"
   },
   "aprenderas": [
-    "Qué hace cada función del local y qué rol la usa: mesero, mostrador, cocina y bar, entrega, caja, supervisor y configuración",
-    "Leer el plano: qué significa cada color de mesa",
-    "Cómo pide el cliente desde el QR de su mesa y cómo lo confirma el mesero",
-    "El recorrido de un plato: ronda, estación, listo, servido y cobro",
-    "Las funciones de restaurante: opciones de los platos, tiempos, agotados, precuenta, dividir la cuenta, unir mesas y la clave del supervisor"
+    "Qué es Atención y pedidos y para qué negocios sirve",
+    "Cómo se ve el plano del salón y el estado de cada mesa",
+    "Cómo pide el cliente desde el código QR de su mesa",
+    "Cómo trabajan el mesero, la cocina y el bar, la caja y el supervisor",
+    "Qué decide el local en la configuración"
   ],
-  "errores_comunes": [
-    "Esperar que el pedido del QR llegue directo a la cocina: el mesero lo confirma primero",
-    "Buscar en la carta del mesero un producto que no está en ninguna carta del local: solo aparece lo que la carta incluye",
-    "Querer entregar un pedido con platos aún en preparación: la entrega se habilita cuando todo está listo"
-  ],
+  "errores_comunes": [],
   "pasos": [
     {
-      "id": "01-el-local",
+      "id": "00-introduccion",
+      "rotulo": "Atención y pedidos",
+      "capitulo": "Qué es Atención y pedidos",
+      "texto_pantalla": "Atención y pedidos",
+      "tarjeta": {
+        "encabezado": "Germiva ERP",
+        "titulo": "Atención y pedidos",
+        "subtitulo": "Para restaurantes, cafeterías y bares: de la mesa a la caja en un solo sistema",
+        "pie": "Presentación del módulo"
+      },
+      "narracion": "Atención y pedidos es el módulo de Germiva para restaurantes, cafeterías y bares. En dos minutos verás cómo funciona tu local con él: el cliente pide, la cocina prepara y la caja cobra, todo conectado."
+    },
+    {
+      "id": "01-plano",
       "navegar": "/atencion-pedidos",
       "ruta": "Atención y pedidos",
-      "texto_pantalla": "Atención y pedidos · funciones del local y plano del salón",
-      "rotulo": "El local en un vistazo",
-      "capitulo": "El local en un vistazo",
+      "texto_pantalla": "El plano del salón",
+      "rotulo": "El plano del salón",
+      "capitulo": "El plano del salón",
       "acciones": [
-        {
-          "resaltar": "nav.tabs",
-          "durante_ms": 9000,
-          "al_decir": "funciones del local"
-        },
         {
           "resaltar": "section.plan",
           "durante_ms": 3500,
-          "al_decir": "plano del salón"
-        },
-        {
-          "resaltar": ".point:has-text('Mesa 5')",
-          "durante_ms": 1800,
-          "al_decir": "libre"
+          "al_decir": "plano de tu salón"
         },
         {
           "resaltar": ".point:has-text('Mesa 4')",
-          "durante_ms": 1800,
+          "durante_ms": 1600,
           "al_decir": "en atención"
         },
         {
           "resaltar": ".point:has-text('Mesa 1')",
-          "durante_ms": 2200,
+          "durante_ms": 1800,
           "al_decir": "platos listos"
         },
         {
           "resaltar": ".point:has-text('Mesa 3')",
-          "durante_ms": 2200,
-          "al_decir": "pidió la cuenta"
-        },
-        {
-          "resaltar": "ul.legend",
-          "durante_ms": 3500,
-          "al_decir": "leyenda"
+          "durante_ms": 2000,
+          "al_decir": "esperando la cuenta"
         }
       ],
-      "narracion": "Atención y pedidos organiza el servicio de un restaurante, desde que el cliente se sienta hasta que paga. Arriba están las funciones del local, una por cada rol: el mesero atiende sus mesas, el mostrador toma pedidos para llevar, la cocina y el bar preparan, entrega lleva los platos, caja cobra, el supervisor ve todo el local y quien configura arma el plano y la carta. Cada persona ve solo las funciones de su rol; aquí entramos como supervisora, así que las vemos todas. Este es el plano del salón: cada figura es una mesa con sus sillas, y su color dice cómo va. Blanca está libre. Verde está en atención. Azul tiene platos listos para servir. Y naranja ya pidió la cuenta. La leyenda de abajo cuenta cuántas mesas hay en cada estado."
+      "narracion": "Todo empieza en el plano de tu salón. Cada mesa muestra con un color cómo va: libre, en atención, con platos listos o esperando la cuenta. De un vistazo sabes qué pasa en el local."
     },
     {
       "id": "02-cliente-qr",
       "navegar": "/carta/mesa/{{qr}}",
-      "al_decir_navegar": "escanearlo",
+      "al_decir_navegar": "escanea",
       "ruta": "Carta de la mesa (QR)",
-      "texto_pantalla": "La carta del QR · el cliente pide desde su mesa",
+      "texto_pantalla": "Así ve el cliente tu carta",
       "rotulo": "El cliente pide por QR",
-      "capitulo": "El cliente pide desde el QR",
+      "capitulo": "El cliente pide desde su mesa",
       "acciones": [
         {
           "resaltar": "header.brand",
-          "durante_ms": 3000,
-          "al_decir": "Mesa 2"
+          "durante_ms": 2500,
+          "al_decir": "tu carta"
         },
         {
           "click": "button[aria-label='Añadir Mofongo de chicharrón']",
-          "al_decir": "Mofongo"
-        },
-        {
-          "click": "button[aria-label='Añadir Jugo de chinola']",
-          "al_decir": "Jugo de chinola"
+          "al_decir": "Elige"
         },
         {
           "click": ".bar button.primary",
-          "al_decir": "revisa su pedido"
-        },
-        {
-          "click": ".sendbar button.primary",
           "al_decir": "lo envía"
         },
         {
-          "resaltar": "section.sent",
-          "durante_ms": 5000,
-          "cursor": false,
-          "al_decir": "confirma primero"
-        },
-        {
-          "click": "section.sent button.primary",
-          "al_decir": "Desde la carta"
-        },
-        {
-          "resaltar": ".extras",
-          "durante_ms": 4000,
-          "al_decir": "reseña"
+          "click": ".sendbar button.primary",
+          "al_decir": "el mesero"
         }
       ],
-      "narracion": "Empecemos por el cliente. Cada mesa tiene su propio código QR. Al escanearlo, el cliente ve la carta en su teléfono, sin descargar nada, y la página ya sabe que está en la Mesa 2. Los precios incluyen el ITBIS. Toca Añadir en lo que quiere: un Mofongo de chicharrón y un Jugo de chinola. Después revisa su pedido y lo envía al personal. El pedido no pasa directo a la cocina: el mesero lo confirma primero. Desde la carta también puede dejar una reseña de una a cinco estrellas o enviar una sugerencia."
+      "narracion": "Tus clientes pueden pedir desde su mesa. El cliente escanea el código QR y ve tu carta en su teléfono, con sus precios, sin descargar nada. Elige, lo envía, y el mesero lo confirma antes de pasarlo a la cocina."
     },
     {
       "id": "03-mesero",
       "navegar": "/atencion-pedidos",
-      "al_decir_navegar": "Volvemos",
+      "al_decir_navegar": "mesero",
       "ruta": "Atención y pedidos › Mis mesas",
-      "texto_pantalla": "Mis mesas · confirmar el QR, abrir una mesa y enviar la ronda",
+      "texto_pantalla": "El mesero toma el pedido",
       "rotulo": "El mesero",
-      "capitulo": "El mesero: confirmar, abrir y enviar la ronda",
+      "capitulo": "El mesero",
       "acciones": [
         {
-          "click": "button:has-text('Solicitudes QR')",
-          "al_decir": "Solicitudes QR"
+          "click": ".point:has-text('Mesa 1')",
+          "al_decir": "abre la mesa"
         },
         {
-          "resaltar": "app-guest-inbox li.item >> nth=0",
-          "durante_ms": 3500,
-          "cursor": false,
-          "al_decir": "lo que pidió"
-        },
-        {
-          "click": "app-guest-inbox button:has-text('Confirmar pedido') >> nth=0",
-          "al_decir": "Confirmar pedido"
-        },
-        {
-          "click": ".point:has-text('Mesa 5')",
-          "al_decir": "Mesa 5"
-        },
-        {
-          "resaltar": ".open-form .stepper",
-          "durante_ms": 2500,
-          "al_decir": "cuántas personas"
-        },
-        {
-          "click": ".open-form button.primary",
-          "al_decir": "abre el pedido"
-        },
-        {
-          "click": ".chips.categories button:has-text('Platos fuertes')",
-          "al_decir": "Platos fuertes"
-        },
-        {
-          "click": ".results button:has-text('Sancocho dominicano')",
-          "al_decir": "Sancocho"
-        },
-        {
-          "escribir": {
-            "sel": "ul.pending li:has-text('Sancocho dominicano') input.line-note",
-            "texto": "Sin cilantro"
-          },
-          "al_decir": "una nota"
-        },
-        {
-          "click": "section.round button.primary",
-          "al_decir": "con Enviar ronda"
+          "resaltar": "ul.lines",
+          "durante_ms": 4000,
+          "al_decir": "con sus opciones"
         }
       ],
-      "narracion": "Volvemos al personal. El mesero ve el aviso en Solicitudes QR. Lo abre y revisa lo que pidió la mesa. Pulsa Confirmar pedido y los platos pasan a preparación. Si el cliente llega sin usar el QR, el mesero toca una mesa libre, como la Mesa 5, puede indicar cuántas personas se sientan, aunque es opcional, y abre el pedido. Toca una categoría de la carta, como Platos fuertes, y con un toque en el Sancocho lo añade a la ronda; otro toque suma uno más. Debajo puede dejar una nota para la cocina, por ejemplo, sin cilantro. Cuando la ronda está completa, con Enviar ronda, cada plato va a su estación: la comida a la cocina y las bebidas al bar."
+      "narracion": "El mesero trabaja desde una tableta o su teléfono: abre la mesa y pide los platos de la carta con sus opciones y extras, o toma un pedido para llevar en el mostrador. Cada plato va solo a su estación: la comida a la cocina y las bebidas al bar."
     },
     {
       "id": "04-cocina-y-bar",
       "ruta": "Atención y pedidos › Mi estación",
-      "texto_pantalla": "Mi estación · por preparar, en preparación y listos",
+      "texto_pantalla": "La pantalla de la cocina",
       "rotulo": "Cocina y bar",
       "capitulo": "Cocina y bar",
       "acciones": [
@@ -234,169 +172,90 @@
         },
         {
           "resaltar": ".station .columns",
-          "durante_ms": 4500,
-          "al_decir": "tres columnas"
-        },
-        {
-          "resaltar": ".ticket:has-text('Sin cilantro')",
-          "durante_ms": 3000,
-          "al_decir": "La nota"
-        },
-        {
-          "click": ".ticket:has-text('Sancocho') button:has-text('Empezar a preparar')",
-          "al_decir": "Empezar a preparar"
-        },
-        {
-          "click": ".ticket:has-text('Sancocho') button:has-text('Marcar listo')",
-          "al_decir": "Marcar listo"
-        },
-        {
-          "resaltar": ".station .bar .muted",
-          "durante_ms": 4000,
-          "al_decir": "ámbar"
-        },
-        {
-          "click": ".station .segmented button:has-text('Bar')",
-          "al_decir": "El bar"
+          "durante_ms": 5000,
+          "al_decir": "por preparar"
         }
       ],
-      "narracion": "En la cocina, cada estación ve solo lo que le toca, en tres columnas: por preparar, en preparación y listos para servir. La nota del mesero sale resaltada en el ticket. El cocinero pulsa Empezar a preparar y, cuando el plato sale, Marcar listo. El tiempo de cada ticket se pone ámbar a los diez minutos y rojo a los veinte, para ver de un vistazo qué se está atrasando. Cuando llegan platos nuevos suena un aviso, y si alguien marcó listo por error, lo devuelve a preparación. El bar trabaja igual, con las bebidas."
+      "narracion": "En la cocina y el bar, cada estación ve sus pedidos en pantalla, por preparar, en preparación y listos, con el tiempo de cada uno para que nada se atrase. Sin comandas de papel."
     },
     {
-      "id": "05-entrega",
-      "ruta": "Atención y pedidos › Para entregar",
-      "texto_pantalla": "Para entregar · llevar lo listo y registrar la entrega",
-      "rotulo": "La entrega",
-      "capitulo": "Entrega",
-      "acciones": [
-        {
-          "click": ".tabs button:has-text('Para entregar')",
-          "al_decir": "Para entregar"
-        },
-        {
-          "click": ".queue-list button.choice:has-text('Ana Pérez')",
-          "al_decir": "para llevar"
-        },
-        {
-          "resaltar": "ul.lines",
-          "durante_ms": 3000,
-          "al_decir": "todo listo"
-        },
-        {
-          "escribir": {
-            "sel": "form.deliver input[name='recipient']",
-            "texto": "Ana Pérez"
-          },
-          "al_decir": "quién lo recibe"
-        },
-        {
-          "click": "form.deliver button",
-          "al_decir": "confirma la entrega"
-        }
-      ],
-      "narracion": "Lo que está listo aparece en Para entregar. En una mesa, quien sirve lleva el plato y lo marca como Servido. En un pedido para llevar, como el de Ana Pérez en el mostrador, se comprueba que esté todo listo, se anota quién lo recibe y se confirma la entrega. Si todavía queda algo en preparación, el botón no se habilita."
-    },
-    {
-      "id": "06-caja",
+      "id": "05-caja",
       "ruta": "Atención y pedidos › Por cobrar",
-      "texto_pantalla": "Por cobrar · revisar la cuenta y cobrarla ahí mismo",
+      "texto_pantalla": "Caja cobra la cuenta",
       "rotulo": "Caja",
       "capitulo": "Caja",
       "acciones": [
         {
           "click": ".tabs button:has-text('Por cobrar')",
-          "al_decir": "Caja ve"
+          "al_decir": "pide la cuenta"
         },
         {
           "click": ".queue-list button.choice:has-text('Mesa 3')",
-          "al_decir": "Mesa 3"
+          "al_decir": "la cobra"
         },
         {
-          "resaltar": "ul.lines",
-          "durante_ms": 3500,
-          "al_decir": "sus artículos"
-        },
-        {
-          "resaltar": "section.checkout .pay-grid",
-          "durante_ms": 4500,
-          "al_decir": "cliente"
-        },
-        {
-          "resaltar": "section.checkout button.charge",
-          "durante_ms": 4000,
-          "al_decir": "Cobrar"
+          "resaltar": "section.checkout",
+          "durante_ms": 5000,
+          "al_decir": "efectivo"
         }
       ],
-      "narracion": "Caja ve las cuentas del local. La Mesa 3 pidió la cuenta. Al abrirla se ven sus artículos y en qué quedó cada uno, y debajo, el cobro: el cliente, el comprobante y un descuento si la casa lo aplica. Cobrar abre el pago del punto de venta, con efectivo, tarjeta o transferencia, y emite el comprobante fiscal. También desde el punto de venta, el botón Mesas abre el plano para cobrar una mesa, y Para llevar manda un pedido a la cocina."
+      "narracion": "Cuando el cliente pide la cuenta, caja la cobra ahí mismo: con efectivo, tarjeta o transferencia, con su descuento si aplica, y emite el comprobante fiscal."
     },
     {
-      "id": "065-funciones-restaurante",
-      "ruta": "Atención y pedidos › Mis mesas",
-      "texto_pantalla": "Funciones de restaurante · opciones, tiempos, agotados, dividir y unir",
-      "rotulo": "Funciones de restaurante",
-      "capitulo": "Funciones de restaurante",
-      "acciones": [
-        {
-          "click": ".tabs button:has-text('Mis mesas')",
-          "al_decir": "En Mis mesas"
-        },
-        {
-          "click": ".point:has-text('Mesa 1')",
-          "al_decir": "Mesa 1"
-        },
-        {
-          "resaltar": ".panel-actions",
-          "durante_ms": 6000,
-          "al_decir": "precuenta"
-        },
-        {
-          "resaltar": "ul.lines",
-          "durante_ms": 4000,
-          "al_decir": "opciones"
-        }
-      ],
-      "narracion": "En Mis mesas, cada cuenta trae además lo que un restaurante usa a diario. Al tocar la Mesa 1 aparecen la precuenta para revisar antes de pagar, dividir la cuenta por artículos y calcular partes iguales. Al pedir, el mesero elige las opciones de cada plato, como el término de la carne, puede guardar los platos fuertes en espera y mandarlos a cocina cuando toca, y marcar un plato agotado para que nadie lo pida. También puede unir dos mesas en una sola cuenta, un compañero de la misma zona puede ayudarle con sus mesas, y para anular un artículo necesita la clave de un supervisor. Todo esto se ve paso a paso en el video Funciones del restaurante."
-    },
-    {
-      "id": "07-supervisor-y-configuracion",
+      "id": "06-supervisor",
       "ruta": "Atención y pedidos › Vista del local",
-      "texto_pantalla": "Vista del local y Configuración",
-      "rotulo": "Supervisor y configuración",
-      "capitulo": "Supervisor y configuración",
+      "texto_pantalla": "El supervisor ve todo el local",
+      "rotulo": "Supervisor",
+      "capitulo": "Supervisor",
       "acciones": [
         {
           "click": ".tabs button:has-text('Vista del local')",
-          "al_decir": "ve todo el local"
+          "al_decir": "El supervisor"
         },
         {
-          "click": ".point:has-text('Mesa 4')",
-          "al_decir": "cuenta de mesa"
-        },
-        {
-          "click": "details.more summary",
-          "al_decir": "Más acciones"
-        },
-        {
-          "resaltar": "details.more",
-          "durante_ms": 6000,
-          "al_decir": "transferirla"
-        },
+          "resaltar": "section.plan",
+          "durante_ms": 4000,
+          "al_decir": "todas las mesas"
+        }
+      ],
+      "narracion": "El supervisor ve todas las mesas y pedidos del local, y lo que se anula o se cancela queda en el historial con su motivo."
+    },
+    {
+      "id": "07-configuracion",
+      "ruta": "Atención y pedidos › Configuración",
+      "texto_pantalla": "Tu local, a tu manera",
+      "rotulo": "Configuración",
+      "capitulo": "Configuración",
+      "acciones": [
         {
           "click": ".tabs button:has-text('Configuración')",
-          "al_decir": "en Configuración"
+          "al_decir": "tú decides"
         },
         {
           "resaltar": ".options",
-          "durante_ms": 5000,
-          "al_decir": "plano de mesas"
+          "durante_ms": 3500,
+          "al_decir": "cómo trabaja"
         },
         {
           "resaltar": "button:has-text('Editar plano')",
-          "durante_ms": 3500,
-          "al_decir": "dibuja el plano"
+          "durante_ms": 3000,
+          "al_decir": "dibujas el plano"
         }
       ],
-      "narracion": "El supervisor ve todo el local. Al tocar la cuenta de mesa de la Mesa 4, en Más acciones puede cambiarla a otra mesa cuando los clientes se mudan, transferirla a otro mesero o cancelarla con su motivo. Lo que no se puede deshacer pide confirmación y queda en el historial. Por último, en Configuración se decide cómo trabaja el local: si usa plano de mesas, si prepara por estaciones y si tiene entrega. Ahí también se dibuja el plano, se arma la carta por horario, se definen las opciones de los platos y se elige al personal. Cada función tiene su propio video en esta serie."
+      "narracion": "Y tú decides cómo trabaja tu local: dibujas el plano, armas la carta por horario y defines las opciones y los extras de cada plato."
+    },
+    {
+      "id": "08-cierre",
+      "rotulo": "Atención y pedidos",
+      "capitulo": "Cierre",
+      "texto_pantalla": "Atención y pedidos",
+      "tarjeta": {
+        "encabezado": "Germiva ERP",
+        "titulo": "Atención y pedidos",
+        "subtitulo": "Plano del salón · Pedidos por QR · Cocina y bar · Para llevar · Caja",
+        "pie": "germiva.com"
+      },
+      "narracion": "Atención y pedidos: tu restaurante, de la mesa a la caja, en un solo sistema. Si quieres verlo con tu propia carta, escríbenos."
     }
   ]
 }

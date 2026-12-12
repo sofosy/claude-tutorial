@@ -70,6 +70,19 @@
   ],
   "pasos": [
     {
+      "id": "00-introduccion",
+      "rotulo": "Introducción",
+      "capitulo": "De qué trata",
+      "texto_pantalla": "Atención y pedidos · Caja y supervisión",
+      "tarjeta": {
+        "encabezado": "Atención y pedidos",
+        "titulo": "Caja y supervisión",
+        "subtitulo": "Por cobrar · Cobro en el lugar · Vista del supervisor · Anular con motivo",
+        "pie": "Germiva ERP · Tutorial"
+      },
+      "narracion": "En este video de Atención y pedidos verás cómo caja cobra las cuentas en el mismo panel, con el cliente, el comprobante y el descuento; cómo el supervisor ve todo el local, y cómo se anula un artículo o se cancela un pedido con su motivo."
+    },
+    {
       "id": "01-por-cobrar",
       "navegar": "/atencion-pedidos",
       "ruta": "Atención y pedidos › Por cobrar",

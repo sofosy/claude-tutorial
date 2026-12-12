@@ -71,6 +71,19 @@
   ],
   "pasos": [
     {
+      "id": "00-introduccion",
+      "rotulo": "Introducción",
+      "capitulo": "De qué trata",
+      "texto_pantalla": "Atención y pedidos · Configuración del local",
+      "tarjeta": {
+        "encabezado": "Atención y pedidos",
+        "titulo": "Configuración del local",
+        "subtitulo": "Estado del servicio · Funciones · Personal · Cartas · Opciones · Plano",
+        "pie": "Germiva ERP · Tutorial"
+      },
+      "narracion": "En este video de Atención y pedidos verás cómo se configura el local antes de abrir: el estado del servicio, qué funciones usa, quién trabaja en cada una, las cartas del código QR, las opciones de los platos y el plano del salón."
+    },
+    {
       "id": "01-servicio",
       "navegar": "/atencion-pedidos",
       "ruta": "Atención y pedidos › Configuración",

@@ -71,6 +71,19 @@
   ],
   "pasos": [
     {
+      "id": "00-introduccion",
+      "rotulo": "Introducción",
+      "capitulo": "De qué trata",
+      "texto_pantalla": "Atención y pedidos · Mesero y mostrador",
+      "tarjeta": {
+        "encabezado": "Atención y pedidos",
+        "titulo": "Mesero y mostrador",
+        "subtitulo": "Abrir una mesa · Ronda · Servir y cuenta · Cambiar de mesa · Para llevar",
+        "pie": "Germiva ERP · Tutorial"
+      },
+      "narracion": "En este video de Atención y pedidos verás cómo trabajan el mesero y el mostrador: abrir una mesa, armar y enviar la ronda, servir y solicitar la cuenta, cambiar la cuenta de mesa y tomar un pedido para llevar."
+    },
+    {
       "id": "01-abrir-mesa",
       "navegar": "/atencion-pedidos",
       "ruta": "Atención y pedidos › Mis mesas",
@@ -269,6 +282,10 @@
           "al_decir": "La bandera"
         },
         {
+          "click": "form.add > button",
+          "al_decir": "la añado"
+        },
+        {
           "escribir": {
             "sel": "ul.pending li:has-text('La bandera') input.line-note",
             "texto": "Para llevar"
@@ -280,7 +297,7 @@
           "al_decir": "envío"
         }
       ],
-      "narracion": "Para los pedidos que no van a una mesa está el Mostrador. Escribo el nombre de quien lo va a retirar, Luis Gómez, y pulso Abrir pedido. Lo demás es igual que en una mesa: busco la bandera y un toque en La bandera dominicana la añade; en la ronda anoto Para llevar y envío. Cuando esté listo, quien entrega registra que Luis lo recibió."
+      "narracion": "Para los pedidos que no van a una mesa está el Mostrador. Escribo el nombre de quien lo va a retirar, Luis Gómez, y pulso Abrir pedido. Lo demás es igual que en una mesa: busco la bandera y toco La bandera dominicana y la añado; en la ronda anoto Para llevar y envío. Cuando esté listo, quien entrega registra que Luis lo recibió."
     }
   ]
 }

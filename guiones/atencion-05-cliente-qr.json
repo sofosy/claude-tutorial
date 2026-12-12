@@ -70,6 +70,19 @@
   ],
   "pasos": [
     {
+      "id": "00-introduccion",
+      "rotulo": "Introducción",
+      "capitulo": "De qué trata",
+      "texto_pantalla": "Atención y pedidos · El cliente pide por QR",
+      "tarjeta": {
+        "encabezado": "Atención y pedidos",
+        "titulo": "El cliente pide por QR",
+        "subtitulo": "Código de la mesa · Carta en el teléfono · Reseñas · Confirmación del mesero",
+        "pie": "Germiva ERP · Tutorial"
+      },
+      "narracion": "En este video de Atención y pedidos verás cómo el cliente pide desde su teléfono con el código QR de la mesa, cómo deja una reseña o una sugerencia, y cómo el mesero confirma lo que llega."
+    },
+    {
       "id": "01-generar-qr",
       "navegar": "/atencion-pedidos",
       "ruta": "Configuración › Editar plano",

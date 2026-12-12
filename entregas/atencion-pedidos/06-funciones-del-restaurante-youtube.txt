@@ -5,13 +5,14 @@ Atención y pedidos · Funciones del restaurante
 DESCRIPCIÓN
 ============================================================
 ⏱️ CAPÍTULOS
-00:00  Abrir una mesa en un paso
-00:21  Opciones de los platos
-00:56  Tiempos: retener y disparar
-01:19  Marcar un plato agotado
-01:38  Precuenta y dividir la cuenta
-02:09  Unir dos mesas
-02:30  Anular con la clave del supervisor
+00:00  De qué trata
+00:19  Abrir una mesa en un paso
+00:38  Opciones de los platos
+01:13  Tiempos: retener y disparar
+01:36  Marcar un plato agotado
+01:55  Precuenta y dividir la cuenta
+02:26  Unir dos mesas
+02:47  Anular con la clave del supervisor
 
 📋 EN ESTE VIDEO APRENDERÁS
 • Abrir una mesa sin tener que indicar cuántas personas
@@ -31,10 +32,11 @@ DESCRIPCIÓN
 Germiva, ERP, facturación electrónica, DGII, República Dominicana, tutorial, software de gestión
 
 —
-Duración: 03:01
+Duración: 03:18
 
 TRANSCRIPCIÓN
 ============================================================
+En este video de Atención y pedidos verás las funciones propias de un restaurante: abrir una mesa en un paso, las opciones y extras de los platos, retener y disparar tiempos, marcar un plato agotado, la precuenta y dividir la cuenta, unir mesas y anular con la clave del supervisor.
 En esta vista entramos como mesero. Llega una pareja y se sienta en la Mesa 5. La toco y el panel ofrece indicar cuántas personas se sientan, pero es opcional: si hay prisa, se puede dejar para después. Pulso Abrir pedido y la mesa queda en atención con un solo toque.
 Piden un Churrasco. Lo busco y lo elijo. Debajo aparecen sus opciones: el término de la carne es obligatoria, así que el botón de añadir espera a que la elija; el acompañante es opcional. Toco Tres cuartos y Tostones. Los extras se cobran aparte: un toque en más añade un queso extra, que irá en la factura con su precio. Y lo que el cliente no quiere se quita con un toque: sin cebolla. Listo, y pulso Añadir a la ronda. La cocina verá todo eso en el ticket, sin escribir notas.
 El plato fuerte no debe salir antes que la entrada. Pulso Guardar en espera: queda en la cuenta como En espera y la cocina todavía no lo ve. Ahora la entrada: busco los tostones, un toque en Tostones con queso frito lo añade, y pulso Enviar ronda, que sale de inmediato. Cuando terminan la entrada, un solo botón manda lo retenido: Enviar a cocina lo que espera.
