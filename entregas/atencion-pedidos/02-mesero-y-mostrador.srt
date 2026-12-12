@@ -1,159 +1,171 @@
 1
-00:00:03,097 --> 00:00:05,134
-El mesero trabaja en Mis mesas.
+00:00:03,097 --> 00:00:07,283
+En este video de Atención y pedidos verás cómo trabajan el mesero y el mostrador:
 
 2
-00:00:05,778 --> 00:00:09,286
-Ve el plano con las mesas de su zona y el estado de cada una.
+00:00:07,410 --> 00:00:11,618
+abrir una mesa, armar y enviar la ronda, servir y solicitar la cuenta,
 
 3
-00:00:09,932 --> 00:00:13,452
-Llega una familia y se sienta en la Mesa 5, que está libre.
+00:00:11,696 --> 00:00:14,626
+cambiar la cuenta de mesa y tomar un pedido para llevar.
 
 4
-00:00:14,086 --> 00:00:18,513
-La toco y el panel permite indicar cuántas personas se sientan, aunque es opcional:
+00:00:15,986 --> 00:00:18,022
+El mesero trabaja en Mis mesas.
 
 5
-00:00:18,652 --> 00:00:20,252
-subo a cuatro personas.
+00:00:18,666 --> 00:00:22,175
+Ve el plano con las mesas de su zona y el estado de cada una.
 
 6
-00:00:20,899 --> 00:00:24,371
-El sistema no deja pasar de las plazas que tiene la mesa en el plano.
+00:00:22,820 --> 00:00:26,340
+Llega una familia y se sienta en la Mesa 5, que está libre.
 
 7
-00:00:25,004 --> 00:00:28,368
-Pulso Abrir pedido y la mesa pasa a verde, en atención.
+00:00:26,975 --> 00:00:31,402
+La toco y el panel permite indicar cuántas personas se sientan, aunque es opcional:
 
 8
-00:00:29,718 --> 00:00:30,957
-Ahora la ronda.
+00:00:31,539 --> 00:00:33,140
+subo a cuatro personas.
 
 9
-00:00:31,601 --> 00:00:34,530
-Debajo del buscador están las categorías de la carta.
+00:00:33,786 --> 00:00:37,259
+El sistema no deja pasar de las plazas que tiene la mesa en el plano.
 
 10
-00:00:35,176 --> 00:00:38,999
-Toco Platos fuertes y un toque en Mofongo de chicharrón lo añade a la ronda;
+00:00:37,893 --> 00:00:41,256
+Pulso Abrir pedido y la mesa pasa a verde, en atención.
 
 11
-00:00:39,076 --> 00:00:41,003
-otro toque, y ya son dos.
+00:00:42,606 --> 00:00:43,845
+Ahora la ronda.
 
 12
-00:00:41,649 --> 00:00:43,939
-En la ronda escribo una nota para la cocina:
+00:00:44,489 --> 00:00:47,418
+Debajo del buscador están las categorías de la carta.
 
 13
-00:00:44,076 --> 00:00:45,001
-Sin cebolla.
+00:00:48,064 --> 00:00:51,887
+Toco Platos fuertes y un toque en Mofongo de chicharrón lo añade a la ronda;
 
 14
-00:00:45,635 --> 00:00:50,290
-Para buscar por nombre, escribo parte de él, jugo, y toco el de chinola.
+00:00:51,965 --> 00:00:53,891
+otro toque, y ya son dos.
 
 15
-00:00:50,923 --> 00:00:52,790
-Abajo queda la ronda sin enviar:
+00:00:54,537 --> 00:00:56,826
+En la ronda escribo una nota para la cocina:
 
 16
-00:00:52,844 --> 00:00:55,460
-cada artículo tiene menos y más para la cantidad,
+00:00:56,965 --> 00:00:57,889
+Sin cebolla.
 
 17
-00:00:55,525 --> 00:00:58,539
-Se agotó si la cocina avisa que no hay, y Quitar.
+00:00:58,523 --> 00:01:03,179
+Para buscar por nombre, escribo parte de él, jugo, y toco el de chinola.
 
 18
-00:00:59,173 --> 00:01:03,649
-Si un plato tiene opciones, como el término de la carne, primero se eligen.
+00:01:03,811 --> 00:01:05,679
+Abajo queda la ronda sin enviar:
 
 19
-00:01:04,281 --> 00:01:06,450
-Cuando está lista, pulso Enviar ronda:
+00:01:05,733 --> 00:01:08,347
+cada artículo tiene menos y más para la cantidad,
 
 20
-00:01:06,552 --> 00:01:09,082
-la cocina recibe el mofongo y el bar el jugo,
+00:01:08,414 --> 00:01:11,427
+Se agotó si la cocina avisa que no hay, y Quitar.
 
 21
-00:01:09,052 --> 00:01:11,632
-y en la cuenta cada artículo aparece como Enviado.
+00:01:12,061 --> 00:01:16,537
+Si un plato tiene opciones, como el término de la carne, primero se eligen.
 
 22
-00:01:12,995 --> 00:01:14,161
-Cierro el panel.
+00:01:17,170 --> 00:01:19,338
+Cuando está lista, pulso Enviar ronda:
 
 23
-00:01:14,805 --> 00:01:16,527
-La Mesa 1 está en azul:
+00:01:19,439 --> 00:01:21,971
+la cocina recibe el mofongo y el bar el jugo,
 
 24
-00:01:16,617 --> 00:01:18,435
-tiene algo listo para servir.
+00:01:21,939 --> 00:01:24,520
+y en la cuenta cada artículo aparece como Enviado.
 
 25
-00:01:19,081 --> 00:01:21,973
-La toco y veo que el Jugo de chinola dice Listo.
+00:01:25,886 --> 00:01:27,052
+Cierro el panel.
 
 26
-00:01:22,606 --> 00:01:24,812
-Lo llevo a la mesa y pulso Servido.
+00:01:27,696 --> 00:01:29,418
+La Mesa 1 está en azul:
 
 27
-00:01:25,457 --> 00:01:28,591
-Cuando los clientes piden la cuenta, pulso Solicitar cuenta:
+00:01:29,508 --> 00:01:31,326
+tiene algo listo para servir.
 
 28
-00:01:28,682 --> 00:01:33,242
-la mesa se pone naranja, caja la ve en su lista y ya no se pueden añadir rondas.
+00:01:31,972 --> 00:01:34,864
+La toco y veo que el Jugo de chinola dice Listo.
 
 29
-00:01:34,599 --> 00:01:36,805
-A veces los clientes se mudan de mesa.
+00:01:35,498 --> 00:01:37,703
+Lo llevo a la mesa y pulso Servido.
 
 30
-00:01:37,448 --> 00:01:40,269
-La pareja de la Mesa 4 prefiere la mesa larga.
+00:01:38,348 --> 00:01:41,483
+Cuando los clientes piden la cuenta, pulso Solicitar cuenta:
 
 31
-00:01:40,902 --> 00:01:43,359
-Toco la Mesa 4 y abro Más acciones.
+00:01:41,573 --> 00:01:46,133
+la mesa se pone naranja, caja la ve en su lista y ya no se pueden añadir rondas.
 
 32
-00:01:44,006 --> 00:01:47,056
-En Cambiar a la mesa solo aparecen las mesas libres con plazas suficientes;
+00:01:47,490 --> 00:01:49,696
+A veces los clientes se mudan de mesa.
 
 33
-00:01:46,868 --> 00:01:50,075
-elijo la Mesa 6 y pulso Cambiar de mesa.
+00:01:50,339 --> 00:01:53,160
+La pareja de la Mesa 4 prefiere la mesa larga.
 
 34
-00:01:49,887 --> 00:01:54,568
-La cuenta se muda con todo lo pedido y la Mesa 4 queda libre.
+00:01:53,793 --> 00:01:56,251
+Toco la Mesa 4 y abro Más acciones.
 
 35
-00:01:55,914 --> 00:01:58,977
-Para los pedidos que no van a una mesa está el Mostrador.
+00:01:56,897 --> 00:01:59,947
+En Cambiar a la mesa solo aparecen las mesas libres con plazas suficientes;
 
 36
-00:01:59,620 --> 00:02:04,180
-Escribo el nombre de quien lo va a retirar, Luis Gómez, y pulso Abrir pedido.
+00:01:59,759 --> 00:02:02,966
+elijo la Mesa 6 y pulso Cambiar de mesa.
 
 37
-00:02:04,814 --> 00:02:06,777
-Lo demás es igual que en una mesa:
+00:02:02,778 --> 00:02:07,459
+La cuenta se muda con todo lo pedido y la Mesa 4 queda libre.
 
 38
-00:02:06,915 --> 00:02:10,134
-busco la bandera y un toque en La bandera dominicana la añade;
+00:02:08,806 --> 00:02:11,868
+Para los pedidos que no van a una mesa está el Mostrador.
 
 39
-00:02:10,187 --> 00:02:12,332
-en la ronda anoto Para llevar y envío.
+00:02:12,512 --> 00:02:17,072
+Escribo el nombre de quien lo va a retirar, Luis Gómez, y pulso Abrir pedido.
 
 40
-00:02:12,966 --> 00:02:16,425
+00:02:17,705 --> 00:02:19,656
+Lo demás es igual que en una mesa:
+
+41
+00:02:19,782 --> 00:02:22,881
+busco la bandera y toco La bandera dominicana y la añado;
+
+42
+00:02:22,887 --> 00:02:25,043
+en la ronda anoto Para llevar y envío.
+
+43
+00:02:25,676 --> 00:02:29,137
 Cuando esté listo, quien entrega registra que Luis lo recibió.

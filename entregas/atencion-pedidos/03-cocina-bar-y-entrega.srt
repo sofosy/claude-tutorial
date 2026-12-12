@@ -1,111 +1,123 @@
 1
-00:00:03,097 --> 00:00:05,641
-La cocina y el bar trabajan en Mi estación.
+00:00:03,097 --> 00:00:07,054
+En este video de Atención y pedidos verás cómo la cocina y el bar reciben los
 
 2
-00:00:06,285 --> 00:00:08,042
-Arriba se elige la estación;
+00:00:06,865 --> 00:00:10,024
+platos en su estación, los empiezan y los marcan listos,
 
 3
-00:00:08,085 --> 00:00:10,893
-quien atiende varias cambia aquí entre Cocina y Bar.
+00:00:10,067 --> 00:00:12,138
+y cómo se entrega un pedido para llevar.
 
 4
-00:00:11,526 --> 00:00:15,904
-Cada plato que envía un mesero llega como un ticket y avanza por tres columnas:
+00:00:13,490 --> 00:00:16,033
+La cocina y el bar trabajan en Mi estación.
 
 5
-00:00:15,910 --> 00:00:18,839
-Por preparar, En preparación y Listos para servir.
+00:00:16,676 --> 00:00:18,434
+Arriba se elige la estación;
 
 6
-00:00:19,472 --> 00:00:24,201
-Cada ticket dice cuántos son, de qué pedido y mesa vienen, cuánto tiempo lleva y,
+00:00:18,477 --> 00:00:21,285
+quien atiende varias cambia aquí entre Cocina y Bar.
 
 7
-00:00:24,327 --> 00:00:28,778
-resaltada en amarillo, la nota del mesero, como este mofongo sin cebolla.
+00:00:21,918 --> 00:00:26,296
+Cada plato que envía un mesero llega como un ticket y avanza por tres columnas:
 
 8
-00:00:30,125 --> 00:00:33,103
-El cocinero toma los Tostones y pulsa Empezar a preparar:
+00:00:26,302 --> 00:00:29,231
+Por preparar, En preparación y Listos para servir.
 
 9
-00:00:33,216 --> 00:00:35,481
-el ticket pasa a la columna del medio.
+00:00:29,864 --> 00:00:34,593
+Cada ticket dice cuántos son, de qué pedido y mesa vienen, cuánto tiempo lleva y,
 
 10
-00:00:36,114 --> 00:00:39,296
-El mofongo ya salió, así que pulsa Marcar listo.
+00:00:34,719 --> 00:00:39,170
+resaltada en amarillo, la nota del mesero, como este mofongo sin cebolla.
 
 11
-00:00:39,929 --> 00:00:43,426
-El ticket pasa a Listos para servir y el mesero lo ve al instante:
+00:00:40,518 --> 00:00:43,496
+El cocinero toma los Tostones y pulsa Empezar a preparar:
 
 12
-00:00:43,554 --> 00:00:45,480
-su mesa se pone azul en el plano.
+00:00:43,609 --> 00:00:45,875
+el ticket pasa a la columna del medio.
 
 13
-00:00:46,126 --> 00:00:50,588
-Si lo marcó por error, Devolver a preparación lo regresa a la columna del medio.
+00:00:46,507 --> 00:00:49,689
+El mofongo ya salió, así que pulsa Marcar listo.
 
 14
-00:00:51,234 --> 00:00:55,215
-El tiempo de cada ticket se pone ámbar a los diez minutos y rojo a los veinte,
+00:00:50,323 --> 00:00:53,820
+El ticket pasa a Listos para servir y el mesero lo ve al instante:
 
 15
-00:00:55,317 --> 00:00:57,075
-para ver qué se está atrasando.
+00:00:53,947 --> 00:00:55,873
+su mesa se pone azul en el plano.
 
 16
-00:00:57,707 --> 00:01:00,021
-Cuando llegan platos nuevos suena un aviso;
+00:00:56,519 --> 00:01:00,981
+Si lo marcó por error, Devolver a preparación lo regresa a la columna del medio.
 
 17
-00:01:00,087 --> 00:01:02,607
-el botón Sonido lo silencia en este equipo.
+00:01:01,628 --> 00:01:05,608
+El tiempo de cada ticket se pone ámbar a los diez minutos y rojo a los veinte,
 
 18
-00:01:03,240 --> 00:01:08,052
-Si algo se acaba, Se agotó lo quita de la carta del personal y del código cu erre
+00:01:05,710 --> 00:01:07,468
+para ver qué se está atrasando.
 
 19
-00:01:07,865 --> 00:01:08,657
-al momento.
+00:01:08,100 --> 00:01:10,414
+Cuando llegan platos nuevos suena un aviso;
 
 20
-00:01:09,289 --> 00:01:12,425
-Imprimir comanda saca en papel lo pendiente de la estación.
+00:01:10,480 --> 00:01:13,000
+el botón Sonido lo silencia en este equipo.
 
 21
-00:01:13,057 --> 00:01:16,048
-En el bar todo funciona igual, con las bebidas.
+00:01:13,633 --> 00:01:18,445
+Si algo se acaba, Se agotó lo quita de la carta del personal y del código cu erre
 
 22
-00:01:17,408 --> 00:01:21,653
-Quien entrega trabaja en Para entregar, donde aparecen los pedidos con algo listo.
+00:01:18,258 --> 00:01:19,050
+al momento.
 
 23
-00:01:22,286 --> 00:01:25,396
-El pedido para llevar de Ana Pérez ya tiene todo en Listo.
+00:01:19,682 --> 00:01:22,818
+Imprimir comanda saca en papel lo pendiente de la estación.
 
 24
-00:01:26,042 --> 00:01:27,655
-Cuando ella llega al mostrador,
+00:01:23,450 --> 00:01:26,441
+En el bar todo funciona igual, con las bebidas.
 
 25
-00:01:27,781 --> 00:01:30,975
-anoto su nombre en Recibido por y pulso Confirmar entrega.
+00:01:27,810 --> 00:01:32,056
+Quien entrega trabaja en Para entregar, donde aparecen los pedidos con algo listo.
 
 26
-00:01:31,609 --> 00:01:36,230
-El pedido sale de la lista y queda a la espera del cobro, si todavía no se pagó.
+00:01:32,688 --> 00:01:35,798
+El pedido para llevar de Ana Pérez ya tiene todo en Listo.
 
 27
-00:01:36,875 --> 00:01:38,838
-Si quedara algún plato en preparación,
+00:01:36,444 --> 00:01:38,057
+Cuando ella llega al mostrador,
 
 28
-00:01:38,977 --> 00:01:42,462
+00:01:38,183 --> 00:01:41,378
+anoto su nombre en Recibido por y pulso Confirmar entrega.
+
+29
+00:01:42,012 --> 00:01:46,632
+El pedido sale de la lista y queda a la espera del cobro, si todavía no se pagó.
+
+30
+00:01:47,277 --> 00:01:49,241
+Si quedara algún plato en preparación,
+
+31
+00:01:49,379 --> 00:01:52,864
 el botón seguiría apagado y avisaría que faltan artículos.

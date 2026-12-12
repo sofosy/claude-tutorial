@@ -5,11 +5,12 @@ Atención y pedidos · Configurar el local, el plano y la carta
 DESCRIPCIÓN
 ============================================================
 ⏱️ CAPÍTULOS
-00:00  Servicio y opciones
-00:45  Estaciones de preparación
-01:10  La carta del QR
-01:39  Opciones de los platos
-02:19  Editar el plano
+00:00  De qué trata
+00:17  Servicio y opciones
+00:59  Estaciones de preparación
+01:25  La carta del QR
+01:53  Opciones de los platos
+02:34  Editar el plano
 
 📋 EN ESTE VIDEO APRENDERÁS
 • Activar el servicio, pausar las altas o desactivarlo
@@ -28,10 +29,11 @@ DESCRIPCIÓN
 Germiva, ERP, facturación electrónica, DGII, República Dominicana, tutorial, software de gestión
 
 —
-Duración: 03:06
+Duración: 03:20
 
 TRANSCRIPCIÓN
 ============================================================
+En este video de Atención y pedidos verás cómo se configura el local antes de abrir: el estado del servicio, qué funciones usa, quién trabaja en cada una, las cartas del código QR, las opciones de los platos y el plano del salón.
 La configuración del local está en la última función, Configuración, y la usa quien administra el restaurante. Arriba se elige el estado del servicio: Activo para trabajar, Altas en pausa para terminar lo abierto sin recibir pedidos nuevos, por ejemplo al cerrar la cocina, o Desactivado. Después, tres opciones según cómo trabaja el local. Plano del local, para atender por mesa con el plano a la vista. Preparación, para que cada plato llegue a la cola de su estación. Y Entrega, para registrar quién recibe los pedidos para llevar. En Personal del local se eligen las personas que pueden operar aquí; una lista vacía deja entrar a todo el que tenga el permiso.
 Las estaciones son los lugares donde se prepara: aquí hay dos, Cocina y Bar. De cada una se elige quién la atiende y qué le llega, por categorías de la carta o por artículos sueltos. La Cocina recibe Entradas, Platos fuertes y Postres. Si cambio a Bar, se ve que recibe las Bebidas. Así, cuando el mesero envía una ronda, cada plato va solo a la estación que le toca.
 En Menús de la carta QR se arma lo que ve el cliente desde el código de su mesa. Cada menú tiene un nombre, sus categorías, los días de la semana y el horario en que se sirve; fuera de ese horario, el cliente lo ve como cerrado. Aquí hay una sola carta, todos los días. Con Añadir menú se puede crear otro, por ejemplo un desayuno que solo salga por la mañana. Las mismas categorías definen lo que el mesero encuentra al buscar en la carta.

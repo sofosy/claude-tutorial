@@ -1,219 +1,235 @@
 1
-00:00:03,097 --> 00:00:05,062
-En esta vista entramos como mesero.
+00:00:03,097 --> 00:00:07,235
+En este video de Atención y pedidos verás las funciones propias de un restaurante:
 
 2
-00:00:05,692 --> 00:00:08,442
-Llega una pareja y se sienta en la Mesa 5.
+00:00:07,336 --> 00:00:11,051
+abrir una mesa en un paso, las opciones y extras de los platos,
 
 3
-00:00:09,074 --> 00:00:13,333
-La toco y el panel ofrece indicar cuántas personas se sientan, pero es opcional:
+00:00:11,141 --> 00:00:14,215
+retener y disparar tiempos, marcar un plato agotado,
 
 4
-00:00:13,446 --> 00:00:16,134
-si hay prisa, se puede dejar para después.
+00:00:14,231 --> 00:00:18,743
+la precuenta y dividir la cuenta, unir mesas y anular con la clave del supervisor.
 
 5
-00:00:16,780 --> 00:00:20,385
-Pulso Abrir pedido y la mesa queda en atención con un solo toque.
+00:00:20,089 --> 00:00:22,054
+En esta vista entramos como mesero.
 
 6
-00:00:21,725 --> 00:00:23,024
-Piden un Churrasco.
+00:00:22,685 --> 00:00:25,434
+Llega una pareja y se sienta en la Mesa 5.
 
 7
-00:00:23,669 --> 00:00:25,149
-Lo busco y lo elijo.
+00:00:26,067 --> 00:00:30,325
+La toco y el panel ofrece indicar cuántas personas se sientan, pero es opcional:
 
 8
-00:00:25,783 --> 00:00:27,637
-Debajo aparecen sus opciones:
+00:00:30,439 --> 00:00:33,127
+si hay prisa, se puede dejar para después.
 
 9
-00:00:27,714 --> 00:00:29,739
-el término de la carne es obligatoria,
+00:00:33,771 --> 00:00:37,378
+Pulso Abrir pedido y la mesa queda en atención con un solo toque.
 
 10
-00:00:29,865 --> 00:00:32,480
-así que el botón de añadir espera a que la elija;
+00:00:38,719 --> 00:00:40,018
+Piden un Churrasco.
 
 11
-00:00:32,509 --> 00:00:34,328
-el acompañante es opcional.
+00:00:40,661 --> 00:00:42,142
+Lo busco y lo elijo.
 
 12
-00:00:34,960 --> 00:00:37,021
-Toco Tres cuartos y Tostones.
+00:00:42,776 --> 00:00:44,630
+Debajo aparecen sus opciones:
 
 13
-00:00:37,667 --> 00:00:39,328
-Los extras se cobran aparte:
+00:00:44,707 --> 00:00:46,731
+el término de la carne es obligatoria,
 
 14
-00:00:39,370 --> 00:00:43,495
-un toque en más añade un queso extra, que irá en la factura con su precio.
+00:00:46,858 --> 00:00:49,474
+así que el botón de añadir espera a que la elija;
 
 15
-00:00:44,128 --> 00:00:46,525
-Y lo que el cliente no quiere se quita con un toque:
+00:00:49,503 --> 00:00:51,320
+el acompañante es opcional.
 
 16
-00:00:46,640 --> 00:00:47,551
-sin cebolla.
+00:00:51,954 --> 00:00:54,015
+Toco Tres cuartos y Tostones.
 
 17
-00:00:48,185 --> 00:00:50,548
-Listo, y pulso Añadir a la ronda.
+00:00:54,660 --> 00:00:56,320
+Los extras se cobran aparte:
 
 18
-00:00:51,192 --> 00:00:54,908
-La cocina verá todo eso en el ticket, sin escribir notas.
+00:00:56,362 --> 00:01:00,487
+un toque en más añade un queso extra, que irá en la factura con su precio.
 
 19
-00:00:56,265 --> 00:00:58,905
-El plato fuerte no debe salir antes que la entrada.
+00:01:01,121 --> 00:01:03,519
+Y lo que el cliente no quiere se quita con un toque:
 
 20
-00:00:59,549 --> 00:01:00,872
-Pulso Guardar en espera:
+00:01:03,633 --> 00:01:04,545
+sin cebolla.
 
 21
-00:01:00,999 --> 00:01:04,314
-queda en la cuenta como En espera y la cocina todavía no lo ve.
+00:01:05,179 --> 00:01:07,540
+Listo, y pulso Añadir a la ronda.
 
 22
-00:01:04,959 --> 00:01:06,004
-Ahora la entrada:
+00:01:08,186 --> 00:01:11,901
+La cocina verá todo eso en el ticket, sin escribir notas.
 
 23
-00:01:06,132 --> 00:01:09,652
-busco los tostones, un toque en Tostones con queso frito lo añade,
+00:01:13,262 --> 00:01:15,902
+El plato fuerte no debe salir antes que la entrada.
 
 24
-00:01:09,730 --> 00:01:12,382
-y pulso Enviar ronda, que sale de inmediato.
+00:01:16,546 --> 00:01:17,868
+Pulso Guardar en espera:
 
 25
-00:01:13,027 --> 00:01:16,415
-Cuando terminan la entrada, un solo botón manda lo retenido:
+00:01:17,995 --> 00:01:21,311
+queda en la cuenta como En espera y la cocina todavía no lo ve.
 
 26
-00:01:16,506 --> 00:01:18,251
-Enviar a cocina lo que espera.
+00:01:21,956 --> 00:01:23,001
+Ahora la entrada:
 
 27
-00:01:19,599 --> 00:01:21,937
-La cocina avisa que se acabó el pescado.
+00:01:23,128 --> 00:01:26,649
+busco los tostones, un toque en Tostones con queso frito lo añade,
 
 28
-00:01:22,569 --> 00:01:25,522
-Lo busco, lo elijo y pulso Marcar agotado.
+00:01:26,727 --> 00:01:29,379
+y pulso Enviar ronda, que sale de inmediato.
 
 29
-00:01:26,168 --> 00:01:29,423
-Desde ese momento aparece tachado y nadie lo puede pedir:
+00:01:30,024 --> 00:01:33,412
+Cuando terminan la entrada, un solo botón manda lo retenido:
 
 30
-00:01:29,549 --> 00:01:32,707
-ni los meseros ni los clientes desde el código cu erre.
+00:01:33,502 --> 00:01:35,247
+Enviar a cocina lo que espera.
 
 31
-00:01:33,341 --> 00:01:36,875
-En la lista de Agotados se reactiva con un toque cuando vuelva a haber.
+00:01:36,596 --> 00:01:38,934
+La cocina avisa que se acabó el pescado.
 
 32
-00:01:38,228 --> 00:01:40,724
-Para revisar antes de pagar está Imprimir precuenta,
+00:01:39,566 --> 00:01:42,519
+Lo busco, lo elijo y pulso Marcar agotado.
 
 33
-00:01:40,837 --> 00:01:42,608
-que saca el detalle con el total;
+00:01:43,165 --> 00:01:46,420
+Desde ese momento aparece tachado y nadie lo puede pedir:
 
 34
-00:01:42,709 --> 00:01:44,480
-no es un comprobante fiscal.
+00:01:46,546 --> 00:01:49,704
+ni los meseros ni los clientes desde el código cu erre.
 
 35
-00:01:45,111 --> 00:01:49,719
-Si quieren dividir en partes iguales, pulso Partes iguales y subo a tres personas:
+00:01:50,338 --> 00:01:53,871
+En la lista de Agotados se reactiva con un toque cuando vuelva a haber.
 
 36
-00:01:49,834 --> 00:01:53,512
-el sistema dice cuánto paga cada uno, con el ITBIS incluido.
+00:01:55,225 --> 00:01:57,720
+Para revisar antes de pagar está Imprimir precuenta,
 
 37
-00:01:54,146 --> 00:01:58,064
-Si prefieren pagar cada quien lo suyo, uso Dividir por artículos.
+00:01:57,834 --> 00:01:59,604
+que saca el detalle con el total;
 
 38
-00:01:58,710 --> 00:02:01,543
-Marco los tostones y pulso Separar en otra cuenta.
+00:01:59,706 --> 00:02:01,476
+no es un comprobante fiscal.
 
 39
-00:02:02,188 --> 00:02:06,204
-Se crea una Cuenta separada con ese plato, lista para cobrarse aparte,
+00:02:02,108 --> 00:02:06,716
+Si quieren dividir en partes iguales, pulso Partes iguales y subo a tres personas:
 
 40
-00:02:06,259 --> 00:02:08,100
-y la mesa sigue con lo demás.
+00:02:06,830 --> 00:02:10,508
+el sistema dice cuánto paga cada uno, con el ITBIS incluido.
 
 41
-00:02:09,461 --> 00:02:12,173
-Los amigos de la Mesa 6 se pasan con la pareja.
+00:02:11,141 --> 00:02:15,061
+Si prefieren pagar cada quien lo suyo, uso Dividir por artículos.
 
 42
-00:02:12,817 --> 00:02:15,275
-Toco la Mesa 6 y abro Más acciones.
+00:02:15,706 --> 00:02:18,540
+Marco los tostones y pulso Separar en otra cuenta.
 
 43
-00:02:15,920 --> 00:02:19,188
-En Unir con la cuenta de elijo la Mesa 5 y pulso Unir cuentas.
+00:02:19,185 --> 00:02:23,201
+Se crea una Cuenta separada con ese plato, lista para cobrarse aparte,
 
 44
-00:02:19,001 --> 00:02:23,088
-El aviso dice qué pasa a la otra cuenta antes de hacerlo;
+00:02:23,254 --> 00:02:25,097
+y la mesa sigue con lo demás.
 
 45
-00:02:22,901 --> 00:02:23,463
-confirmo.
+00:02:26,462 --> 00:02:29,174
+Los amigos de la Mesa 6 se pasan con la pareja.
 
 46
-00:02:23,506 --> 00:02:29,562
-Todo lo pedido pasa a la Mesa 5 y la Mesa 6 queda libre para otros clientes.
+00:02:29,818 --> 00:02:32,276
+Toco la Mesa 6 y abro Más acciones.
 
 47
-00:02:30,938 --> 00:02:32,587
-Por último, anular.
+00:02:32,921 --> 00:02:36,189
+En Unir con la cuenta de elijo la Mesa 5 y pulso Unir cuentas.
 
 48
-00:02:33,230 --> 00:02:35,762
-Un café se pidió por error y pulso Anular.
+00:02:36,002 --> 00:02:40,090
+El aviso dice qué pasa a la otra cuenta antes de hacerlo;
 
 49
-00:02:36,396 --> 00:02:38,128
-Como el mesero no es supervisor,
-
-50
-00:02:38,268 --> 00:02:41,848
-el sistema pide el motivo y la clave de un supervisor del local.
-
-51
-00:02:42,495 --> 00:02:46,197
-El supervisor escribe su clave, que no se guarda en ningún lado;
-
-52
-00:02:46,287 --> 00:02:47,706
-vuelvo a pulsar Anular.
-
-53
-00:02:48,340 --> 00:02:51,656
-El aviso repite el artículo y el motivo para revisarlos;
-
-54
-00:02:51,685 --> 00:02:52,465
+00:02:39,902 --> 00:02:40,465
 confirmo.
 
+50
+00:02:40,507 --> 00:02:46,563
+Todo lo pedido pasa a la Mesa 5 y la Mesa 6 queda libre para otros clientes.
+
+51
+00:02:47,921 --> 00:02:49,570
+Por último, anular.
+
+52
+00:02:50,213 --> 00:02:52,745
+Un café se pidió por error y pulso Anular.
+
+53
+00:02:53,379 --> 00:02:55,111
+Como el mesero no es supervisor,
+
+54
+00:02:55,251 --> 00:02:58,831
+el sistema pide el motivo y la clave de un supervisor del local.
+
 55
-00:02:53,110 --> 00:02:57,682
+00:02:59,478 --> 00:03:03,180
+El supervisor escribe su clave, que no se guarda en ningún lado;
+
+56
+00:03:03,270 --> 00:03:04,689
+vuelvo a pulsar Anular.
+
+57
+00:03:05,323 --> 00:03:08,639
+El aviso repite el artículo y el motivo para revisarlos;
+
+58
+00:03:08,668 --> 00:03:09,448
+confirmo.
+
+59
+00:03:10,093 --> 00:03:14,665
 El café queda anulado, no se cobra, y en el historial queda quién lo aprobó.
