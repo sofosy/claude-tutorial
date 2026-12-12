@@ -60,13 +60,13 @@
   "portada_s": 4,
   "aprenderas": [
     "Abrir una mesa; indicar cuántas personas se sientan es opcional",
-    "Armar una ronda: buscar en la carta, cantidad, nota para la cocina, quitar antes de enviar",
+    "Armar una ronda: categorías, añadir con un toque, cantidad y nota para la cocina",
     "Marcar servido, solicitar la cuenta y cambiar la cuenta de mesa",
     "Tomar un pedido para llevar en el mostrador"
   ],
   "errores_comunes": [
     "Olvidar Enviar ronda: lo añadido no llega a la cocina hasta enviarlo",
-    "Escribir la nota en el artículo equivocado: va con el artículo que está elegido",
+    "Escribir la nota en el artículo equivocado: cada artículo de la ronda tiene su propia nota",
     "Querer abrir una segunda cuenta en una mesa ocupada: una mesa tiene una sola cuenta abierta"
   ],
   "pasos": [
@@ -114,50 +114,39 @@
     {
       "id": "02-ronda",
       "ruta": "Mis mesas › Añadir a la ronda",
-      "texto_pantalla": "Añadir a la ronda · buscar, cantidad, nota y enviar",
+      "texto_pantalla": "Añadir a la ronda · categoría, un toque, nota y enviar",
       "rotulo": "La ronda",
       "capitulo": "Armar y enviar la ronda",
       "acciones": [
         {
-          "escribir": {
-            "sel": "section.round input[type='search']",
-            "texto": "mofo"
-          },
-          "al_decir": "escribo"
+          "click": ".chips.categories button:has-text('Platos fuertes')",
+          "al_decir": "Platos fuertes"
         },
         {
           "click": ".results button:has-text('Mofongo de chicharrón')",
           "al_decir": "Mofongo"
         },
         {
-          "click": "form.add button[aria-label='Uno más']",
-          "al_decir": "dos"
+          "click": ".results button:has-text('Mofongo de chicharrón')",
+          "al_decir": "otro toque"
         },
         {
           "escribir": {
-            "sel": "form.add input[name='note']",
+            "sel": "ul.pending li:has-text('Mofongo') input.line-note",
             "texto": "Sin cebolla"
           },
           "al_decir": "Sin cebolla"
-        },
-        {
-          "click": "form.add > button",
-          "al_decir": "Añadir a la ronda"
         },
         {
           "escribir": {
             "sel": "section.round input[type='search']",
             "texto": "jugo"
           },
-          "al_decir": "jugos"
+          "al_decir": "escribo"
         },
         {
           "click": ".results button:has-text('Jugo de chinola')",
           "al_decir": "chinola"
-        },
-        {
-          "click": "form.add > button",
-          "al_decir": "también"
         },
         {
           "resaltar": "ul.pending",
@@ -174,7 +163,7 @@
           "al_decir": "Enviado"
         }
       ],
-      "narracion": "Ahora la ronda. En Buscar en la carta escribo parte del nombre y aparecen solo los platos de la carta del local. Elijo Mofongo de chicharrón, subo a dos y escribo una nota para la cocina: Sin cebolla. Pulso Añadir a la ronda. Busco jugos, elijo el de chinola y lo añado también. Abajo queda la ronda sin enviar; si me equivoqué, cada artículo tiene Quitar. Cuando está lista, pulso Enviar ronda: la cocina recibe el mofongo y el bar el jugo, y en la cuenta cada artículo aparece como Enviado."
+      "narracion": "Ahora la ronda. Debajo del buscador están las categorías de la carta. Toco Platos fuertes y un toque en Mofongo de chicharrón lo añade a la ronda; otro toque, y ya son dos. En la ronda escribo una nota para la cocina: Sin cebolla. Para buscar por nombre, escribo parte de él, jugo, y toco el de chinola. Abajo queda la ronda sin enviar: cada artículo tiene menos y más para la cantidad, Se agotó si la cocina avisa que no hay, y Quitar. Si un plato tiene opciones, como el término de la carne, primero se eligen. Cuando está lista, pulso Enviar ronda: la cocina recibe el mofongo y el bar el jugo, y en la cuenta cada artículo aparece como Enviado."
     },
     {
       "id": "03-servir-y-cuenta",

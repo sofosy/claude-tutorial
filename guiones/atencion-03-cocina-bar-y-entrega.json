@@ -61,6 +61,7 @@
   "aprenderas": [
     "Leer la estación: por preparar, en preparación y listos",
     "Empezar a preparar y marcar listo cada plato",
+    "Devolver a preparación lo marcado listo por error y silenciar el aviso de sonido",
     "Qué significan los colores del tiempo",
     "Registrar la entrega de un pedido para llevar"
   ],
@@ -130,9 +131,19 @@
           "al_decir": "mesero lo ve"
         },
         {
+          "resaltar": ".ticket:has-text('Mofongo') button:has-text('Devolver a preparación')",
+          "durante_ms": 3500,
+          "al_decir": "Devolver a preparación"
+        },
+        {
           "resaltar": ".station .bar .muted",
           "durante_ms": 5000,
           "al_decir": "ámbar"
+        },
+        {
+          "resaltar": "button:has-text('Sonido')",
+          "durante_ms": 3500,
+          "al_decir": "suena un aviso"
         },
         {
           "resaltar": ".ticket:has-text('Tostones') button:has-text('Se agotó')",
@@ -149,7 +160,7 @@
           "al_decir": "bar"
         }
       ],
-      "narracion": "El cocinero toma los Tostones y pulsa Empezar a preparar: el ticket pasa a la columna del medio. El mofongo ya salió, así que pulsa Marcar listo. El ticket pasa a Listos para servir y el mesero lo ve al instante: su mesa se pone azul en el plano. El tiempo de cada ticket se pone ámbar a los diez minutos y rojo a los veinte, para ver qué se está atrasando. Si algo se acaba, Se agotó lo quita de la carta del personal y del código cu erre al momento. Imprimir comanda saca en papel lo pendiente de la estación. En el bar todo funciona igual, con las bebidas."
+      "narracion": "El cocinero toma los Tostones y pulsa Empezar a preparar: el ticket pasa a la columna del medio. El mofongo ya salió, así que pulsa Marcar listo. El ticket pasa a Listos para servir y el mesero lo ve al instante: su mesa se pone azul en el plano. Si lo marcó por error, Devolver a preparación lo regresa a la columna del medio. El tiempo de cada ticket se pone ámbar a los diez minutos y rojo a los veinte, para ver qué se está atrasando. Cuando llegan platos nuevos suena un aviso; el botón Sonido lo silencia en este equipo. Si algo se acaba, Se agotó lo quita de la carta del personal y del código cu erre al momento. Imprimir comanda saca en papel lo pendiente de la estación. En el bar todo funciona igual, con las bebidas."
     },
     {
       "id": "03-entrega",

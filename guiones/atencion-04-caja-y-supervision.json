@@ -60,7 +60,7 @@
   "portada_s": 4,
   "aprenderas": [
     "Encontrar las cuentas que esperan cobro",
-    "Cobrar en caja y elegir el cliente del comprobante",
+    "Cobrar en caja, elegir el cliente del comprobante y aplicar un descuento",
     "Supervisar todo el local y transferir una cuenta",
     "Anular un artículo o cancelar un pedido con su motivo"
   ],
@@ -101,7 +101,7 @@
     {
       "id": "02-cobrar",
       "ruta": "Por cobrar › Mesa 3",
-      "texto_pantalla": "Cobrar en caja · Cliente y comprobante",
+      "texto_pantalla": "Cobrar en caja · Cliente, comprobante o descuento",
       "rotulo": "Cobrar",
       "capitulo": "Cobrar la cuenta",
       "acciones": [
@@ -111,12 +111,12 @@
           "al_decir": "Cobrar en caja"
         },
         {
-          "resaltar": "button:has-text('Cliente y comprobante')",
+          "resaltar": "button:has-text('Cliente, comprobante o descuento')",
           "durante_ms": 5000,
-          "al_decir": "Cliente y comprobante"
+          "al_decir": "Cliente, comprobante o descuento"
         }
       ],
-      "narracion": "Cobrar en caja abre el cobro del punto de venta con el total de la cuenta. Ahí se paga en efectivo, con tarjeta, por transferencia o combinando medios, se agrega la propina legal si aplica y se emite el comprobante fiscal. Si el cliente quiere la factura con crédito fiscal, Cliente y comprobante permite elegir la empresa por su RNC y el tipo de comprobante antes de cobrar. Al terminar, la mesa queda libre en el plano."
+      "narracion": "Cobrar en caja abre el cobro del punto de venta con el total de la cuenta. Ahí se paga en efectivo, con tarjeta, por transferencia o combinando medios, se agrega la propina legal si aplica y se emite el comprobante fiscal. Si el cliente quiere la factura con crédito fiscal, Cliente, comprobante o descuento permite elegir la empresa por su RNC y el tipo de comprobante. Ahí también se aplica un descuento del catálogo de la empresa; una cortesía de la casa es un descuento del cien por ciento. Al terminar, la mesa queda libre en el plano."
     },
     {
       "id": "03-supervisor",
@@ -149,7 +149,7 @@
           "al_decir": "Transferir"
         }
       ],
-      "narracion": "El supervisor entra en Vista del local y ve todas las mesas y los pedidos de mostrador, sin importar quién los atiende. Los colores del plano dicen el estado de cada mesa: libre, ocupada, con algo listo o esperando la cuenta. Toco la Mesa 1 y abro Más acciones. Si el mesero termina su turno, el supervisor elige otro responsable y pulsa Transferir: la mesa pasa a la lista de esa persona."
+      "narracion": "El supervisor entra en Vista del local y ve todas las mesas y los pedidos de mostrador, sin importar quién los atiende. Los colores del plano dicen el estado de cada mesa: libre, ocupada, con algo listo o esperando la cuenta. Toco la Mesa 1 y abro Más acciones. Si el mesero termina su turno, el supervisor, o el propio mesero en su mesa, elige otro responsable y pulsa Transferir: la mesa pasa a la lista de esa persona."
     },
     {
       "id": "04-anular-y-cancelar",
