@@ -8,11 +8,11 @@ DESCRIPCIÓN
 00:00  El local en un vistazo
 00:52  El cliente pide desde el QR
 01:27  El mesero: confirmar, abrir y enviar la ronda
-02:08  Cocina y bar
-02:35  Entrega
-02:57  Caja
-03:21  Funciones de restaurante
-03:57  Supervisor y configuración
+02:12  Cocina y bar
+02:45  Entrega
+03:06  Caja
+03:33  Funciones de restaurante
+04:12  Supervisor y configuración
 
 📋 EN ESTE VIDEO APRENDERÁS
 • Qué hace cada función del local y qué rol la usa: mesero, mostrador, cocina y bar, entrega, caja, supervisor y configuración
@@ -30,15 +30,15 @@ DESCRIPCIÓN
 Germiva, ERP, facturación electrónica, DGII, República Dominicana, tutorial, software de gestión
 
 —
-Duración: 04:37
+Duración: 04:52
 
 TRANSCRIPCIÓN
 ============================================================
 Atención y pedidos organiza el servicio de un restaurante, desde que el cliente se sienta hasta que paga. Arriba están las funciones del local, una por cada rol: el mesero atiende sus mesas, el mostrador toma pedidos para llevar, la cocina y el bar preparan, entrega lleva los platos, caja cobra, el supervisor ve todo el local y quien configura arma el plano y la carta. Cada persona ve solo las funciones de su rol; aquí entramos como supervisora, así que las vemos todas. Este es el plano del salón: cada figura es una mesa con sus sillas, y su color dice cómo va. Blanca está libre. Verde está en atención. Azul tiene platos listos para servir. Y naranja ya pidió la cuenta. La leyenda de abajo cuenta cuántas mesas hay en cada estado.
 Empecemos por el cliente. Cada mesa tiene su propio código QR. Al escanearlo, el cliente ve la carta en su teléfono, sin descargar nada, y la página ya sabe que está en la Mesa 2. Los precios incluyen el ITBIS. Toca Añadir en lo que quiere: un Mofongo de chicharrón y un Jugo de chinola. Después revisa su pedido y lo envía al personal. El pedido no pasa directo a la cocina: el mesero lo confirma primero. Desde la carta también puede dejar una reseña de una a cinco estrellas o enviar una sugerencia.
-Volvemos al personal. El mesero ve el aviso en Solicitudes QR. Lo abre y revisa lo que pidió la mesa. Pulsa Confirmar pedido y los platos pasan a preparación. Si el cliente llega sin usar el QR, el mesero toca una mesa libre, como la Mesa 5, puede indicar cuántas personas se sientan, aunque es opcional, y abre el pedido. Busca en la carta escribiendo parte del nombre, elige el Sancocho y deja una nota para la cocina, por ejemplo, sin cilantro. Después lo añade a la ronda. Cuando la ronda está completa, con Enviar ronda, cada plato va a su estación: la comida a la cocina y las bebidas al bar.
-En la cocina, cada estación ve solo lo que le toca, en tres columnas: por preparar, en preparación y listos para servir. La nota del mesero sale resaltada en el ticket. El cocinero pulsa Empezar a preparar y, cuando el plato sale, Marcar listo. El tiempo de cada ticket se pone ámbar a los diez minutos y rojo a los veinte, para ver de un vistazo qué se está atrasando. El bar trabaja igual, con las bebidas.
+Volvemos al personal. El mesero ve el aviso en Solicitudes QR. Lo abre y revisa lo que pidió la mesa. Pulsa Confirmar pedido y los platos pasan a preparación. Si el cliente llega sin usar el QR, el mesero toca una mesa libre, como la Mesa 5, puede indicar cuántas personas se sientan, aunque es opcional, y abre el pedido. Toca una categoría de la carta, como Platos fuertes, y con un toque en el Sancocho lo añade a la ronda; otro toque suma uno más. Debajo puede dejar una nota para la cocina, por ejemplo, sin cilantro. Cuando la ronda está completa, con Enviar ronda, cada plato va a su estación: la comida a la cocina y las bebidas al bar.
+En la cocina, cada estación ve solo lo que le toca, en tres columnas: por preparar, en preparación y listos para servir. La nota del mesero sale resaltada en el ticket. El cocinero pulsa Empezar a preparar y, cuando el plato sale, Marcar listo. El tiempo de cada ticket se pone ámbar a los diez minutos y rojo a los veinte, para ver de un vistazo qué se está atrasando. Cuando llegan platos nuevos suena un aviso, y si alguien marcó listo por error, lo devuelve a preparación. El bar trabaja igual, con las bebidas.
 Lo que está listo aparece en Para entregar. En una mesa, quien sirve lleva el plato y lo marca como Servido. En un pedido para llevar, como el de Ana Pérez en el mostrador, se comprueba que esté todo listo, se anota quién lo recibe y se confirma la entrega. Si todavía queda algo en preparación, el botón no se habilita.
-Caja ve las cuentas del local. La Mesa 3 pidió la cuenta. Al abrirla se ven sus artículos y en qué quedó cada uno. Cobrar en caja abre el cobro del punto de venta, con efectivo, tarjeta o transferencia, y emite el comprobante fiscal. Si el cliente quiere la factura a nombre de su empresa, Cliente y comprobante permite elegirlo con su RNC antes de cobrar.
-En Mis mesas, cada cuenta trae además lo que un restaurante usa a diario. Al tocar la Mesa 1 aparecen la precuenta para revisar antes de pagar, dividir la cuenta por artículos y calcular partes iguales. Al pedir, el mesero elige las opciones de cada plato, como el término de la carne, puede guardar los platos fuertes en espera y mandarlos a cocina cuando toca, y marcar un plato agotado para que nadie lo pida. También puede unir dos mesas en una sola cuenta, y para anular un artículo necesita la clave de un supervisor. Todo esto se ve paso a paso en el video Funciones del restaurante.
+Caja ve las cuentas del local. La Mesa 3 pidió la cuenta. Al abrirla se ven sus artículos y en qué quedó cada uno. Cobrar en caja abre el cobro del punto de venta, con efectivo, tarjeta o transferencia, y emite el comprobante fiscal. Si el cliente quiere la factura a nombre de su empresa, o la casa le aplica un descuento o una cortesía, Cliente, comprobante o descuento permite elegirlo antes de cobrar.
+En Mis mesas, cada cuenta trae además lo que un restaurante usa a diario. Al tocar la Mesa 1 aparecen la precuenta para revisar antes de pagar, dividir la cuenta por artículos y calcular partes iguales. Al pedir, el mesero elige las opciones de cada plato, como el término de la carne, puede guardar los platos fuertes en espera y mandarlos a cocina cuando toca, y marcar un plato agotado para que nadie lo pida. También puede unir dos mesas en una sola cuenta, un compañero de la misma zona puede ayudarle con sus mesas, y para anular un artículo necesita la clave de un supervisor. Todo esto se ve paso a paso en el video Funciones del restaurante.
 El supervisor ve todo el local. Al tocar la cuenta de mesa de la Mesa 4, en Más acciones puede cambiarla a otra mesa cuando los clientes se mudan, transferirla a otro mesero o cancelarla con su motivo. Lo que no se puede deshacer pide confirmación y queda en el historial. Por último, en Configuración se decide cómo trabaja el local: si usa plano de mesas, si prepara por estaciones y si tiene entrega. Ahí también se dibuja el plano, se arma la carta por horario, se definen las opciones de los platos y se elige al personal. Cada función tiene su propio video en esta serie.

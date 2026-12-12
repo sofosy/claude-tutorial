@@ -8,9 +8,9 @@ DESCRIPCIÓN
 00:00  Abrir una mesa en un paso
 00:21  Opciones de los platos
 00:44  Tiempos: retener y disparar
-01:06  Marcar un plato agotado
-01:25  Precuenta y dividir la cuenta
-01:56  Unir dos mesas
+01:07  Marcar un plato agotado
+01:26  Precuenta y dividir la cuenta
+01:57  Unir dos mesas
 02:18  Anular con la clave del supervisor
 
 📋 EN ESTE VIDEO APRENDERÁS
@@ -31,13 +31,13 @@ DESCRIPCIÓN
 Germiva, ERP, facturación electrónica, DGII, República Dominicana, tutorial, software de gestión
 
 —
-Duración: 02:49
+Duración: 02:50
 
 TRANSCRIPCIÓN
 ============================================================
 En esta vista entramos como mesero. Llega una pareja y se sienta en la Mesa 5. La toco y el panel ofrece indicar cuántas personas se sientan, pero es opcional: si hay prisa, se puede dejar para después. Pulso Abrir pedido y la mesa queda en atención con un solo toque.
 Piden un Churrasco. Lo busco y lo elijo. Debajo aparecen sus opciones: el término de la carne es obligatoria, así que el botón de añadir espera a que la elija; el acompañante es opcional. Toco Tres cuartos y Tostones, y pulso Añadir a la ronda. La cocina verá esas opciones en el ticket, sin escribir notas.
-El plato fuerte no debe salir antes que la entrada. Pulso Guardar en espera: queda en la cuenta como En espera y la cocina todavía no lo ve. Ahora la entrada: busco y elijo Tostones con queso frito, lo añado y pulso Enviar ronda, que sale de inmediato. Cuando terminan la entrada, un solo botón manda lo retenido: Enviar a cocina lo que espera.
+El plato fuerte no debe salir antes que la entrada. Pulso Guardar en espera: queda en la cuenta como En espera y la cocina todavía no lo ve. Ahora la entrada: busco los tostones, un toque en Tostones con queso frito lo añade, y pulso Enviar ronda, que sale de inmediato. Cuando terminan la entrada, un solo botón manda lo retenido: Enviar a cocina lo que espera.
 La cocina avisa que se acabó el pescado. Lo busco, lo elijo y pulso Marcar agotado. Desde ese momento aparece tachado y nadie lo puede pedir: ni los meseros ni los clientes desde el código cu erre. En la lista de Agotados se reactiva con un toque cuando vuelva a haber.
 Para revisar antes de pagar está Imprimir precuenta, que saca el detalle con el total; no es un comprobante fiscal. Si quieren dividir en partes iguales, pulso Partes iguales y subo a tres personas: el sistema dice cuánto paga cada uno, con el ITBIS incluido. Si prefieren pagar cada quien lo suyo, uso Dividir por artículos. Marco los tostones y pulso Separar en otra cuenta. Se crea una Cuenta separada con ese plato, lista para cobrarse aparte, y la mesa sigue con lo demás.
 Los amigos de la Mesa 6 se pasan con la pareja. Toco la Mesa 6 y abro Más acciones. En Unir con la cuenta de elijo la Mesa 5 y pulso Unir cuentas. El aviso dice qué pasa a la otra cuenta antes de hacerlo; confirmo. Todo lo pedido pasa a la Mesa 5 y la Mesa 6 queda libre para otros clientes.

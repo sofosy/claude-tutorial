@@ -23,101 +23,109 @@ La Mesa 3 ya pidió la suya.
 Al abrirla aparecen sus artículos, cuántos de cada uno y el total.
 
 7
-00:00:21,272 --> 00:00:24,963
+00:00:21,356 --> 00:00:25,047
 Cobrar en caja abre el cobro del punto de venta con el total de la cuenta.
 
 8
-00:00:25,606 --> 00:00:30,577
+00:00:25,691 --> 00:00:30,661
 Ahí se paga en efectivo, con tarjeta, por transferencia o combinando medios,
 
 9
-00:00:30,390 --> 00:00:35,033
+00:00:30,474 --> 00:00:35,118
 se agrega la propina legal si aplica y se emite el comprobante fiscal.
 
 10
-00:00:34,846 --> 00:00:37,871
-Si el cliente quiere la factura con crédito fiscal,
+00:00:34,929 --> 00:00:38,861
+Si el cliente quiere la factura con crédito fiscal, Cliente,
 
 11
-00:00:37,685 --> 00:00:42,245
-Cliente y comprobante permite elegir la empresa por su RNC y el tipo de comprobante
+00:00:38,673 --> 00:00:42,353
+comprobante o descuento permite elegir la empresa por su RNC y el tipo de
 
 12
-00:00:42,057 --> 00:00:43,090
-antes de cobrar.
+00:00:42,164 --> 00:00:42,462
+comprobante.
 
 13
-00:00:43,734 --> 00:00:46,579
-Al terminar, la mesa queda libre en el plano.
+00:00:42,274 --> 00:00:46,772
+Ahí también se aplica un descuento del catálogo de la empresa;
 
 14
-00:00:47,939 --> 00:00:51,835
-El supervisor entra en Vista del local y ve todas las mesas y los pedidos de
+00:00:46,850 --> 00:00:49,996
+una cortesía de la casa es un descuento del cien por ciento.
 
 15
-00:00:51,647 --> 00:00:54,155
-mostrador, sin importar quién los atiende.
+00:00:50,643 --> 00:00:53,488
+Al terminar, la mesa queda libre en el plano.
 
 16
-00:00:54,786 --> 00:00:57,594
-Los colores del plano dicen el estado de cada mesa:
+00:00:54,839 --> 00:00:58,734
+El supervisor entra en Vista del local y ve todas las mesas y los pedidos de
 
 17
-00:00:57,709 --> 00:01:01,326
-libre, ocupada, con algo listo o esperando la cuenta.
+00:00:58,547 --> 00:01:01,054
+mostrador, sin importar quién los atiende.
 
 18
-00:01:01,972 --> 00:01:04,406
-Toco la Mesa 1 y abro Más acciones.
+00:01:01,686 --> 00:01:04,494
+Los colores del plano dicen el estado de cada mesa:
 
 19
-00:01:05,051 --> 00:01:06,713
-Si el mesero termina su turno,
+00:01:04,608 --> 00:01:08,227
+libre, ocupada, con algo listo o esperando la cuenta.
 
 20
-00:01:06,790 --> 00:01:10,034
-el supervisor elige otro responsable y pulsa Transferir:
+00:01:08,871 --> 00:01:11,306
+Toco la Mesa 1 y abro Más acciones.
 
 21
-00:01:10,161 --> 00:01:12,667
-la mesa pasa a la lista de esa persona.
+00:01:11,951 --> 00:01:16,306
+Si el mesero termina su turno, el supervisor, o el propio mesero en su mesa,
 
 22
-00:01:14,012 --> 00:01:17,231
-Cuando un plato ya enviado no se va a servir, se anula.
+00:01:16,384 --> 00:01:18,915
+elige otro responsable y pulsa Transferir:
 
 23
-00:01:17,862 --> 00:01:21,506
-Primero escribo el motivo, por ejemplo que el cliente cambió de idea,
+00:01:19,028 --> 00:01:21,524
+la mesa pasa a la lista de esa persona.
 
 24
-00:01:21,582 --> 00:01:23,498
-y pulso Anular en el artículo.
+00:01:22,878 --> 00:01:26,097
+Cuando un plato ya enviado no se va a servir, se anula.
 
 25
-00:01:24,131 --> 00:01:26,070
-El sistema pide una confirmación:
+00:01:26,728 --> 00:01:30,371
+Primero escribo el motivo, por ejemplo que el cliente cambió de idea,
 
 26
-00:01:26,159 --> 00:01:28,703
-al anularlo, la estación deja de prepararlo,
+00:01:30,448 --> 00:01:32,364
+y pulso Anular en el artículo.
 
 27
-00:01:28,733 --> 00:01:31,903
-no se cobra y el motivo queda en el historial con quién lo hizo.
+00:01:32,996 --> 00:01:34,936
+El sistema pide una confirmación:
 
 28
-00:01:32,537 --> 00:01:34,995
-Esta vez no lo confirmo y pulso Volver.
+00:01:35,025 --> 00:01:37,569
+al anularlo, la estación deja de prepararlo,
 
 29
-00:01:35,641 --> 00:01:39,861
-Un mesero también puede anular, pero con la clave de un supervisor del local.
+00:01:37,599 --> 00:01:40,769
+no se cobra y el motivo queda en el historial con quién lo hizo.
 
 30
-00:01:40,508 --> 00:01:42,895
-El mismo motivo sirve para Cancelar pedido,
+00:01:41,403 --> 00:01:43,861
+Esta vez no lo confirmo y pulso Volver.
 
 31
-00:01:42,996 --> 00:01:45,599
+00:01:44,507 --> 00:01:48,727
+Un mesero también puede anular, pero con la clave de un supervisor del local.
+
+32
+00:01:49,373 --> 00:01:51,760
+El mismo motivo sirve para Cancelar pedido,
+
+33
+00:01:51,861 --> 00:01:54,465
 que cierra la cuenta completa y libera la mesa.
